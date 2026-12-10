@@ -41,6 +41,7 @@ to amend itself with its own hash.
 | Milestone / commit scope | Progress recorded in that commit | Remaining after that commit |
 |---|---|---|
 | `research-baseline` | Preserves corrected CP/DUSS traces, CEVA record-container tooling, held-out DMRS/allocation analysis, FEC/TBS audit, V1 IP negative result, partial dual-antenna G3 capture findings, replay data-plane code, validators, runbooks, relay source, and fail-closed Tinkerglass module snapshot. | Exact PHY mapping/reference, QAM, scrambling, rate recovery/FEC use, framing, real-time Sparrow2 reduction, and native video. |
+| `publication-boundary-review` | Audits the baseline publication boundary, confirms the tracked tree contains no captures, dumps, firmware, nested-repository gitlinks, binary blobs, personal media, or sensitive-marker hits, expands ignore coverage for private artifacts and nested VCS metadata, and records the complete Tinkerglass module snapshot and license boundary. | Receiver technical blockers are unchanged: exact PHY mapping/reference, QAM, scrambling, rate recovery/FEC use, framing, real-time Sparrow2 reduction, and native video. |
 
 ## Repository layout
 
@@ -50,10 +51,10 @@ to amend itself with its own hash.
 | `lab/v1lab/` | Offline IQ, timing, reference, cross-validation, replay data-plane, and confirmed QPP primitives. |
 | `lab/tests/` | Synthetic and firmware-structure regression tests. |
 | `tools/` | Static firmware analyzers, CEVA record mapper, capture validators, bounded operator scripts, and device inventory helpers. |
-| `integrations/tinkerglass/` | Project-owned snapshot of the status-only `vista_v1_rx` module plus its AGPL license. |
+| `integrations/tinkerglass/` | Complete project-owned snapshot of the status-only `vista_v1_rx` module: manifest, source, module documentation, provenance, and AGPL terms. The upstream Tinkerglass runtime is not vendored. |
 | `relay/` | V1-to-G3 USB relay reference source. It is not direct RF and is not the project goal. |
-| `captures/`, `dumps/`, `secrets/`, `work/` | Private/local artifacts; ignored and never published. |
-| `external/`, `ref/`, `tinkerglass/` | Local third-party checkouts; ignored rather than vendored. Exact revisions are recorded in research notes. |
+| `captures/`, `dumps/`, `firmware/`, `secrets/`, `work/` | Private/local artifacts; ignored at any depth and never published. |
+| `external/`, `ref/`, `tinkerglass/` | Known local third-party checkout roots; ignored rather than vendored. Exact revisions are recorded in research notes. |
 
 ## Validation
 
@@ -76,8 +77,9 @@ publish those blobs.
   enumeration, generic radio writes, or persistent modem firmware changes.
 - Device writes require an explicit, bounded approval and an exact rollback.
 - Never read, print, commit, or publish session keys or the `secrets/` tree.
-- Never commit raw IQ, device dumps, firmware, personal video, packet captures,
-  serial-number inventories, or build artifacts.
+- Never commit raw IQ, device dumps, firmware, personal media, packet captures,
+  serial-number inventories, secrets, nested repositories, compiled binaries, or
+  packaged build artifacts.
 - Preserve negative results and corrections. Historical hypotheses must be
   labeled instead of silently becoming facts.
 - Do not claim compatibility until the G3 decodes a real Vista RF stream and
@@ -95,6 +97,8 @@ publish those blobs.
 
 ## Licensing
 
-The root project is GPL-3.0. The Tinkerglass integration snapshot retains its
-upstream AGPL-3.0 license in `integrations/tinkerglass/AGPL-3.0.txt`. Third-party
-checkouts are not vendored and remain under their respective licenses.
+The root project's original work is GPL-3.0. The project-owned
+`vista_v1_rx` module is separately offered under AGPL-3.0-or-later; the bundled
+GNU AGPL v3 terms are in `integrations/tinkerglass/AGPL-3.0.txt`. No upstream
+Tinkerglass source is vendored. Third-party checkouts remain under their
+respective licenses.

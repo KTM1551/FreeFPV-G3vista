@@ -281,6 +281,19 @@ def _validate_parameters(
         _error(result, line_number, f"filename must be {slot.filename!r}")
 
 
+def _artifact_filename(
+    record: dict[str, Any], slot: MatrixSlot, line_number: int, result: ValidationResult
+) -> str:
+    value = record.get("artifact_filename", slot.filename)
+    if not isinstance(value, str) or not value or Path(value).name != value or not value.endswith(".iq"):
+        _error(result, line_number, "artifact_filename must be a local .iq basename")
+        return slot.filename
+    if record.get("accepted") is True and value != slot.filename:
+        _error(result, line_number, "accepted artifact_filename must equal the canonical filename")
+        return slot.filename
+    return value
+
+
 def _validate_status(
     record: dict[str, Any], slot: MatrixSlot, line_number: int, result: ValidationResult
 ) -> None:
@@ -426,9 +439,9 @@ def _read_text_artifact(
 
 
 def _validate_sidecars(
-    record: dict[str, Any], base_dir: Path, slot: MatrixSlot, line_number: int, result: ValidationResult
+    record: dict[str, Any], base_dir: Path, artifact_filename: str, line_number: int, result: ValidationResult
 ) -> None:
-    stem = slot.filename.removesuffix(".iq")
+    stem = artifact_filename.removesuffix(".iq")
     status_text = _read_text_artifact(base_dir / f"{stem}.status.txt", "status artifact", line_number, result)
     pre_text = _read_text_artifact(base_dir / f"{stem}.v1-pre.txt", "pre-telemetry artifact", line_number, result)
     post_text = _read_text_artifact(base_dir / f"{stem}.v1-post.txt", "post-telemetry artifact", line_number, result)
@@ -636,8 +649,9 @@ def validate_run(run_dir: str | Path) -> ValidationResult:
             accepted_pair_ids[pair_id] = line_number
 
         base_dir = run_dir if accepted else run_dir / "rejected"
-        _validate_sidecars(record, base_dir, slot, line_number, result)
-        iq_path = base_dir / slot.filename
+        artifact_filename = _artifact_filename(record, slot, line_number, result)
+        _validate_sidecars(record, base_dir, artifact_filename, line_number, result)
+        iq_path = base_dir / artifact_filename
         if iq_path.exists() or accepted:
             claimed_iq.add(iq_path)
         actual_sha = _validate_iq_file(record, iq_path, slot, line_number, result)

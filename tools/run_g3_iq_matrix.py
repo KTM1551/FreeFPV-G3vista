@@ -101,8 +101,8 @@ def telemetry(v1_transport: int, *, after_ssfn: int | None = None, deadline: flo
         time.sleep(0.1)
 
 
-def write_sidecars(base: Path, slot: validator.MatrixSlot, tune_status: str, iq_status: str, pre: dict, pre_raw: str, post: dict, post_raw: str) -> None:
-    stem = slot.filename.removesuffix(".iq")
+def write_sidecars(base: Path, artifact_filename: str, tune_status: str, iq_status: str, pre: dict, pre_raw: str, post: dict, post_raw: str) -> None:
+    stem = artifact_filename.removesuffix(".iq")
     (base / f"{stem}.status.txt").write_text(tune_status + "\n" + iq_status + "\n", encoding="utf-8")
     for side, values, raw in (("pre", pre, pre_raw), ("post", post, post_raw)):
         fields = " ".join(f"{key}={value}" for key, value in values.items())
@@ -119,6 +119,58 @@ def lane_ok(slot: validator.MatrixSlot, facts: validator.LaneFacts) -> tuple[boo
         if not facts.lane0_nonconstant or not facts.lane1_nonconstant:
             return False, "mask 0x0c did not produce two nonconstant lanes"
     return True, None
+
+
+def tune_succeeded(output: str, expected_nf: int) -> bool:
+    """Require a parsed zero-status tune at the requested/current NF."""
+    match = TUNE_RE.search(output)
+    if match is None:
+        return False
+    requested_nf, status, current_nf = (int(value, 16) for value in match.groups()[:3])
+    return requested_nf == expected_nf and status == 0 and current_nf == expected_nf
+
+
+def classify_capture_result(
+    *,
+    parsed: bool,
+    status: int,
+    reported: int,
+    file_size: int,
+    sha: str | None,
+    seen_hashes: set[str],
+) -> tuple[list[str], str]:
+    """Classify only the capture-engine and payload freshness evidence."""
+    reasons: list[str] = []
+    duplicate = sha is not None and sha in seen_hashes
+    complete = reported == CAPTURE_BYTES and file_size == CAPTURE_BYTES
+    if not parsed:
+        reasons.append("unparseable IQ status")
+    if status == 0:
+        reasons.append("IQ_CAPTURE status was zero")
+    if not complete:
+        reasons.append(f"short IQ capture reported={reported} pulled={file_size}")
+    if duplicate:
+        reasons.append("duplicate IQ SHA-256")
+
+    if status == 0 and complete and duplicate:
+        classification = "dump-start-timeout-with-stale-buffer"
+    elif status == 0:
+        classification = "dump-start-timeout"
+    elif duplicate:
+        classification = "stale-buffer"
+    elif not parsed or not complete:
+        classification = "incomplete-capture"
+    else:
+        classification = "fresh"
+    return reasons, classification
+
+
+def attempt_artifact_filename(filename: str, attempt: int, accepted: bool) -> str:
+    """Give every rejected attempt a non-colliding evidence filename."""
+    if accepted:
+        return filename
+    path = Path(filename)
+    return f"{path.stem}.attempt-{attempt}{path.suffix}"
 
 
 def append_manifest(path: Path, record: dict) -> None:
@@ -138,14 +190,14 @@ def capture_attempt(
     g3_transport: int,
     v1_transport: int,
     seen_hashes: set[str],
+    recovery: dict[str, object] | None = None,
 ) -> tuple[bool, bool, str | None]:
     """Return accepted, recoverable, reason."""
     if slot.nf not in ALLOWED_NF or slot.mask not in (0x04, 0x0C):
         raise RuntimeError("matrix contains an unapproved radio parameter")
 
     tune_status = adb(g3_transport, f"{CTL} tune 0x{slot.nf:04x}")
-    tune_match = TUNE_RE.search(tune_status)
-    if not tune_match or any(int(value, 16) != expected for value, expected in zip(tune_match.groups()[:3], (slot.nf, 0, slot.nf))):
+    if not tune_succeeded(tune_status, slot.nf):
         raise RuntimeError(f"tune validation failed: {tune_status}")
     time.sleep(0.5)
 
@@ -154,17 +206,18 @@ def capture_attempt(
     remote = f"{remote_dir}/{slot.sequence:03d}-a{attempt}.iq"
     adb(g3_transport, f"test ! -e '{remote}'", timeout=10)
     iq_start = utc_now()
+    iq_t0 = time.monotonic()
     iq_status = adb(
         g3_transport,
         f"{CTL} iq '{remote}' 0x140000 0x00103100 0x{slot.mask:02x}",
         timeout=20,
     )
+    iq_elapsed_ms = round((time.monotonic() - iq_t0) * 1000.0, 1)
     iq_end = utc_now()
     iq_match = IQ_RE.search(iq_status.splitlines()[0] if iq_status else "")
     status = int(iq_match.group(1), 16) if iq_match else 0
     reported = int(iq_match.group(3)) if iq_match else 0
 
-    final_base = run_dir if attempt > 1 else run_dir
     part = run_dir / (slot.filename + f".a{attempt}.part")
     pull = subprocess.run(
         ["adb", "-t", str(g3_transport), "pull", remote, str(part)],
@@ -179,27 +232,20 @@ def capture_attempt(
 
     post, post_raw = telemetry(v1_transport, after_ssfn=int(pre["ssfn"]), deadline=1.6)
     post_utc = utc_now()
-    reasons: list[str] = []
-    if pull.returncode != 0 or not part.exists():
-        reasons.append("pull failed")
     file_size = part.stat().st_size if part.exists() else 0
     sha = hashlib.sha256(part.read_bytes()).hexdigest() if part.exists() else None
     facts = validator._inspect_iq(part)[2] if part.exists() and file_size % 8 == 0 else None
-    if iq_match is None:
-        reasons.append("unparseable IQ status")
-    if status == 0:
-        reasons.append("IQ_CAPTURE status was zero")
-    if reported != CAPTURE_BYTES or file_size != CAPTURE_BYTES:
-        reasons.append(f"short IQ capture reported={reported} pulled={file_size}")
-    if sha and sha in seen_hashes:
-        reasons.append("duplicate IQ SHA-256")
-    stale_or_incomplete = (
-        iq_match is None
-        or status == 0
-        or reported != CAPTURE_BYTES
-        or file_size != CAPTURE_BYTES
-        or (sha is not None and sha in seen_hashes)
+    reasons, capture_classification = classify_capture_result(
+        parsed=iq_match is not None,
+        status=status,
+        reported=reported,
+        file_size=file_size,
+        sha=sha,
+        seen_hashes=seen_hashes,
     )
+    if pull.returncode != 0 or not part.exists():
+        reasons.insert(0, "pull failed")
+    stale_or_incomplete = capture_classification != "fresh"
     # A stale buffer can retain the previous attempt's antenna packing.  Do not
     # interpret its lanes as the newly requested mask; status/hash/size already
     # reject it.  Lane validation applies only to a fresh complete payload.
@@ -219,12 +265,11 @@ def capture_attempt(
     accepted = not reasons
     base = run_dir if accepted else run_dir / "rejected"
     base.mkdir(exist_ok=True)
+    artifact_filename = attempt_artifact_filename(slot.filename, attempt, accepted)
+    destination = base / artifact_filename
     if part.exists():
-        destination = base / slot.filename
         os.replace(part, destination)
-    else:
-        destination = base / slot.filename
-    write_sidecars(base, slot, tune_status, iq_status or "(no IQ status)", pre, pre_raw, post, post_raw)
+    write_sidecars(base, artifact_filename, tune_status, iq_status or "(no IQ status)", pre, pre_raw, post, post_raw)
 
     record = {
         "run_id": run_id,
@@ -235,9 +280,13 @@ def capture_attempt(
         "accepted": accepted,
         "rejection_reason": None if accepted else "; ".join(reasons),
         "filename": slot.filename,
+        "artifact_filename": artifact_filename,
+        "capture_classification": capture_classification,
+        "recovery": recovery,
         "host_utc_pre": pre_utc,
         "iq_start_utc": iq_start,
         "iq_end_utc": iq_end,
+        "iq_elapsed_ms": iq_elapsed_ms,
         "host_utc_post": post_utc,
         "g3": {"identity": "e3t_zv902", "firmware": "01.00.1600", "build": "38460"},
         "v1": {"identity": "pigeon_wm150_gls", "software_version": "10.02.11.13"},
@@ -268,18 +317,25 @@ def capture_attempt(
     return accepted, recoverable, None if accepted else "; ".join(reasons)
 
 
-def _recover_tune(g3_transport: int, slot: validator.MatrixSlot) -> None:
+def _recover_tune(g3_transport: int, slot: validator.MatrixSlot) -> dict[str, object]:
     away = slot.nf + 4
     if away not in ALLOWED_NF:
         raise RuntimeError("stale recovery tune is outside allowlist")
     away_status = adb(g3_transport, f"{CTL} tune 0x{away:04x}")
-    if "status=0x00000000" not in away_status:
+    if not tune_succeeded(away_status, away):
         raise RuntimeError(f"stale recovery away tune failed: {away_status}")
     time.sleep(0.5)
     back_status = adb(g3_transport, f"{CTL} tune 0x{slot.nf:04x}")
-    if "status=0x00000000" not in back_status:
+    if not tune_succeeded(back_status, slot.nf):
         raise RuntimeError(f"stale recovery return tune failed: {back_status}")
     time.sleep(0.5)
+    return {
+        "method": "away-back-tune",
+        "away_nf": f"0x{away:04x}",
+        "away_status": away_status,
+        "back_nf": f"0x{slot.nf:04x}",
+        "back_status": back_status,
+    }
 
 
 def main() -> int:
@@ -364,8 +420,9 @@ def main() -> int:
                 f"mask=0x{slot.mask:02x} attempt={attempt}",
                 flush=True,
             )
+            recovery: dict[str, object] | None = None
             if attempt == 2:
-                _recover_tune(args.g3_transport, slot)
+                recovery = _recover_tune(args.g3_transport, slot)
             accepted, recoverable, reason = capture_attempt(
                 slot=slot,
                 attempt=attempt,
@@ -375,13 +432,14 @@ def main() -> int:
                 g3_transport=args.g3_transport,
                 v1_transport=args.v1_transport,
                 seen_hashes=seen_hashes,
+                recovery=recovery,
             )
             if accepted:
                 accepted_sequences.add(slot.sequence)
                 continue
             if attempt != 1 or not recoverable:
                 raise RuntimeError(f"sequence {slot.sequence} rejected: {reason}")
-            _recover_tune(args.g3_transport, slot)
+            recovery = _recover_tune(args.g3_transport, slot)
             accepted, _, reason = capture_attempt(
                 slot=slot,
                 attempt=2,
@@ -391,6 +449,7 @@ def main() -> int:
                 g3_transport=args.g3_transport,
                 v1_transport=args.v1_transport,
                 seen_hashes=seen_hashes,
+                recovery=recovery,
             )
             if not accepted:
                 raise RuntimeError(f"sequence {slot.sequence} recovery failed: {reason}")

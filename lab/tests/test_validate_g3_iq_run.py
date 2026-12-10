@@ -233,3 +233,24 @@ def test_duplicate_payload_hash_is_rejected(tmp_path: Path) -> None:
     )
     result = validator.validate_run(run_dir)
     assert any("SHA-256 duplicates manifest line 1" in error for error in result.errors)
+
+
+def test_rejected_attempt_may_use_distinct_artifact_basename() -> None:
+    slot = validator.EXPECTED_MATRIX[5]
+    record = _record(slot, _payload(slot, short=True), accepted=False, attempt=2)
+    artifact = slot.filename.removesuffix(".iq") + ".attempt-2.iq"
+    record["artifact_filename"] = artifact
+    result = validator.ValidationResult(Path("synthetic"))
+    assert validator._artifact_filename(record, slot, 7, result) == artifact
+    assert result.errors == []
+
+
+def test_accepted_attempt_cannot_rename_canonical_artifact() -> None:
+    slot = validator.EXPECTED_MATRIX[0]
+    record = _record(slot, _payload(slot))
+    record["artifact_filename"] = "renamed.iq"
+    result = validator.ValidationResult(Path("synthetic"))
+    assert validator._artifact_filename(record, slot, 1, result) == slot.filename
+    assert result.errors == [
+        "manifest.jsonl:1: accepted artifact_filename must equal the canonical filename"
+    ]

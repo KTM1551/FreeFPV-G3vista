@@ -1,0 +1,48 @@
+# Private device and RF artifacts
+/dumps/
+/captures/
+/secrets/
+/work/
+*.iq
+*.pcap
+*.pcapng
+*.h264
+*.264
+*.mp4
+
+# External and nested source checkouts
+/external/
+/ref/
+/tinkerglass/
+
+# Python/editor caches
+.DS_Store
+**/.DS_Store
+.venv/
+.pytest_cache/
+**/.pytest_cache/
+**/__pycache__/
+*.py[cod]
+
+# JavaScript/build output
+node_modules/
+out/
+build/
+relay/build/
+*.zip
+
+# Locally built target binaries
+tools/native/dvtap
+tools/native/dvtap_dyn
+tools/native/dvtap_uav
+tools/native/pmemdump
+tools/native/procpeek
+tools/p1trace/*.so
+
+# Third-party reference images; findings stay as text
+research/images/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.part

@@ -157,3 +157,5 @@ Scope and exceptions (MIT cannot relicense code that isn't the author's):
   remains **AGPL-3.0-or-later** (`integrations/tinkerglass/AGPL-3.0.txt`).
 - DJI firmware images and device dumps are **DJI's** copyrighted material, included
   only for private interoperability research on the author's own hardware.
+
+  **CREDIT: Eklavya Sehraway**

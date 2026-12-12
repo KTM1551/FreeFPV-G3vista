@@ -1,0 +1,4 @@
+session=rosetta1  date=2026-12-10T01:55:38Z
+link: DlFreq 2584 (=5770.5 MHz, G3 nf 0xa18), DlBw 5 (20 MHz), DlMCS 22, sync 1
+ssfn during capture: ~0xa14a9..0xa17ab (subframe counter, likely AES-CTR input)
+br_key (AES-256, this session) -> secrets/rosetta1.key

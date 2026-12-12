@@ -1,0 +1,139 @@
+{
+  "stage": "linked",
+  "start_utc": "2026-12-11T23:31:33.749Z",
+  "v1": [
+    {
+      "utc": "2026-12-11T23:31:34.588Z",
+      "sync": 1,
+      "ssfn": 7342843,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 38.747787,
+      "dschErr": 0
+    },
+    {
+      "utc": "2026-12-11T23:31:36.080Z",
+      "sync": 1,
+      "ssfn": 7344383,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 38.137051,
+      "dschErr": 0
+    },
+    {
+      "utc": "2026-12-11T23:31:37.483Z",
+      "sync": 1,
+      "ssfn": 7345592,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 36.418861,
+      "dschErr": 0
+    },
+    {
+      "utc": "2026-12-11T23:31:38.992Z",
+      "sync": 1,
+      "ssfn": 7347133,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 37.721725,
+      "dschErr": 0
+    },
+    {
+      "utc": "2026-12-11T23:31:40.392Z",
+      "sync": 1,
+      "ssfn": 7348573,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 38.07478,
+      "dschErr": 0
+    },
+    {
+      "utc": "2026-12-11T23:31:41.862Z",
+      "sync": 1,
+      "ssfn": 7350123,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 39.157623,
+      "dschErr": 0
+    }
+  ],
+  "g3": [
+    {
+      "utc": "2026-12-11T23:31:34.681Z",
+      "planes": [
+        {
+          "vop": 0,
+          "plane": 4,
+          "kind": "video",
+          "status": "disabled"
+        },
+        {
+          "vop": 0,
+          "plane": 5,
+          "kind": "gfx0",
+          "status": "enabled"
+        },
+        {
+          "vop": 0,
+          "plane": 6,
+          "kind": "gfx1",
+          "status": "enabled"
+        },
+        {
+          "vop": 1,
+          "plane": 4,
+          "kind": "video",
+          "status": "disabled"
+        },
+        {
+          "vop": 1,
+          "plane": 5,
+          "kind": "gfx0",
+          "status": "disabled"
+        }
+      ]
+    },
+    {
+      "utc": "2026-12-11T23:31:41.949Z",
+      "planes": [
+        {
+          "vop": 0,
+          "plane": 4,
+          "kind": "video",
+          "status": "disabled"
+        },
+        {
+          "vop": 0,
+          "plane": 5,
+          "kind": "gfx0",
+          "status": "enabled"
+        },
+        {
+          "vop": 0,
+          "plane": 6,
+          "kind": "gfx1",
+          "status": "enabled"
+        },
+        {
+          "vop": 1,
+          "plane": 4,
+          "kind": "video",
+          "status": "disabled"
+        },
+        {
+          "vop": 1,
+          "plane": 5,
+          "kind": "gfx0",
+          "status": "disabled"
+        }
+      ]
+    }
+  ],
+  "end_utc": "2026-12-11T23:31:41.950Z"
+}

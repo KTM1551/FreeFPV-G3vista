@@ -155,14 +155,24 @@ def symbol_starts(seg: np.ndarray, n_fft: int, n_cp: int) -> int:
 
 
 def demod_symbols(x: np.ndarray, fs: float, bursts, n_fft: int, n_cp: int, cfo_hz: float) -> np.ndarray:
-    """FFT of every whole symbol in every burst after CFO correction: rows = symbols, cols = bins."""
+    """FFT whole valid symbols after CFO correction; reject impossible CP models."""
+    if n_fft <= 0 or n_cp < 0:
+        return np.zeros((0, max(n_fft, 0)), np.complex64)
     P = n_fft + n_cp
+    if P <= 0:
+        return np.zeros((0, max(n_fft, 0)), np.complex64)
     rows = []
     for s, l in bursts:
+        if l < P:
+            continue
         seg = x[s:s + l] * np.exp(-2j * np.pi * cfo_hz * (s + np.arange(l)) / fs).astype(np.complex64)
         t0 = symbol_starts(seg, n_fft, n_cp)
         for t in range(t0, l - P + 1, P):
-            rows.append(np.fft.fft(seg[t + n_cp:t + n_cp + n_fft]))
+            useful_start = t + n_cp
+            useful_end = useful_start + n_fft
+            if useful_start < 0 or useful_end > seg.size:
+                continue
+            rows.append(np.fft.fft(seg[useful_start:useful_end]))
     return np.array(rows) if rows else np.zeros((0, n_fft), np.complex64)
 
 

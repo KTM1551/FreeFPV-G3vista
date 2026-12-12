@@ -1,0 +1,33 @@
+rootfs / rootfs rw,seclabel,size=75448k,nr_inodes=18862 0 0
+tmpfs /dev tmpfs rw,seclabel,nosuid,relatime,mode=755 0 0
+devpts /dev/pts devpts rw,seclabel,relatime,mode=600,ptmxmode=000 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,seclabel,relatime 0 0
+selinuxfs /sys/fs/selinux selinuxfs rw,relatime 0 0
+tmpfs /tmp tmpfs rw,seclabel,relatime,size=32768k 0 0
+tmpfs /var tmpfs rw,seclabel,relatime,size=2048k 0 0
+none /sys/kernel/debug debugfs rw,seclabel,relatime 0 0
+none /sys/kernel/config configfs rw,relatime 0 0
+adb /dev/usb-ffs/adb functionfs rw,relatime 0 0
+bulk /dev/usb-ffs/bulk functionfs rw,relatime 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/mirror/system /system ext4 ro,seclabel,relatime,data=ordered 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/mirror/vendor /vendor ext4 ro,seclabel,relatime,data=ordered 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/by-name/userdata /data ext4 rw,seclabel,nosuid,nodev,noatime,discard,noauto_da_alloc,data=ordered 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/by-name/blackbox /blackbox ext4 rw,seclabel,relatime,block_validity,delalloc,barrier,user_xattr,acl 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/by-name/blackbox /proc/cmdline ext4 rw,seclabel,relatime,block_validity,delalloc,barrier,user_xattr,acl 0 0
+/dev/loop0 /system ext4 rw,seclabel,relatime,data=ordered 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/by-name/cache /cache ext4 rw,seclabel,relatime,data=ordered 0 0
+/dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/by-name/factory /factory_data ext4 rw,seclabel,relatime,block_validity,delalloc,barrier,user_xattr,acl 0 0
+Filesystem               Size     Used     Free   Blksize
+/                       73.7M     1.4M    72.3M   4096
+/dev                    74.6M   364.0K    74.2M   4096
+/tmp                    32.0M    24.0K    32.0M   4096
+/var                     2.0M     4.0K     2.0M   4096
+/system                245.9M   130.6M   115.4M   4096
+/vendor                122.0M     1.5M   120.5M   4096
+/data                  495.9M    40.3M   455.6M   4096
+/blackbox                1.5G   886.8M   625.1M   4096
+/proc/cmdline            1.5G   886.8M   625.1M   4096
+/system                245.9M   130.6M   115.4M   4096
+/cache                 248.0M   103.8M   144.2M   4096
+/factory_data           31.0M    40.0K    30.9M   4096

@@ -1,0 +1,1217 @@
+{
+  "scope": "Compare verified Vista TB boundaries with the media-capable G3 MAC readers, offline.\n\nStart at the stock packet wrappers, before the in-place hardware job and RLC\ncompletion. The radio mode and status are fixtures. No G3 SDU class or live\nsession is supplied. The result applies to direct byte input in the two orders.",
+  "cp_sha256": "9ce64693bebd63d59e0294cb87279cbe533d6702c543c78302559974f3fd2e9e",
+  "dispatch": {
+    "type_14_classes_by_field": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      3,
+      9
+    ],
+    "types_10_and_15_class": 12,
+    "status_object_storage": "fixed slot, stride 0x114 per radio; attached by HLC setup",
+    "readers_with_only_types_14_or_15": [
+      "0x22518",
+      "0x23c40"
+    ]
+  },
+  "native_controls": [
+    {
+      "wrapper": "0x223c4",
+      "reader": "0x23938",
+      "return_code": 0,
+      "spans": [
+        {
+          "type": 13,
+          "sdu_class": 6,
+          "sequence": 37,
+          "fragment": 0,
+          "final": true,
+          "header_offset": 6,
+          "payload_offset": 12,
+          "length": 32
+        }
+      ],
+      "test_status_flags": null,
+      "status_observed_at_test": null,
+      "hardware_request": {
+        "base_offset": 0,
+        "in_place": true,
+        "length": 48,
+        "boundary_fields": [
+          12,
+          0
+        ],
+        "executed": false
+      }
+    },
+    {
+      "wrapper": "0x22460",
+      "reader": "0x23aa8",
+      "return_code": 0,
+      "spans": [
+        {
+          "type": 0,
+          "sdu_class": 1,
+          "sequence": 37,
+          "fragment": 0,
+          "final": true,
+          "header_offset": 2,
+          "payload_offset": 7,
+          "length": 32
+        }
+      ],
+      "test_status_flags": null,
+      "status_observed_at_test": null,
+      "hardware_request": {
+        "base_offset": 0,
+        "in_place": true,
+        "length": 43,
+        "boundary_fields": [
+          7,
+          0
+        ],
+        "executed": false
+      }
+    },
+    {
+      "wrapper": "0x22460",
+      "reader": "0x23f74",
+      "return_code": 0,
+      "spans": [
+        {
+          "type": 2,
+          "sdu_class": 1,
+          "sequence": 37,
+          "fragment": 0,
+          "final": true,
+          "header_offset": 3,
+          "payload_offset": 8,
+          "length": 32
+        }
+      ],
+      "test_status_flags": [
+        0,
+        0
+      ],
+      "status_observed_at_test": 2,
+      "hardware_request": {
+        "base_offset": 0,
+        "in_place": true,
+        "length": 300,
+        "boundary_fields": [
+          8,
+          0
+        ],
+        "executed": false
+      }
+    }
+  ],
+  "captures": [
+    {
+      "source": "01.iq",
+      "sha256": "ee73d25f061146bdf54557a10e5e884b6da96c49c096042794f6f88fa909f60a",
+      "transmissions": [
+        {
+          "sample": 12178,
+          "side": 1,
+          "mcs": 22,
+          "rv": 0,
+          "transport_sha256": "c17d601290ffa18abcd67804fad1f4129248913118cd55b1fec27712669b715f",
+          "crc24b_passed": 6,
+          "crc24a_passed": true,
+          "vista_fragments": [
+            {
+              "payload_offset": 7,
+              "length": 4340,
+              "sequence": 43546,
+              "fragment": 1,
+              "final": false
+            }
+          ],
+          "views": {
+            "vista_mac_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ],
+            "phy_output_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 2,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ]
+          }
+        },
+        {
+          "sample": 104338,
+          "side": 1,
+          "mcs": 22,
+          "rv": 0,
+          "transport_sha256": "db467d9f416a35330eaaf7d72c73fa8d7f3d99995ff53fc0351ae9c7f0cf13c4",
+          "crc24b_passed": 6,
+          "crc24a_passed": true,
+          "vista_fragments": [
+            {
+              "payload_offset": 7,
+              "length": 4106,
+              "sequence": 43547,
+              "fragment": 1,
+              "final": true
+            },
+            {
+              "payload_offset": 4119,
+              "length": 228,
+              "sequence": 43548,
+              "fragment": 0,
+              "final": false
+            }
+          ],
+          "views": {
+            "vista_mac_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ],
+            "phy_output_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 2,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "02.iq",
+      "sha256": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+      "transmissions": [
+        {
+          "sample": 12121,
+          "side": 1,
+          "mcs": 20,
+          "rv": 0,
+          "transport_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+          "crc24b_passed": 5,
+          "crc24a_passed": true,
+          "vista_fragments": [
+            {
+              "payload_offset": 7,
+              "length": 98,
+              "sequence": 44773,
+              "fragment": 1,
+              "final": true
+            },
+            {
+              "payload_offset": 111,
+              "length": 2530,
+              "sequence": 44774,
+              "fragment": 0,
+              "final": true
+            }
+          ],
+          "views": {
+            "vista_mac_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  0,
+                  0
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  0,
+                  1
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  1,
+                  0
+                ],
+                "status_observed_at_test": 0,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  1,
+                  1
+                ],
+                "status_observed_at_test": 1,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ],
+            "phy_output_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  0,
+                  0
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    0
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  0,
+                  1
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    0
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  1,
+                  0
+                ],
+                "status_observed_at_test": 0,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    0
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  1,
+                  1
+                ],
+                "status_observed_at_test": 1,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    588
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              }
+            ]
+          }
+        },
+        {
+          "sample": 42842,
+          "side": 1,
+          "mcs": 16,
+          "rv": 2,
+          "transport_sha256": "f24b6039bef8c68842ae55be24926ceb344467cbd7d184b7f7a75d221f10bc40",
+          "crc24b_passed": 4,
+          "crc24a_passed": true,
+          "vista_fragments": [
+            {
+              "payload_offset": 7,
+              "length": 2539,
+              "sequence": 44772,
+              "fragment": 1,
+              "final": true
+            }
+          ],
+          "views": {
+            "vista_mac_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 2,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ],
+            "phy_output_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 2,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ]
+          }
+        },
+        {
+          "sample": 104281,
+          "side": 1,
+          "mcs": 20,
+          "rv": 2,
+          "transport_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+          "crc24b_passed": 5,
+          "crc24a_passed": true,
+          "vista_fragments": [
+            {
+              "payload_offset": 7,
+              "length": 98,
+              "sequence": 44773,
+              "fragment": 1,
+              "final": true
+            },
+            {
+              "payload_offset": 111,
+              "length": 2530,
+              "sequence": 44774,
+              "fragment": 0,
+              "final": true
+            }
+          ],
+          "views": {
+            "vista_mac_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  0,
+                  0
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  0,
+                  1
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  1,
+                  0
+                ],
+                "status_observed_at_test": 0,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 4,
+                "spans": [],
+                "test_status_flags": [
+                  1,
+                  1
+                ],
+                "status_observed_at_test": 1,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              }
+            ],
+            "phy_output_bytes": [
+              {
+                "wrapper": "0x223c4",
+                "reader": "0x23938",
+                "return_code": 5,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23aa8",
+                "return_code": 8,
+                "spans": [],
+                "test_status_flags": null,
+                "status_observed_at_test": null,
+                "hardware_request": null,
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  0,
+                  0
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    0
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  0,
+                  1
+                ],
+                "status_observed_at_test": 2,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    0
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  1,
+                  0
+                ],
+                "status_observed_at_test": 0,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    0
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              },
+              {
+                "wrapper": "0x22460",
+                "reader": "0x23f74",
+                "return_code": 0,
+                "spans": [
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 3,
+                    "payload_offset": 18,
+                    "length": 129
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 6,
+                    "payload_offset": 147,
+                    "length": 184
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 9,
+                    "payload_offset": 331,
+                    "length": 162
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 12,
+                    "payload_offset": 493,
+                    "length": 95
+                  },
+                  {
+                    "type": 10,
+                    "sdu_class": 12,
+                    "sequence": 0,
+                    "fragment": 0,
+                    "final": true,
+                    "header_offset": 15,
+                    "payload_offset": 588,
+                    "length": 223
+                  }
+                ],
+                "test_status_flags": [
+                  1,
+                  1
+                ],
+                "status_observed_at_test": 1,
+                "hardware_request": {
+                  "base_offset": 0,
+                  "in_place": true,
+                  "length": 3622,
+                  "boundary_fields": [
+                    18,
+                    588
+                  ],
+                  "executed": false
+                },
+                "matching_vista_fragments": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+[    0.000000] c0 0 (swapper) Booting Linux on physical CPU 0x0
+[    0.000000] c0 0 (swapper) Linux version 4.9.130-645274-g4a83e11 (jenkins@sh-ms14-in) (gcc version 4.9.x-google 20140827 (prerelease) (GCC) ) #1 SMP PREEMPT Tue Jun 23 04:23:20 CST 2020
+[    0.000000] c0 0 (swapper) CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d
+[    0.000000] c0 0 (swapper) CPU: div instructions available: patching division code
+[    0.000000] c0 0 (swapper) CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] c0 0 (swapper) OF: fdt:Machine model: DJI Pigeon WM150 GLASS V5
+[    0.000000] c0 0 (swapper) bootconsole [earlycon0] enabled
+[    0.000000] c0 0 (swapper) kmemleak: Kernel memory leak detector disabled
+[    0.000000] c0 0 (swapper) Memory policy: Data cache writealloc
+[    0.000000] c0 0 (swapper) On node 0 totalpages: 75776
+[    0.000000] c0 0 (swapper) free_area_init_node: node 0, pgdat c0e76780, node_mem_map c76f8000
+[    0.000000] c0 0 (swapper)   Normal zone: 288 pages used for memmap
+[    0.000000] c0 0 (swapper)   Normal zone: 0 pages reserved
+[    0.000000] c0 0 (swapper)   Normal zone: 32768 pages, LIFO batch:7
+[    0.000000] c0 0 (swapper)   HighMem zone: 43008 pages, LIFO batch:7
+[    0.000000] c0 0 (swapper) psci: probing for conduit method from DT.
+[    0.000000] c0 0 (swapper) psci: PSCIv1.0 detected in firmware.
+[    0.000000] c0 0 (swapper) psci: Using standard PSCI v0.2 function IDs
+[    0.000000] c0 0 (swapper) psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] c0 0 (swapper) psci: SMC Calling Convention v1.0
+[    0.000000] c0 0 (swapper) percpu: Embedded 15 pages/cpu @c76cf000 s31104 r8192 d22144 u61440
+[    0.000000] c0 0 (swapper) pcpu-alloc: s31104 r8192 d22144 u61440 alloc=15*4096
+[    0.000000] c0 0 (swapper) pcpu-alloc: [0] 0 
+[    0.000000] c0 0 (swapper) Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 75488
+[    0.000000] c0 0 (swapper) Kernel command line: console=ttyS0,921600 mem=1024M vmalloc=888M user_debug=255 earlyprintk clk_ignore_unused firmware_class.path=/vendor/firmware uio_pdrv_genirq.of_id=generic-uio kmemleak=off androidboot.hardware=pigeon mp_state=production  chip_sn=0b16c838344d393454 board_sn=1BSCH8B00803FB production_sn=1HLDH8JBH1RN83 security=selinux androidboot.selinux=enforcing androidboot.slot_suffix=1 androidboot.hw_version=03.05.00 onetime_state=ffff0002 androidboot.verity=0 androidboot.secure_debug=1 wifi_key=5b04dc4e @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[    0.000000] c0 0 (swapper) PID hash table entries: 512 (order: -1, 2048 bytes)
+[    0.000000] c0 0 (swapper) Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)
+[    0.000000] c0 0 (swapper) Inode-cache hash table entries: 8192 (order: 3, 32768 bytes)
+[    0.000000] c0 0 (swapper) Memory: 150896K/303104K available (8192K kernel code, 561K rwdata, 2612K rodata, 1024K init, 1401K bss, 152208K reserved, 0K cma-reserved, 38912K highmem)
+[    0.000000] c0 0 (swapper) Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     fixmap  : 0xffc00000 - 0xfff00000   (3072 kB)
+[    0.000000]     vmalloc : 0xc8800000 - 0xff800000   ( 880 MB)
+[    0.000000]     lowmem  : 0xc0000000 - 0xc8000000   ( 128 MB)
+[    0.000000]     pkmap   : 0xbfe00000 - 0xc0000000   (   2 MB)
+[    0.000000]     modules : 0xbf000000 - 0xbfe00000   (  14 MB)
+[    0.000000]       .text : 0xc0008000 - 0xc0900000   (9184 kB)
+[    0.000000]       .init : 0xc0d00000 - 0xc0e00000   (1024 kB)
+[    0.000000]       .data : 0xc0e00000 - 0xc0e8c528   ( 562 kB)
+[    0.000000]        .bss : 0xc0e8e000 - 0xc0fec77c   (1402 kB)
+[    0.000000] c0 0 (swapper) SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] c0 0 (swapper/0) Preemptible hierarchical RCU implementation.
+[    0.000000] c0 0 (swapper/0) 	Build-time adjustment of leaf fanout to 32.
+[    0.000000] c0 0 (swapper/0) 	RCU restricting CPUs from NR_CPUS=4 to nr_cpu_ids=1.
+[    0.000000] c0 0 (swapper/0) RCU: Adjusting geometry for rcu_fanout_leaf=32, nr_cpu_ids=1
+[    0.000000] c0 0 (swapper/0) NR_IRQS:16 nr_irqs:16 16
+[    0.000000] c0 0 (swapper/0) sys_pll is enabled @ 1196000000
+[    0.000000] c0 0 (swapper/0) acpu_pll is enabled @ 1196000000
+[    0.000000] c0 0 (swapper/0) clk_pll_setrate acpu_pll is enabled, ignore the setrate!
+[    0.000000] c0 0 (swapper/0) ddr_pll is enabled @ 598000000
+[    0.000000] c0 0 (swapper/0) lcdc_pll is enabled @ 728000000
+[    0.000000] c0 0 (swapper/0) clk_pll_setrate lcdc_pll is enabled, ignore the setrate!
+[    0.000000] c0 0 (swapper/0) dsp_pll is enabled @ 1378000000
+[    0.000000] c0 0 (swapper/0) media_pll is enabled @ 1497000000
+[    0.000000] c0 0 (swapper/0) mipi_pll is not enabled
+[    0.000000] c0 0 (swapper/0) arm_arch_timer: Architected cp15 timer(s) running at 4.00MHz (phys).
+[    0.000000] c0 0 (swapper/0) clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1d854df40, max_idle_ns: 881590404240 ns
+[    0.000007] c0 0 (swapper/0) sched_clock: 56 bits at 4MHz, resolution 250ns, wraps every 2199023255500ns
+[    0.001378] c0 0 (swapper/0) Switching to timer-based delay loop, resolution 250ns
+[    0.003106] c0 0 (swapper/0) Calibrating delay loop (skipped), value calculated using timer frequency.. 8.00 BogoMIPS (lpj=40000)
+[    0.004584] c0 0 (swapper/0) pid_max: default: 32768 minimum: 301
+[    0.005584] c0 0 (swapper/0) Security Framework initialized
+[    0.006400] c0 0 (swapper/0) SELinux:  Initializing.
+[    0.007233] c0 0 (swapper/0) SELinux:  Starting in permissive mode
+[    0.007269] c0 0 (swapper/0) Mount-cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.008443] c0 0 (swapper/0) Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.010608] c0 0 (swapper/0) CPU: Testing write buffer coherency: ok
+[    0.011359] c0 0 (swapper/0) ftrace: allocating 26824 entries in 79 pages
+[    0.048699] c0 1 (swapper/0) CPU0: update cpu_capacity 1024
+[    0.049524] c0 1 (swapper/0) CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+[    0.050613] c0 1 (swapper/0) Setting up static identity map for 0x100000 - 0x100058
+[    0.168413] c0 1 (swapper/0) Brought up 1 CPUs
+[    0.169074] c0 1 (swapper/0) SMP: Total of 1 processors activated (8.00 BogoMIPS).
+[    0.170172] c0 1 (swapper/0) CPU: All CPU(s) started in SVC mode.
+[    0.171109] c0 1 (swapper/0) CPU0: update max cpu_capacity 1024
+[    0.189272] c0 1 (swapper/0) VFP support v0.3: implementor 41 architecture 2 part 30 variant 7 rev 5
+[    0.190789] c0 1 (swapper/0) clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.192429] c0 1 (swapper/0) futex hash table entries: 256 (order: 2, 16384 bytes)
+[    0.193690] c0 1 (swapper/0) pinctrl core: initialized pinctrl subsystem
+[    0.195702] c0 1 (swapper/0) NET: Registered protocol family 16
+[    0.198185] c0 1 (swapper/0) DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.199450] c0 1 (swapper/0) reset source: a7(0x0) sw(0xd4)
+[    0.200261] c0 1 (swapper/0) boot reason: 
+[    0.200618] c0 1 (swapper/0) (Cold Boot) 
+[    0.201207] c0 1 (swapper/0) 
+[    0.202554] c0 1 (swapper/0) kpanic mmc prepare
+[    0.203529] c0 1 (swapper/0) Android kernel panic handler initialized
+[    0.215974] c0 1 (swapper/0) irq: no irq domain found for /soc/apb@f0a00000/gpio0@f0a08000/gpio-controller@0 !
+[    0.217627] c0 1 (swapper/0) irq: no irq domain found for /soc/apb@f0a00000/gpio1@f0a09000/gpio-controller@0 !
+[    0.221603] c0 1 (swapper/0) hw-breakpoint: Failed to enable monitor mode on CPU 0.
+[    0.301500] c0 1 (swapper/0) dw_axi_dmac f040c000.dmac0: DesignWare DMA Controller, 8 channels
+[    0.303001] c0 1 (swapper/0) fulldump_init: fulldump,device-start not found
+[    0.304014] c0 1 (swapper/0) fulldump_init: fulldump,device-offset not found
+[    0.305037] c0 1 (swapper/0) fulldump_init: fulldump,device-end not found
+[    0.306023] c0 1 (swapper/0) fulldump_init: fulldump,total-low-mem not found
+[    0.307049] c0 1 (swapper/0) fulldump initilized with device start(0x336000000),device end(0x376000000), mem start(0xc0000000), totalmem(0x24100000)
+[    0.309899] c0 1 (swapper/0) SCSI subsystem initialized
+[    0.310963] c0 1 (swapper/0) usbcore: registered new interface driver usbfs
+[    0.312042] c0 1 (swapper/0) usbcore: registered new interface driver hub
+[    0.313126] c0 1 (swapper/0) usbcore: registered new device driver usb
+[    0.314310] c0 1 (swapper/0) i2c_designware f0a10000.i2c0: could not find pctldev for node /soc/apb@f0a00000/pinmux@f0a41000/i2c0_pmx_func, deferring probe
+[    0.316341] c0 1 (swapper/0) i2c_designware f0a11000.i2c1: could not find pctldev for node /soc/apb@f0a00000/pinmux@f0a41000/i2c1_pmx_func, deferring probe
+[    0.318364] c0 1 (swapper/0) i2c_designware f0a12000.i2c2: could not find pctldev for node /soc/apb@f0a00000/pinmux@f0a41000/i2c2_pmx_func, deferring probe
+[    0.320423] c0 1 (swapper/0) i2c_designware f0a13000.i2c3: could not find pctldev for node /soc/apb@f0a00000/pinmux@f0a41000/i2c3_pmx_func, deferring probe
+[    0.322448] c0 1 (swapper/0) i2c_designware f0a14000.i2c4: could not find pctldev for node /soc/apb@f0a00000/pinmux@f0a41000/i2c4_pmx_func, deferring probe
+[    0.324472] c0 1 (swapper/0) i2c_designware f0a15000.i2c5: could not find pctldev for node /soc/apb@f0a00000/pinmux@f0a41000/i2c5_pmx_func, deferring probe
+[    0.326542] c0 1 (swapper/0) media: Linux media interface: v0.10
+[    0.327472] c0 1 (swapper/0) Linux video capture interface: v2.00
+[    0.328693] c0 1 (swapper/0) Advanced Linux Sound Architecture Driver Initialized.
+[    0.351337] c0 1 (swapper/0) clocksource: Switched to clocksource arch_sys_counter
+[    0.408173] c0 1 (swapper/0) NET: Registered protocol family 2
+[    0.409880] c0 1 (swapper/0) TCP established hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.411121] c0 1 (swapper/0) TCP bind hash table entries: 1024 (order: 2, 20480 bytes)
+[    0.412392] c0 1 (swapper/0) TCP: Hash tables configured (established 1024 bind 1024)
+[    0.413645] c0 1 (swapper/0) UDP hash table entries: 256 (order: 1, 12288 bytes)
+[    0.414745] c0 1 (swapper/0) UDP-Lite hash table entries: 256 (order: 1, 12288 bytes)
+[    0.416069] c0 1 (swapper/0) NET: Registered protocol family 1
+[    0.417270] c0 1 (swapper/0) Unpacking initramfs...
+[    0.460337] c0 1 (swapper/0) Freeing initrd memory: 764K
+[    0.463459] c0 1 (swapper/0) hw perfevents: enabled with armv7_cortex_a7 PMU driver, 5 counters available
+[    0.465945] c0 1 (swapper/0) audit: initializing netlink subsys (disabled)
+[    0.467019] c0 1 (swapper/0) audit: type=2000 audit(0.450:1): initialized
+[    0.481450] c0 1 (swapper/0) workingset: timestamp_bits=14 max_order=16 bucket_order=2
+[    0.495795] c0 1 (swapper/0) exFAT: Version 1.2.19
+[    0.496683] c0 1 (swapper/0) fuse init (API version 7.26)
+[    0.498053] c0 1 (swapper/0) SELinux:  Registering netfilter hooks
+[    0.503287] c0 1 (swapper/0) bounce: pool size: 64 pages
+[    0.504072] c0 1 (swapper/0) io scheduler noop registered
+[    0.504861] c0 1 (swapper/0) io scheduler deadline registered
+[    0.505968] c0 1 (swapper/0) io scheduler cfq registered (default)
+[    0.507650] c0 1 (swapper/0) pinctrl-single f0a41000.pinmux: 166 pins at pa c8869000 size 664
+[    0.511066] c0 1 (swapper/0) GPIO line 91 (Test gpio0) hogged as output/low
+[    0.514358] c0 1 (swapper/0) GPIO line 48 (Test gpio1) hogged as output/high
+[    0.517451] c0 1 (swapper/0) GPIO line 28 (Test gpio2) hogged as output/high
+[    0.519867] c0 1 (swapper/0) dji unrd driver initialized
+[    0.521226] c0 1 (swapper/0) Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.524436] c0 1 (swapper/0) console [ttyS0] disabled
+[    0.525246] c0 1 (swapper/0) f0a05000.uart5: ttyS0 at MMIO 0xf0a05000 (irq = 44, base_baud = 3250000) is a 16550A
+[    0.526778] c0 1 (swapper/0) console [ttyS0] enabled
+[    0.528193] c0 1 (swapper/0) bootconsole [earlycon0] disabled
+[    0.530501] c0 1 (swapper/0) f0a00000.uart0: ttyS1 at MMIO 0xf0a00000 (irq = 45, base_baud = 6229166) is a 16550A
+[    0.532605] c0 1 (swapper/0) On-Chip-Timer f0e09000.oct_3_84M: 4000000Hz clock source with id#0, mask:1FFFFF probe done
+[    0.691995] c0 1 (swapper/0) loop: module loaded
+[    0.693483] c0 1 (swapper/0) dw_spi_mmio f0a0b000.spi0: DMA init failed
+[    0.695495] c0 1 (swapper/0) dw_spi_mmio f0a0c000.spi1: DMA init failed
+[    0.697490] c0 1 (swapper/0) priv = 0xc73f7840
+[    0.751789] c0 1 (swapper/0) random: fast init done
+[    0.752922] c0 1 (swapper/0) init_config
+[    0.753901] c0 1 (swapper/0) gyro_config: --> 0x18
+[    0.754997] c0 1 (swapper/0) lpf: --> 0x3
+[    0.755987] c0 1 (swapper/0) sample_rate_div: --> 0x0
+[    0.757119] c0 1 (swapper/0) accl_config: --> 0x18
+[    0.758010] c0 1 (swapper/0) mpuirq_init
+[    0.758581] c0 1 (swapper/0) irq_gpio: 69
+[    0.758940] c0 1 (swapper/0) inv_mpu_configure_ring
+[    0.759683] c0 1 (swapper/0) mpu6500 is ready to go!
+[    0.760865] c0 1 (swapper/0) libphy: Fixed MDIO Bus: probed
+[    0.761765] c0 1 (swapper/0) usbcore: registered new interface driver cdc_ether
+[    0.762845] c0 1 (swapper/0) usbcore: registered new interface driver cdc_eem
+[    0.763892] c0 1 (swapper/0) usbcore: registered new interface driver net1080
+[    0.764938] c0 1 (swapper/0) usbcore: registered new interface driver rndis_host
+[    0.766020] c0 1 (swapper/0) usbcore: registered new interface driver cdc_subset
+[    0.767131] c0 1 (swapper/0) usbcore: registered new interface driver cdc_ncm
+[    0.781607] c0 1 (swapper/0) dji-otg f010c000.otg: successful probe dwc3 OTG device.
+[    0.784032] c0 1 (swapper/0) dwc3 f0100000.usb: initialize usb mode 3
+[    0.787663] c0 1 (swapper/0) usbcore: registered new interface driver cdc_acm
+[    0.788663] c0 1 (swapper/0) cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    0.790031] c0 1 (swapper/0) usbcore: registered new interface driver cdc_wdm
+[    0.791098] c0 1 (swapper/0) usbcore: registered new interface driver usb-storage
+[    0.792405] c0 1 (swapper/0) tusb320_i2c_init: entry
+[    0.793137] c0 1 (swapper/0) tusb320_i2c_init: end
+[    0.794062] c0 1 (swapper/0) i2c /dev entries driver
+[    0.796849] c0 1 (swapper/0) device-mapper: uevent: version 1.0.3
+[    0.798096] c0 1 (swapper/0) device-mapper: ioctl: 4.35.0-ioctl (2016-06-23) initialised: dm-devel@redhat.com
+[    0.811911] c0 1 (swapper/0) sdhci: Secure Digital Host Controller Interface driver
+[    0.812982] c0 1 (swapper/0) sdhci: Copyright(c) Pierre Ossman
+[    0.813796] c0 1 (swapper/0) sdhci-pltfm: SDHCI platform and OF driver helper
+[    0.815302] c0 1 (swapper/0) mmc0: Unknown controller version (5). You may experience problems.
+[    0.818133] c0 1 (swapper/0) mmc0: SDHCI controller on f0400000.dwmmc0 [f0400000.dwmmc0] using ADMA
+[    0.819698] c0 1 (swapper/0) sdhci-dji f0404000.dwsd: Got CD GPIO
+[    0.821192] c0 1 (swapper/0) usbcore: registered new interface driver usbhid
+[    0.822228] c0 1 (swapper/0) usbhid: USB HID core driver
+[    0.823320] c0 1 (swapper/0) ashmem: initialized
+[    0.824708] c0 1 (swapper/0) optee: probing for conduit method from DT.
+[    0.825940] c0 1 (swapper/0) optee: initialized driver
+[    0.827329] c0 1 (swapper/0) u32 classifier
+[    0.827918] c0 1 (swapper/0)     Actions configured
+[    0.828604] c0 1 (swapper/0) Netfilter messages via NETLINK v0.30.
+[    0.829829] c0 1 (swapper/0) nf_conntrack version 0.5.0 (3072 buckets, 12288 max)
+[    0.831281] c0 1 (swapper/0) ctnetlink v0.93: registering with nfnetlink.
+[    0.832564] c0 1 (swapper/0) xt_time: kernel timezone is -0000
+[    0.833643] c0 1 (swapper/0) ip_tables: (C) 2000-2006 Netfilter Core Team
+[    0.834688] c0 1 (swapper/0) arp_tables: arp_tables: (C) 2002 David S. Miller
+[    0.835717] c0 1 (swapper/0) Initializing XFRM netlink socket
+[    0.837360] c0 1 (swapper/0) NET: Registered protocol family 10
+[    0.851809] c0 1 (swapper/0) mip6: Mobile IPv6
+[    0.852465] c0 1 (swapper/0) ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    0.853611] c0 1 (swapper/0) sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    0.856261] c0 1 (swapper/0) NET: Registered protocol family 17
+[    0.857112] c0 1 (swapper/0) NET: Registered protocol family 15
+[    0.857940] c0 1 (swapper/0) lib80211: common routines for IEEE802.11 drivers
+[    0.858935] c0 1 (swapper/0) lib80211_crypt: registered algorithm 'NULL'
+[    0.858943] c0 1 (swapper/0) lib80211_crypt: registered algorithm 'WEP'
+[    0.858950] c0 1 (swapper/0) lib80211_crypt: registered algorithm 'CCMP'
+[    0.858958] c0 1 (swapper/0) lib80211_crypt: registered algorithm 'TKIP'
+[    0.859712] c0 1 (swapper/0) Registering SWP/SWPB emulation handler
+[    0.881298] c0 72 (kworker/0:2) mp5416 0-0069: mp5416_pmic_probe: found gpio 68 for power en
+[    0.883231] c0 72 (kworker/0:2) mp5416 0-0069: mp5416 VENDOR ID=0x8, OTP VERSION=0x1
+[    0.896072] c0 0 (swapper/0) mmc0: Got command interrupt 0x00000001 even though no command operation was in progress.
+[    0.897548] c0 0 (swapper/0) sdhci: =========== REGISTER DUMP (mmc0)===========
+[    0.898565] c0 0 (swapper/0) sdhci: Sys addr: 0x00000000 | Version:  0x00009705
+[    0.899582] c0 0 (swapper/0) sdhci: Blk size: 0x00000000 | Blk cnt:  0x00000000
+[    0.900599] c0 0 (swapper/0) sdhci: Argument: 0x80000c08 | Trn mode: 0x00000000
+[    0.901615] c0 0 (swapper/0) sdhci: Present:  0x03f700f0 | Host ctl: 0x00000000
+[    0.902632] c0 0 (swapper/0) sdhci: Power:    0x0000000f | Blk gap:  0x00000000
+[    0.903647] c0 0 (swapper/0) sdhci: Wake-up:  0x00000000 | Clock:    0x0000fa07
+[    0.904665] c0 0 (swapper/0) sdhci: Timeout:  0x00000000 | Int stat: 0x00000000
+[    0.905681] c0 0 (swapper/0) sdhci: Int enab: 0x00ff0003 | Sig enab: 0x00ff0003
+[    0.906697] c0 0 (swapper/0) sdhci: AC12 err: 0x00000000 | Slot int: 0x00000000
+[    0.907714] c0 0 (swapper/0) sdhci: Caps:     0x276dc820 | Caps_1:   0x08002b77
+[    0.908730] c0 0 (swapper/0) sdhci: Cmd:      0x0000341a | Max curr: 0x00000000
+[    0.909745] c0 0 (swapper/0) sdhci: Host ctl2: 0x00000000
+[    0.910498] c0 0 (swapper/0) sdhci: ADMA Err: 0x00000000 | ADMA Ptr: 0x00000000
+[    0.911514] c0 0 (swapper/0) sdhci: ===========================================
+[    0.937016] c0 72 (kworker/0:2) mmc0: Got command interrupt 0x00000001 even though no command operation was in progress.
+[    0.938525] c0 72 (kworker/0:2) sdhci: =========== REGISTER DUMP (mmc0)===========
+[    0.939577] c0 72 (kworker/0:2) sdhci: Sys addr: 0x00000000 | Version:  0x00009705
+[    0.940630] c0 72 (kworker/0:2) sdhci: Blk size: 0x00000000 | Blk cnt:  0x00000000
+[    0.941682] c0 72 (kworker/0:2) sdhci: Argument: 0x00000000 | Trn mode: 0x00000000
+[    0.942734] c0 72 (kworker/0:2) sdhci: Present:  0x03f700f0 | Host ctl: 0x00000000
+[    0.943787] c0 72 (kworker/0:2) sdhci: Power:    0x0000000f | Blk gap:  0x00000000
+[    0.944839] c0 72 (kworker/0:2) sdhci: Wake-up:  0x00000000 | Clock:    0x0000fa07
+[    0.945891] c0 72 (kworker/0:2) sdhci: Timeout:  0x00000000 | Int stat: 0x00000000
+[    0.946943] c0 72 (kworker/0:2) sdhci: Int enab: 0x00ff0003 | Sig enab: 0x00ff0003
+[    0.947995] c0 72 (kworker/0:2) sdhci: AC12 err: 0x00000000 | Slot int: 0x00000000
+[    0.949048] c0 72 (kworker/0:2) sdhci: Caps:     0x276dc820 | Caps_1:   0x08002b77
+[    0.950100] c0 72 (kworker/0:2) sdhci: Cmd:      0x0000371a | Max curr: 0x00000000
+[    0.951151] c0 72 (kworker/0:2) sdhci: Host ctl2: 0x00000000
+[    0.951939] c0 72 (kworker/0:2) sdhci: ADMA Err: 0x00000000 | ADMA Ptr: 0x00000000
+[    0.952989] c0 72 (kworker/0:2) sdhci: ===========================================
+[    0.959764] c0 72 (kworker/0:2) tca9535 3-0020: tca9535_pdata_from_dt:gpio_irq = 71, irq = 73
+[    0.965296] c0 72 (kworker/0:2) rtc-pcf85063 5-0051: Power loss detected, invalid time
+[    0.966623] c0 72 (kworker/0:2) rtc-pcf85063 5-0051: rtc core: registered rtc-pcf85063 as rtc0
+[    0.968228] c0 72 (kworker/0:2) sdhci-dji f0404000.dwsd: Got CD GPIO
+[    0.969441] c0 72 (kworker/0:2) mmc1: Unknown controller version (5). You may experience problems.
+[    0.972989] c0 72 (kworker/0:2) mmc1: SDHCI controller on f0404000.dwsd [f0404000.dwsd] using ADMA
+[    0.974593] c0 1 (swapper/0) rtc-pcf85063 5-0051: Power loss detected, invalid time
+[    0.975664] c0 1 (swapper/0) rtc-pcf85063 5-0051: hctosys: unable to read the hardware clock
+[    0.977107] c0 1 (swapper/0) clk: Not disabling unused clocks
+[    0.978014] c0 1 (swapper/0) can't find 'dji,rtosdump' compatible
+[    0.978887] c0 1 (swapper/0) gpio_pwr_en: disabling
+[    0.979578] c0 1 (swapper/0) ALSA device list:
+[    0.980200] c0 1 (swapper/0)   No soundcards found.
+[    0.981083] c0 1 (swapper/0) ttyS0 - failed to request DMA
+[    0.985637] c0 1 (swapper/0) Freeing unused kernel memory: 1024K
+[    0.989283] c0 1 (init) init: init started!
+[    0.996284] c0 1 (init) SELinux: 2048 avtab hash slots, 7391 rules.
+[    0.998689] c0 1 (init) SELinux:  Android master kernel running Android M policy in compatibility mode.
+[    1.007103] c0 1 (init) SELinux: 2048 avtab hash slots, 7391 rules.
+[    1.007133] c0 1 (init) SELinux:  1 users, 2 roles, 527 types, 0 bools, 1 sens, 1024 cats
+[    1.007152] c0 1 (init) SELinux:  87 classes, 7391 rules
+[    1.008710] c0 1 (init) SELinux:  Permission validate_trans in class security not defined in policy.
+[    1.010273] c0 1 (init) SELinux:  Class netlink_iscsi_socket not defined in policy.
+[    1.014214] c0 1 (init) SELinux:  Class netlink_fib_lookup_socket not defined in policy.
+[    1.015345] c0 1 (init) SELinux:  Class netlink_connector_socket not defined in policy.
+[    1.016457] c0 1 (init) SELinux:  Class netlink_netfilter_socket not defined in policy.
+[    1.017590] c0 1 (init) SELinux:  Class netlink_generic_socket not defined in policy.
+[    1.018680] c0 1 (init) SELinux:  Class netlink_scsitransport_socket not defined in policy.
+[    1.019842] c0 1 (init) SELinux:  Class netlink_rdma_socket not defined in policy.
+[    1.020895] c0 1 (init) SELinux:  Class netlink_crypto_socket not defined in policy.
+[    1.022274] c0 1 (init) SELinux:  Permission audit_read in class capability2 not defined in policy.
+[    1.025952] c0 1 (init) SELinux:  Class cap_userns not defined in policy.
+[    1.026901] c0 1 (init) SELinux:  Class cap2_userns not defined in policy.
+[    1.027858] c0 1 (init) SELinux:  Class bpf not defined in policy.
+[    1.028720] c0 1 (init) SELinux: the above unknown classes and permissions will be denied
+[    1.029877] c0 1 (init) SELinux:  Completing initialization.
+[    1.029883] c0 1 (init) SELinux:  Setting up existing superblocks.
+[    1.120517] c0 1 (init) audit: type=1403 audit(1.100:2): policy loaded auid=4294967295 ses=4294967295
+[    1.125249] c0 1 (init) audit: type=1404 audit(1.110:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295
+[    1.140963] c0 23 (kworker/0:1) mmc0: new HS200 MMC card at address 0001
+[    1.151652] c0 1 (init) init: (Initializing SELinux enforcing took 0.16s.)
+[    1.161706] c0 23 (kworker/0:1) mmcblk0: mmc0:0001 DG4008 7.28 GiB 
+[    1.163015] c0 1 (init) init: init second stage started!
+[    1.181808] c0 23 (kworker/0:1) mmcblk0boot0: mmc0:0001 DG4008 partition 1 4.00 MiB
+[    1.192399] c0 1 (init) init: waitpid failed: No child processes
+[    1.193477] c0 1 (init) init: (Loading properties from /default.prop took 0.00s.)
+[    1.196067] c0 1 (init) init: (Parsing /init.environ.rc took 0.00s.)
+[    1.197160] c0 1 (init) init: (Parsing /init.pigeon.usb.configfs.rc took 0.00s.)
+[    1.198218] c0 1 (init) init: (Parsing /init.rc took 0.00s.)
+[    1.199120] c0 1 (init) init: Starting service 'ueventd'...
+[    1.200406] c0 1 (init) init: Waiting for /dev/.coldboot_done...
+[    1.204085] c0 83 (ueventd) ueventd: ueventd started!
+[    1.211792] c0 23 (kworker/0:1) mmcblk0boot1: mmc0:0001 DG4008 partition 2 4.00 MiB
+[    1.241854] c0 23 (kworker/0:1) mmcblk0rpmb: mmc0:0001 DG4008 partition 3 4.00 MiB
+[    1.248699] c0 23 (kworker/0:1)  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20 p21 p22 p23 p24
+[    1.489357] c0 83 (ueventd) ueventd: Coldboot took 0.28s.
+[    1.491518] c0 1 (init) init: Waiting for /dev/.coldboot_done took 0.29s.
+[    1.492546] c0 1 (init) init: /dev/hw_random not found
+[    1.508705] c0 1 (init) android device create: g1
+[    1.510363] c0 1 (init) using random self ethernet address
+[    1.511137] c0 1 (init) using random host ethernet address
+[    1.512541] c0 1 (init) Mass Storage Function, version: 2009/09/11
+[    1.513411] c0 1 (init) LUN: removable file: (no medium)
+[    1.514396] c0 1 (init) LUN: removable file: (no medium)
+[    1.515352] c0 1 (init) file system registered
+[    1.541932] c0 89 (init) EXT4-fs (mmcblk0p7): mounted filesystem with ordered data mode. Opts: barrier=1
+[    1.561623] c0 89 (init) EXT4-fs (mmcblk0p8): mounted filesystem with ordered data mode. Opts: barrier=1
+[    1.852889] c0 1 (init) EXT4-fs (mmcblk0p24): mounted filesystem with ordered data mode. Opts: discard,barrier=1,data=ordered,noauto_da_alloc
+[    1.875132] c0 1 (init) random: init: uninitialized urandom read (40 bytes read)
+[    1.928058] c0 101 (adbd) read descriptors
+[    1.928660] c0 101 (adbd) read strings
+[    1.932209] c0 103 (init) audit: type=1400 audit(1.920:4): avc:  denied  { execute_no_trans } for  pid=103 comm="init" path="/system/bin/sh" dev="mmcblk0p7" ino=222 scontext=u:r:init:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=0
+[    1.988252] c0 100 (bulk) read descriptors
+[    1.988849] c0 100 (bulk) read strings
+[    2.195699] c0 102 (logd) logd.auditd: start
+[    2.248581] c0 125 (start_dji_syste) send_signal sig=13 current->comm=start_dji_syste current->tgid=125 t->comm=start_dji_syste t->tgid=125
+[    2.301634] c0 125 (start_dji_syste) send_signal sig=13 current->comm=start_dji_syste current->tgid=125 t->comm=start_dji_syste t->tgid=125
+[    2.312258] c0 1 (init) rndis0: HOST MAC 92:c8:b4:e1:78:9d
+[    2.314190] c0 1 (init) rndis0: MAC ee:34:12:f9:33:9a
+[    3.536623] c0 136 (busybox) EXT4-fs (mmcblk0p15): mounted filesystem without journal. Opts: (null)
+[    3.834363] c0 156 (start_dji_syste) send_signal sig=13 current->comm=start_dji_syste current->tgid=156 t->comm=start_dji_syste t->tgid=156
+[    3.891558] c0 156 (start_dji_syste) send_signal sig=13 current->comm=start_dji_syste current->tgid=156 t->comm=start_dji_syste t->tgid=156
+[    4.034202] c0 164 (insmod) input: gpio_keys as /devices/platform/gpio_keys/input/input0
+[    4.036678] c0 164 (insmod) evbug: Connected device: input0 (gpio_keys at gpio-keys/input0)
+[    5.234641] c0 172 (ln) random: ln: uninitialized urandom read (40 bytes read)
+[    5.257837] c0 173 (ln) random: ln: uninitialized urandom read (40 bytes read)
+[    6.374798] c0 174 (busybox) EXT4-fs (loop0): recovery complete
+[    6.378628] c0 174 (busybox) EXT4-fs (loop0): mounted filesystem with ordered data mode. Opts: (null)
+[    6.484351] c0 181 (tee) wtfos: system loopmounted
+[    6.571165] c0 185 (insmod) icc_chnl_v2: loading out-of-tree module taints kernel.
+[    6.628198] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_log_x1643, tx ap0-dsp0-0.0 [0x13500000-0x8000], rx dsp0-ap0-0.0 [0x13508000-0x40000], type 0
+[    6.628224] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_log_xc4500_0, tx ap0-dsp1-0.0 [0x13548000-0x8000], rx dsp1-ap0-0.0 [0x13550000-0x40000], type 0
+[    6.628245] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_log_xc4500_1, tx ap0-dsp2-0.0 [0x13590000-0x8000], rx dsp2-ap0-0.0 [0x13598000-0x40000], type 0
+[    6.628267] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_log_rta7, tx ap0-ap1-0.0 [0x135d8000-0x20000], rx ap1-ap0-0.0 [0x135f8000-0x40000], type 0
+[    6.628289] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_msg_remote_cmd, tx ap0-ap1-1.0 [0x13678000-0x10000], rx ap1-ap0-1.0 [0x13688000-0x10000], type 0
+[    6.628311] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_msg_local_cmd, tx ap0-ap1-2.0 [0x13698000-0x10000], rx ap1-ap0-2.0 [0x136a8000-0x10000], type 0
+[    6.628334] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_msg_amt_cmd, tx ap0-ap1-3.0 [0x136b8000-0x10000], rx ap1-ap0-3.0 [0x136c8000-0x10000], type 0
+[    6.628355] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_msg_fcr, tx ap0-ap1-4.0 [0x136b8000-0x10000], rx ap1-ap0-4.0 [0x136c8000-0x10000], type 0
+[    6.628366] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,488]:dmi_data_video no icc-tx channel!
+[    6.629644] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_data_video, tx  [0x0-0x0], rx ap1-ap0-6.0 [0xdbda000-0x2000000], type 2
+[    6.629665] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_data_ip, tx ap0-ap1-5.0 [0x136d8000-0x10000], rx ap1-ap0-5.0 [0x136e8000-0x10000], type 1
+[    6.629686] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_media_control, tx ap0-ap1-7.0 [0x0-0x0], rx ap1-ap0-7.0 [0x13718000-0x8000], type 0
+[    6.629707] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_test_ip, tx ap0-ap0-0.0 [0x0-0x0], rx ap0-ap0-1.0 [0x0-0x0], type 1
+[    6.629719] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,488]:dmi_data_audio no icc-tx channel!
+[    6.630986] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_data_audio, tx  [0x0-0x0], rx ap1-ap0-9.0 [0x1b708000-0x8000], type 2
+[    6.630998] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,488]:dmi_liveview_store no icc-tx channel!
+[    6.632449] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_liveview_store, tx  [0x0-0x0], rx ap1-ap0-10.0 [0x3c000000-0x600000], type 2
+[    6.632462] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,495]:dmi_display_tx no icc-rx channel!
+[    6.633728] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_display_tx, tx ap0-ap1-8.0 [0x0-0x0], rx  [0x0-0x0], type 3
+[    6.633740] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,488]:dmi_display_rx no icc-tx channel!
+[    6.635005] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_display_rx, tx  [0x0-0x0], rx ap1-ap0-8.0 [0x0-0x0], type 3
+[    6.635018] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,495]:dmi_video_playback no icc-rx channel!
+[    6.636331] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_video_playback, tx ap0-ap1-10.0 [0x0-0x0], rx  [0x0-0x0], type 2
+[    6.636342] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,488]:dmi_media_video no icc-tx channel!
+[    6.637623] c0 186 (insmod) bridge[pigeon_modem_dmi_parse_of,563]:name dmi_media_video, tx  [0x0-0x0], rx ap1-ap0-11.0 [0x35000000-0xc00000], type 2
+[    6.638855] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_log_x1643, type 0
+[    6.641021] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_log_x1643 found! 
+[    6.642200] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_log_xc4500_0, type 0
+[    6.644343] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_log_xc4500_0 found! 
+[    6.645449] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_log_xc4500_1, type 0
+[    6.647574] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_log_xc4500_1 found! 
+[    6.648682] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_log_rta7, type 0
+[    6.650685] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_log_rta7 found! 
+[    6.651845] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_msg_remote_cmd, type 0
+[    6.653964] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_msg_remote_cmd found! 
+[    6.655095] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_msg_local_cmd, type 0
+[    6.657130] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_msg_local_cmd found! 
+[    6.658249] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_msg_amt_cmd, type 0
+[    6.660233] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_msg_amt_cmd found! 
+[    6.661473] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_msg_fcr, type 0
+[    6.663513] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_msg_fcr found! 
+[    6.664559] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_data_video, type 2
+[    6.667017] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_data_video found! 
+[    6.668102] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_data_ip, type 1
+[    6.671223] c0 186 (insmod) bridge[bridge_net_device_init,574]:register net device done!
+[    6.672582] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_data_ip found! 
+[    6.673627] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_media_control, type 0
+[    6.675789] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_media_control found! 
+[    6.676909] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_test_ip, type 1
+[    6.679921] c0 186 (insmod) bridge[bridge_net_device_init,574]:register net device done!
+[    6.681071] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_test_ip found! 
+[    6.682293] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_data_audio, type 2
+[    6.684401] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_data_audio found! 
+[    6.685485] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_liveview_store, type 2
+[    6.687633] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_liveview_store found! 
+[    6.688765] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_display_tx, type 3
+[    6.690762] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_display_tx found! 
+[    6.691998] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_display_rx, type 3
+[    6.693997] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_display_rx found! 
+[    6.695079] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_video_playback, type 2
+[    6.697118] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_video_playback found! 
+[    6.698248] c0 186 (insmod) bridge[add_bridge_devices,78]:add bridge dmi_media_video, type 2
+[    6.700419] c0 186 (insmod) bridge[register_pigeon_bridge,54]:dmi_media_video found! 
+[    6.701675] c0 186 (insmod) bridge[pigeon_modem_probe,699]:devices driver up.
+[    6.757321] c0 187 (insmod) Starting fusion driver v8.10.3
+[    6.758108] c0 187 (insmod)   -> initializing shared area at c6bbc000
+[    6.759020] c0 187 (insmod) fusion: unable to register major 250. Registered 246 instead
+[    6.882690] c0 1 (init) init: Warning!  Service console needs a SELinux domain defined; please fix!
+[    6.885059] c0 1 (init) init: Starting service 'console'...
+[    6.891472] c0 26 (kworker/u2:1) dji-otg f010c000.otg: state changed before: id 1 and vbus 0
+[    6.892667] c0 26 (kworker/u2:1) dji-otg f010c000.otg: state changed after: id 1 and vbus 0
+[    6.895021] c0 128 (logd.auditd) type=1400 audit(6.880:5): avc: denied { execute_no_trans } for pid=192 comm="init" path="/system/bin/sh" dev="loop0" ino=222 scontext=u:r:init:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[    6.975014] c0 128 (logd.auditd) type=1400 audit(6.930:6): avc: denied { read write } for pid=194 comm="getprop" path="/dev/console" dev="tmpfs" ino=8187 scontext=u:r:toolbox:s0 tcontext=u:object_r:console_device:s0 tclass=chr_file permissive=1
+[    6.978809] c0 128 (logd.auditd) type=1400 audit(6.930:7): avc: denied { write } for pid=194 comm="getprop" path="pipe:[8636]" dev="pipefs" ino=8636 scontext=u:r:toolbox:s0 tcontext=u:r:init:s0 tclass=fifo_file permissive=1
+[    7.083967] c0 23 (kworker/0:1) nau8825 4-001a: Sysclk is 0Hz and clock id is 2
+[    7.083975] c0 23 (kworker/0:1) nau8825 4-001a: CTIA (micgnd2) mic connected
+[    7.089145] c0 23 (kworker/0:1) asoc-simple-card sound: nau8825-hifi <-> f0a1c000.i2s mapping ok
+[    7.091527] c0 26 (kworker/u2:1) nau8825 4-001a: CTIA (micgnd2) mic connected
+[    7.103102] c0 23 (kworker/0:1) input: PIGEON WM150 GLASS Board Headphones as /devices/platform/sound/sound/card0/input1
+[    7.103263] c0 23 (kworker/0:1) evbug: Connected device: input1 (PIGEON WM150 GLASS Board Headphones at ALSA)
+[    7.103521] c0 23 (kworker/0:1) input: PIGEON WM150 GLASS Board Mic Jack as /devices/platform/sound/sound/card0/input2
+[    7.103669] c0 23 (kworker/0:1) evbug: Connected device: input2 (PIGEON WM150 GLASS Board Mic Jack at ALSA)
+[    7.103928] c0 23 (kworker/0:1) input: PIGEON WM150 GLASS Board Shutter Jack as /devices/platform/sound/sound/card0/input3
+[    7.104078] c0 23 (kworker/0:1) evbug: Connected device: input3 (PIGEON WM150 GLASS Board Shutter Jack at ALSA)
+[    7.120538] c0 128 (logd.auditd) type=1400 audit(6.970:8): avc: denied { getattr } for pid=194 comm="getprop" path="pipe:[8636]" dev="pipefs" ino=8636 scontext=u:r:toolbox:s0 tcontext=u:r:init:s0 tclass=fifo_file permissive=1
+[    7.155059] c0 128 (logd.auditd) type=1400 audit(7.030:9): avc: denied { read } for pid=198 comm="grep" path="pipe:[8653]" dev="pipefs" ino=8653 scontext=u:r:toolbox:s0 tcontext=u:r:init:s0 tclass=fifo_file permissive=1
+[    7.186106] c0 1 (init) init: Starting service 'vold'...
+[    7.652916] c0 213 (mount) EXT4-fs (mmcblk0p14): mounted filesystem with ordered data mode. Opts: (null)
+[    7.804014] c0 221 (mount) EXT4-fs (mmcblk0p5): mounted filesystem without journal. Opts: (null)
+[    8.013145] c0 232 (busybox) rtc-pcf85063 5-0051: Power loss detected, invalid time
+[    8.181659] c0 1 (init) init: Starting service 'dji_monitor'...
+[    8.235997] c0 1 (init) init: Starting service 'dji_sys'...
+[    8.322011] c0 1 (init) init: Starting service 'dji_sec'...
+[    8.434131] c0 1 (init) init: Starting service 'sdrs_log'...
+[    8.573070] c0 1 (init) init: Starting service 'dji_hdvt_gnd'...
+[    8.712066] c0 1 (init) init: Starting service 'setup_usb_serial'...
+[    8.803169] c0 1 (init) init: Service 'setup_usb_serial' (pid 252) exited with status 0
+[    9.261103] c0 249 (dji_hdvt_gnd) bridge[pigeon_bridge_open,333]:open dmi_msg_local_cmd ok.
+[    9.422223] c0 249 (dji_hdvt_gnd) bridge[pigeon_bridge_open,333]:open dmi_msg_remote_cmd ok.
+[    9.430914] c0 249 (dji_hdvt_gnd) ttyS1 - failed to request DMA
+[    9.467990] c0 249 (dji_hdvt_gnd) bridge[pigeon_bridge_open,333]:open dmi_msg_amt_cmd ok.
+[   10.027924] c0 358 (ifconfig) IPv6: ADDRCONF(NETDEV_UP): rndis0: link is not ready
+[   10.383356] c0 377 (ip) bridge[pigeon_bridge_open,333]:open dmi_data_ip ok.
+[   10.451620] c0 246 (sdrs_log) bridge[modem_open,179]:modem open ref 0, status 3
+[   10.453001] c0 246 (sdrs_log) bridge[pigeon_bridge_open,333]:open dmi_log_rta7 ok.
+[   10.453325] c0 246 (sdrs_log) bridge[pigeon_bridge_open,333]:open dmi_log_x1643 ok.
+[   10.453539] c0 246 (sdrs_log) bridge[pigeon_bridge_open,333]:open dmi_log_xc4500_0 ok.
+[   10.453753] c0 246 (sdrs_log) bridge[pigeon_bridge_open,333]:open dmi_log_xc4500_1 ok.
+[   10.664798] c0 307 (hdvt_work) bridge[modem_open,179]:modem open ref 1, status 3
+[   10.670350] c0 307 (hdvt_work) bridge[modem_release,195]:modem release ref 2, status 3
+[   11.435650] c0 1 (init) SELinux: 2048 avtab hash slots, 7409 rules.
+[   11.441885] c0 1 (init) SELinux: 2048 avtab hash slots, 7409 rules.
+[   11.441921] c0 1 (init) SELinux:  1 users, 2 roles, 527 types, 0 bools, 1 sens, 1024 cats
+[   11.441940] c0 1 (init) SELinux:  87 classes, 7409 rules
+[   11.443557] c0 1 (init) SELinux:  Permission validate_trans in class security not defined in policy.
+[   11.445122] c0 1 (init) SELinux:  Class netlink_iscsi_socket not defined in policy.
+[   11.446203] c0 1 (init) SELinux:  Class netlink_fib_lookup_socket not defined in policy.
+[   11.447328] c0 1 (init) SELinux:  Class netlink_connector_socket not defined in policy.
+[   11.448442] c0 1 (init) SELinux:  Class netlink_netfilter_socket not defined in policy.
+[   11.449575] c0 1 (init) SELinux:  Class netlink_generic_socket not defined in policy.
+[   11.450664] c0 1 (init) SELinux:  Class netlink_scsitransport_socket not defined in policy.
+[   11.452408] c0 1 (init) SELinux:  Class netlink_rdma_socket not defined in policy.
+[   11.453467] c0 1 (init) SELinux:  Class netlink_crypto_socket not defined in policy.
+[   11.454584] c0 1 (init) SELinux:  Permission audit_read in class capability2 not defined in policy.
+[   11.455858] c0 1 (init) SELinux:  Class cap_userns not defined in policy.
+[   11.456803] c0 1 (init) SELinux:  Class cap2_userns not defined in policy.
+[   11.457761] c0 1 (init) SELinux:  Class bpf not defined in policy.
+[   11.458623] c0 1 (init) SELinux: the above unknown classes and permissions will be denied
+[   11.514178] c0 128 (logd.auditd) type=1403 audit(1722364773.090:10): policy loaded auid=4294967295 ses=4294967295
+[   11.571511] c0 23 (kworker/0:1) android work: g1
+[   11.572178] c0 23 (kworker/0:1) android_work: did not send uevent (0 0   (null))
+[   13.178480] c0 1 (init) init: Starting service 'dji_glasses'...
+[   13.203225] c0 128 (logd.auditd) type=1400 audit(1722364774.780:11): avc: denied { execute } for pid=418 comm="init" name="modloader" dev="mmcblk0p15" ino=57365 scontext=u:r:init:s0 tcontext=u:object_r:system_data_file:s0 tclass=file permissive=1
+[   13.292901] c0 128 (logd.auditd) type=1400 audit(1722364774.780:12): avc: denied { entrypoint } for pid=418 comm="init" path="/blackbox/wtfos/opt/bin/modloader" dev="mmcblk0p15" ino=57365 scontext=u:r:dji_service:s0 tcontext=u:object_r:system_data_file:s0 tclass=file permissive=1
+[   13.434175] c0 128 (logd.auditd) type=1400 audit(1722364775.010:13): avc: denied { execute } for pid=428 comm="dji_glasses_ori" path="/blackbox/wtfos/opt/etc/preload.d/liblive_audio.so" dev="mmcblk0p15" ino=57996 scontext=u:r:dji_service:s0 tcontext=u:object_r:system_data_file:s0 tclass=file permissive=1
+[   14.264315] c0 428 (dji_glasses_ori) bridge[modem_open,179]:modem open ref 1, status 3
+[   14.283028] c0 428 (dji_glasses_ori) bridge[pigeon_bridge_open,333]:open dmi_media_control ok.
+[   14.544724] c0 428 (dji_glasses_ori) bridge[bridge_info_init,101]:Empty icc channel name, return directly!
+[   14.546083] c0 428 (dji_glasses_ori) bridge[pigeon_bridge_open,333]:open dmi_display_tx ok.
+[   14.546103] c0 428 (dji_glasses_ori) bridge[bridge_ioctl,305]:dummy open/close ioctl!
+[   14.547227] c0 428 (dji_glasses_ori) bridge[bridge_info_init,101]:Empty icc channel name, return directly!
+[   14.548669] c0 428 (dji_glasses_ori) bridge[pigeon_bridge_open,333]:open dmi_display_rx ok.
+[   14.548687] c0 428 (dji_glasses_ori) bridge[bridge_ioctl,305]:dummy open/close ioctl!
+[   17.938428] c0 428 (dji_glasses_ori) random: dji_glasses_ori: uninitialized urandom read (256 bytes read)
+[   18.711918] c0 555 (dji_crashdump.s) kpanic: magic is zero 
+[   20.520317] c0 601 (tee) wtfos: ran dji startup script
+[   20.628058] c0 605 (tee) wtfos: started entware unslung
+[   20.652795] c0 1 (init) init: Service 'start_dji_system' (pid 105) exited with status 0
+[   68.198987] c0 205 (sh)  Tue Jul 30 18:40:29 GMT 2024
+[  111.072313] c0 0 (swapper/0) random: crng init done
+[  128.837683] c0 205 (sh)  Tue Jul 30 18:41:30 GMT 2024
+[  142.927910] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed before: id 1 and vbus 0
+[  142.929113] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed after: id 1 and vbus 1
+[  142.930290] c0 267 (kworker/u2:2) dji-otg f010c000.otg: idle -> device
+[  142.931202] c0 267 (kworker/u2:2) dji-otg f010c000.otg: change from state idle to peripheral
+[  142.934447] c0 267 (kworker/u2:2) dji-otg f010c000.otg: gadget on
+[  143.001544] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed before: id 1 and vbus 1
+[  143.002753] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed after: id 1 and vbus 0
+[  143.003929] c0 267 (kworker/u2:2) dji-otg f010c000.otg: device -> idle
+[  143.004841] c0 267 (kworker/u2:2) dji-otg f010c000.otg: change from state peripheral to idle
+[  143.006017] c0 267 (kworker/u2:2) dji-otg f010c000.otg: gadget off
+[  143.008308] c0 23 (kworker/0:1) android work: g1
+[  143.008963] c0 23 (kworker/0:1) android_work: did not send uevent (0 0   (null))
+[  143.823501] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed before: id 1 and vbus 0
+[  143.824707] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed after: id 1 and vbus 1
+[  143.825883] c0 267 (kworker/u2:2) dji-otg f010c000.otg: idle -> device
+[  143.826796] c0 267 (kworker/u2:2) dji-otg f010c000.otg: change from state idle to peripheral
+[  143.827972] c0 267 (kworker/u2:2) dji-otg f010c000.otg: gadget on
+[  145.932148] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed before: id 1 and vbus 1
+[  145.933364] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed after: id 1 and vbus 1
+[  189.487425] c0 205 (sh)  Tue Jul 30 18:42:31 GMT 2024
+[  195.267595] c0 26 (kworker/u2:1) dji-otg f010c000.otg: state changed before: id 1 and vbus 1
+[  195.268787] c0 26 (kworker/u2:1) dji-otg f010c000.otg: state changed after: id 1 and vbus 0
+[  195.269952] c0 26 (kworker/u2:1) dji-otg f010c000.otg: device -> idle
+[  195.270854] c0 26 (kworker/u2:1) dji-otg f010c000.otg: change from state peripheral to idle
+[  195.272669] c0 26 (kworker/u2:1) dji-otg f010c000.otg: gadget off
+[  195.274938] c0 23 (kworker/0:1) android work: g1
+[  195.275594] c0 23 (kworker/0:1) android_work: did not send uevent (0 0   (null))
+[  250.090851] c0 205 (sh)  Tue Jul 30 18:43:31 GMT 2024
+[  277.268834] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed before: id 1 and vbus 0
+[  277.270040] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed after: id 1 and vbus 1
+[  277.271216] c0 267 (kworker/u2:2) dji-otg f010c000.otg: idle -> device
+[  277.272760] c0 267 (kworker/u2:2) dji-otg f010c000.otg: change from state idle to peripheral
+[  277.273941] c0 267 (kworker/u2:2) dji-otg f010c000.otg: gadget on
+[  277.763062] c0 23 (kworker/0:1) android work: g1
+[  277.763798] c0 23 (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONNECTED
+[  277.997474] c0 23 (kworker/0:1) android work: g1
+[  277.998208] c0 23 (kworker/0:1) android_work: g1 sent uevent USB_STATE=DISCONNECTED
+[  278.043575] c0 23 (kworker/0:1) android work: g1
+[  278.044412] c0 23 (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONNECTED
+[  278.052030] c0 408 (irq/18-dwc3) configfs-gadget gadget: high-speed config #1: c
+[  278.053221] c0 408 (irq/18-dwc3) send_signal sig=10 current->comm=irq/18-dwc3 current->tgid=408 t->comm=file-storage t->tgid=129
+[  278.055223] c0 23 (kworker/0:1) IPv6: ADDRCONF(NETDEV_CHANGE): rndis0: link becomes ready
+[  278.056782] c0 23 (kworker/0:1) android work: g1
+[  278.062353] c0 23 (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONFIGURED
+[  279.371556] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed before: id 1 and vbus 1
+[  279.372781] c0 267 (kworker/u2:2) dji-otg f010c000.otg: state changed after: id 1 and vbus 1
+[  310.787676] c0 205 (sh)  Tue Jul 30 18:44:32 GMT 2024

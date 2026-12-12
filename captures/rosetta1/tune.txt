@@ -1,0 +1,2 @@
+BW code=5 status=0x00000000 reg=0x00050a18
+TUNE nf=0x00000a18 status=0x00000000 cur_nf=0x00000a18 lock_ms=0

@@ -1,0 +1,59 @@
+{
+  "source": "work/g3-upper8-k5565lmp/01.iq",
+  "source_sha256": "ee73d25f061146bdf54557a10e5e884b6da96c49c096042794f6f88fa909f60a",
+  "origin": "file offsets; not producer counters",
+  "producer_continuity_verified": false,
+  "device": "e3t_zv902",
+  "cases": [
+    {
+      "case": "intact",
+      "chunk_samples": 4093,
+      "framed_sha256": "d0b1ea0712563c646747478f148952ce4a5a53e803b710e458913f3149cc2982",
+      "returncode": 0,
+      "packets": [
+        {
+          "sample": 12178,
+          "bytes": 4347,
+          "sha256": "c17d601290ffa18abcd67804fad1f4129248913118cd55b1fec27712669b715f"
+        },
+        {
+          "sample": 104338,
+          "bytes": 4347,
+          "sha256": "db467d9f416a35330eaaf7d72c73fa8d7f3d99995ff53fc0351ae9c7f0cf13c4"
+        }
+      ],
+      "masks": [
+        63,
+        63
+      ],
+      "diagnostic": [
+        "G3RX replay: 38 records, 153600 sample times; stream 0, sample offsets relative to 0",
+        "verified grants: 2; complete nonzero packets: 2"
+      ]
+    },
+    {
+      "case": "missing_1_record",
+      "chunk_samples": 4093,
+      "framed_sha256": "ff211e9cab9f1b9de0ec5a4e963460fdffc3f488183cf288106c44b321cbad56",
+      "returncode": 2,
+      "packets": [],
+      "masks": [],
+      "diagnostic": [
+        "G3RX stream, sequence or sample index changed at record 5",
+        "cannot read a complete IQ span with this layout and timing mode (maximum 32 MiB of IQ)"
+      ]
+    },
+    {
+      "case": "bad_inactive_lane",
+      "chunk_samples": 4093,
+      "framed_sha256": "7c3ca9bca8f2c0732bbf33df363cec29fd97885967d59edbce8d2bf0af35cece",
+      "returncode": 2,
+      "packets": [],
+      "masks": [],
+      "diagnostic": [
+        "short or corrupt G3RX payload at record 37",
+        "cannot read a complete IQ span with this layout and timing mode (maximum 32 MiB of IQ)"
+      ]
+    }
+  ]
+}

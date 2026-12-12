@@ -1,0 +1,26 @@
+{
+  "stage": "vista_usb_connected",
+  "host_start_utc": "2026-12-11T23:17:15.819Z",
+  "host_end_utc": "2026-12-11T23:17:17.356Z",
+  "v1_link_samples": [
+    {
+      "sync": 1,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 39.157192,
+      "dschErr": 0,
+      "ssfn": 1840038
+    },
+    {
+      "sync": 1,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 39.252937,
+      "dschErr": 0,
+      "ssfn": 1840699
+    }
+  ],
+  "operator_visual_after_usb": null
+}

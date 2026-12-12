@@ -1,0 +1,32 @@
+class captures/rosetta1/s_01.iq: phase=0 offset=13059 rows=7 coherence=0.364
+class captures/rosetta1/s_02.iq: phase=5 offset=13054 rows=7 coherence=0.282
+class captures/rosetta1/s_03.iq: phase=5 offset=13049 rows=7 coherence=0.341
+class captures/rosetta1/s_04.iq: phase=5 offset=13046 rows=7 coherence=0.294
+class captures/rosetta1/s_05.iq: phase=0 offset=13038 rows=7 coherence=0.367
+class captures/rosetta1/s_06.iq: phase=0 offset=13032 rows=6 coherence=0.342
+class captures/rosetta1/s_07.iq: phase=0 offset=13028 rows=6 coherence=0.295
+class captures/rosetta1/s_08.iq: phase=0 offset=13022 rows=6 coherence=0.375
+class captures/rosetta1/s_09.iq: phase=5 offset=13020 rows=7 coherence=0.338
+class captures/rosetta1/s_10.iq: phase=0 offset=13011 rows=7 coherence=0.303
+class captures/vista_mcs22/s_01.iq: phase=0 offset=8777 rows=7 coherence=0.508
+class captures/vista_mcs22/s_02.iq: phase=0 offset=8770 rows=7 coherence=0.494
+class captures/vista_mcs22/s_03.iq: phase=3 offset=8772 rows=4 coherence=0.267
+class captures/vista_mcs22/s_04.iq: phase=0 offset=8760 rows=7 coherence=0.523
+class captures/vista_mcs22/s_05.iq: phase=0 offset=8755 rows=6 coherence=0.492
+class captures/vista_mcs22/s_06.iq: phase=0 offset=8748 rows=6 coherence=0.466
+class captures/vista_mcs22/s_07.iq: phase=0 offset=8743 rows=4 coherence=0.460
+class captures/vista_mcs22/s_08.iq: phase=0 offset=8739 rows=6 coherence=0.517
+class captures/vista_mcs22/s_09.iq: phase=0 offset=8734 rows=4 coherence=0.538
+class captures/vista_mcs22/s_10.iq: phase=0 offset=8727 rows=4 coherence=0.342
+class captures/vista_mcs22/s_11.iq: phase=0 offset=8723 rows=7 coherence=0.280
+class captures/vista_mcs22/s_12.iq: phase=0 offset=8716 rows=6 coherence=0.505
+search: train=10 held-out=12 M=1440..1440 step 2 offset=-48..48 step 12
+
+model frequency:
+  train-selected M=1440 offset=+12 u=8 v=0 q=418 conjugate
+  train median=0.1058; frozen held-out median=0.1087; held-out rank=1/9
+  train per-capture=0.1078,0.1055,0.1057,0.1030,0.1045,0.1060,0.1025,0.1088,0.1075,0.1062
+  held-out per-capture=0.1113,0.1085,0.1031,0.1097,0.1090,0.1057,0.1061,0.1099,0.1089,0.1016,0.1016,0.1105
+  held-out refit M=1440 offset=+36 u=5 v=0 q=279 conjugate median=0.1098
+  allocation stability: delta_M=+0 delta_offset=+24; within one grid step=False
+  null median/p95=0.0974/0.0983; empirical p=0.0154

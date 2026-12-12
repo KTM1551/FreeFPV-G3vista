@@ -1,0 +1,111 @@
+{
+  "scope": "Replay the G3 CP descriptor loan and publication in private Unicorn memory.\n\nThe fixture supplies ready IPC queues and assumes a completed SDU of the selected\nclass. It observes the hardware job request and supplies the post-job bytes as a\nseparate input. No peripheral, radio, media session, or USB peer is emulated.\nThe two-fragment control measures the stock CPU copy and stops the q4/5 job\nbuilder before submission, without supplying any bytes to its destination.",
+  "cp_sha256": "9ce64693bebd63d59e0294cb87279cbe533d6702c543c78302559974f3fd2e9e",
+  "ipc_sha256": "48062f16d7ca416c9c3b3364d9da5955ee8f2d73bf8b133e7de474281f4b57e5",
+  "cases": [
+    {
+      "assumed_sdu_class": 1,
+      "loan_available": true,
+      "loan_queue": 0,
+      "loan_entries_consumed": 1,
+      "destination_queue": 4,
+      "destination_full": false,
+      "entries_published": 1,
+      "header_path": "unknown_header",
+      "ipc_valid_bytes": 2530,
+      "job_sha256": "fa704cd538b61131c42d3b85ccb9130408eaecda7dc041bdf5dff702f9768f57",
+      "post_job_input_sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a"
+    },
+    {
+      "assumed_sdu_class": 6,
+      "loan_available": true,
+      "loan_queue": 0,
+      "loan_entries_consumed": 1,
+      "destination_queue": 5,
+      "destination_full": false,
+      "entries_published": 1,
+      "header_path": "unknown_header",
+      "ipc_valid_bytes": 2530,
+      "job_sha256": "fa704cd538b61131c42d3b85ccb9130408eaecda7dc041bdf5dff702f9768f57",
+      "post_job_input_sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a"
+    },
+    {
+      "assumed_sdu_class": 1,
+      "loan_available": true,
+      "loan_queue": 0,
+      "loan_entries_consumed": 1,
+      "destination_queue": 4,
+      "destination_full": false,
+      "entries_published": 1,
+      "header_path": "6d_header",
+      "ipc_valid_bytes": 2530,
+      "job_sha256": "fa704cd538b61131c42d3b85ccb9130408eaecda7dc041bdf5dff702f9768f57",
+      "post_job_input_sha256": "c049f68727ba40e98e5a4a647293da8ab7ff437cb70558874ff44d078d7cb111"
+    },
+    {
+      "assumed_sdu_class": 6,
+      "loan_available": true,
+      "loan_queue": 0,
+      "loan_entries_consumed": 1,
+      "destination_queue": 5,
+      "destination_full": false,
+      "entries_published": 1,
+      "header_path": "6d_header",
+      "ipc_valid_bytes": 2530,
+      "job_sha256": "fa704cd538b61131c42d3b85ccb9130408eaecda7dc041bdf5dff702f9768f57",
+      "post_job_input_sha256": "c049f68727ba40e98e5a4a647293da8ab7ff437cb70558874ff44d078d7cb111"
+    },
+    {
+      "assumed_sdu_class": 1,
+      "loan_available": false,
+      "loan_queue": 0,
+      "loan_entries_consumed": 0,
+      "destination_queue": 4,
+      "destination_full": false,
+      "entries_published": 0,
+      "header_path": null,
+      "ipc_valid_bytes": 0,
+      "job_sha256": null,
+      "post_job_input_sha256": null
+    },
+    {
+      "assumed_sdu_class": 1,
+      "loan_available": true,
+      "loan_queue": 0,
+      "loan_entries_consumed": 0,
+      "destination_queue": 4,
+      "destination_full": true,
+      "entries_published": 0,
+      "header_path": null,
+      "ipc_valid_bytes": 0,
+      "job_sha256": null,
+      "post_job_input_sha256": null
+    }
+  ],
+  "two_fragment_control": {
+    "fragment_lengths": [
+      3,
+      16
+    ],
+    "cpu_copy": {
+      "call_site": "0x19386",
+      "descriptor_offset": 0,
+      "measured_output_hex": "41424330313233343536373839616263646566",
+      "guards_intact": true
+    },
+    "job_before_submission": {
+      "builder": "0x1ed9c",
+      "stop_pc": "0x1ee8c",
+      "chain_head": "0x70250000",
+      "first_next": "0x70250100",
+      "terminator": "0xfffffffc",
+      "destination_offset": 32,
+      "length_14bit": 19,
+      "loan_untouched": true
+    },
+    "hardware_output": {
+      "predicted_if_gather_hex": "41424330313233343536373839616263646566",
+      "measured_output_hex": null
+    }
+  }
+}

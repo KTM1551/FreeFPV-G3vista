@@ -1,0 +1,17 @@
+{
+  "observation_logged_utc": "2026-12-11T23:13:04.204142+00:00",
+  "stage": "vista_on_v1_off",
+  "operator_observation": {
+    "vista": "on",
+    "v1": "off",
+    "g3_display": "wallpaper"
+  },
+  "power_on_time_utc": null,
+  "raw_iq_recorded": false,
+  "g3_readback": {
+    "transport_id": 3,
+    "product": "e3t_zv902",
+    "build": "38460",
+    "stock_radio_service": "running"
+  }
+}

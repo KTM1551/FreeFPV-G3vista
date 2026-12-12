@@ -73,7 +73,7 @@ class Candidate:
 
 # These ranges do not expose an instruction family of their own in the public
 # zero-tail table.  0x3dxx controls how many zero instructions TRACE32 shows;
-# every 0xf400..0xfbff entry instead shows the following zero word as SC.cmps.
+# every 0xf400..0xfbff entry instead renders one zero-context ``SC.cmps``.
 # Treating either range as an ordinary 16/32-bit instruction fabricates packet
 # boundaries, so the packet shape is intentionally left unresolved.
 def packet_control_kind(word: int) -> str | None:

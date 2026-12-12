@@ -1,0 +1,18 @@
+I:fastboot: download:00020000
+
+I:fastboot: flash:modem-pub_key
+
+I:SE_PRODUCT_LCS
+
+I:fastboot: download:0007c580
+
+I:fastboot: flash:modem-sparrow-cp
+
+I:verify secure image ...
+
+I:Begin verify image:cp
+
+I:kick off cp...
+
+I:Verify success.
+

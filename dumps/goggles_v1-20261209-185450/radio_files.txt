@@ -1,0 +1,13 @@
+/system/bin/dji_hdvt_gnd
+/system/bin/modem_info.sh
+/system/bin/sdrs_log
+/system/bin/sdrs_log_cmd
+/system/bin/start_load_fpga
+/system/bin/test_pigeon_download
+/system/bin/test_pigeon_lv_ctrl
+/system/bin/test_rf.sh
+/system/etc/sdrs_offline_log.cfg
+/system/gui/xml/racing_sdr_debug.xml
+/system/lib/libdji_sdr_sec.so
+/system/lib/modules/eagle_dsp.ko
+/system/lib/modules/pigeon_modem.ko

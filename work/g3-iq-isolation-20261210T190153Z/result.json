@@ -1,0 +1,152 @@
+{
+  "run_id": "g3-iq-isolation-20261210T190153Z",
+  "started_utc": "2026-12-10T19:01:53.923162+00:00",
+  "g3_transport": 6,
+  "v1_transport": 7,
+  "attempts": [
+    {
+      "index": 1,
+      "name": "01-center-single",
+      "nf": "0x0a18",
+      "mask": "0x04",
+      "host_pre_utc": "2026-12-10T19:01:54.293484+00:00",
+      "tune": "TUNE nf=0x00000a18 status=0x00000000 cur_nf=0x00000a18 lock_ms=320",
+      "v1_pre": {
+        "DlMCS": 22,
+        "DlTpt": 38.402237,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1808,
+        "dschErr": 43,
+        "sync": 1,
+        "ssfn": 1188619,
+        "raw": "07-30 22:44:45.595 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 38.402237, DlFreq 2584, DlBw 5, dschNum 1808, dschErr 43, Noise0 5941, Noise1 5926, RSSI0 5953, RSSI1 8, RSRP0 5953, RSRP1 5953, sync 1, errRemain 0, dist 0, h 0, ssfn 12230b"
+      },
+      "iq": "IQ_CAPTURE st=0x73285949 cfg=0x00103100 len=1310720 -> /data/local/tmp/g3-iq-isolation-20261210T190153Z/01.iq in 61.4 ms (20.35 MB/s)\nFirst 8 words: 04530021 00000000 fcd502a3 00000000 ff1d0034 00000000 06effecd 00000000",
+      "pull_rc": 0,
+      "file_size": 1310720,
+      "sha256": "896e2fd4ce674a6927cd71613bb2457fe7c3c32585543946b2db1ccf3258a46a",
+      "v1_post": {
+        "DlMCS": 22,
+        "DlTpt": 37.558331,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1807,
+        "dschErr": 39,
+        "sync": 1,
+        "ssfn": 1189610,
+        "raw": "07-30 22:44:46.586 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 37.558331, DlFreq 2584, DlBw 5, dschNum 1807, dschErr 39, Noise0 6161, Noise1 6143, RSSI0 6173, RSSI1 8, RSRP0 6173, RSRP1 6173, sync 1, errRemain 0, dist 0, h 0, ssfn 1226ea"
+      },
+      "host_post_utc": "2026-12-10T19:01:56.709047+00:00"
+    },
+    {
+      "index": 2,
+      "name": "02-center-pair",
+      "nf": "0x0a18",
+      "mask": "0x0c",
+      "host_pre_utc": "2026-12-10T19:01:56.709209+00:00",
+      "tune": "TUNE nf=0x00000a18 status=0x00000000 cur_nf=0x00000a18 lock_ms=0",
+      "v1_pre": {
+        "DlMCS": 22,
+        "DlTpt": 38.201363,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1807,
+        "dschErr": 44,
+        "sync": 1,
+        "ssfn": 1246225,
+        "raw": "07-30 22:44:47.905 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 38.201363, DlFreq 2584, DlBw 5, dschNum 1807, dschErr 44, Noise0 16417, Noise1 16402, RSSI0 16429, RSSI1 8, RSRP0 16429, RSRP1 16429, sync 1, errRemain 0, dist 0, h 0, ssfn 130411"
+      },
+      "iq": "IQ_CAPTURE st=0x732e3311 cfg=0x00103100 len=1310720 -> /data/local/tmp/g3-iq-isolation-20261210T190153Z/02.iq in 70.5 ms (17.74 MB/s)\nFirst 8 words: 01d3f9a1 ffb40044 f947016e ffb40044 f947016e 003cfb8c faee0317 003cfb8c",
+      "pull_rc": 0,
+      "file_size": 1310720,
+      "sha256": "be149c4a3f2c8a4154f4491a5042da26b5b2c0bfd69cff69987b99f2eaad4169",
+      "v1_post": {
+        "DlMCS": 22,
+        "DlTpt": 35.812069,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1811,
+        "dschErr": 67,
+        "sync": 1,
+        "ssfn": 1246996,
+        "raw": "07-30 22:44:48.677 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 35.812069, DlFreq 2584, DlBw 5, dschNum 1811, dschErr 67, Noise0 9937, Noise1 9925, RSSI0 9952, RSSI1 8, RSRP0 9952, RSRP1 9952, sync 1, errRemain 0, dist 0, h 0, ssfn 130714"
+      },
+      "host_post_utc": "2026-12-10T19:01:58.877236+00:00"
+    },
+    {
+      "index": 3,
+      "name": "03-center-single-after-pair",
+      "nf": "0x0a18",
+      "mask": "0x04",
+      "host_pre_utc": "2026-12-10T19:01:58.877450+00:00",
+      "tune": "TUNE nf=0x00000a18 status=0x00000000 cur_nf=0x00000a18 lock_ms=0",
+      "v1_pre": {
+        "DlMCS": 22,
+        "DlTpt": 37.036201,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1804,
+        "dschErr": 38,
+        "sync": 1,
+        "ssfn": 1248425,
+        "raw": "07-30 22:44:50.106 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 37.036201, DlFreq 2584, DlBw 5, dschNum 1804, dschErr 38, Noise0 10440, Noise1 10428, RSSI0 10455, RSSI1 8, RSRP0 10455, RSRP1 10455, sync 1, errRemain 0, dist 0, h 0, ssfn 130ca9"
+      },
+      "iq": "IQ_CAPTURE st=0x732859a1 cfg=0x00103100 len=1310720 -> /data/local/tmp/g3-iq-isolation-20261210T190153Z/03.iq in 57.5 ms (21.74 MB/s)\nFirst 8 words: 043f05f6 00000000 fe6bfe6d 00000000 fa45fe95 00000000 fa79039d 00000000",
+      "pull_rc": 0,
+      "file_size": 1310720,
+      "sha256": "140b405da01b70a09468fcc07a9d474c9b3ca169399b2f2c9b9575cf812f64cf",
+      "v1_post": {
+        "DlMCS": 22,
+        "DlTpt": 38.881012,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1806,
+        "dschErr": 36,
+        "sync": 1,
+        "ssfn": 1249196,
+        "raw": "07-30 22:44:50.877 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 38.881012, DlFreq 2584, DlBw 5, dschNum 1806, dschErr 36, Noise0 4216, Noise1 4204, RSSI0 4228, RSSI1 8, RSRP0 4228, RSRP1 4231, sync 1, errRemain 0, dist 0, h 0, ssfn 130fac"
+      },
+      "host_post_utc": "2026-12-10T19:02:01.049370+00:00"
+    },
+    {
+      "index": 4,
+      "name": "04-lower-single",
+      "nf": "0x0a14",
+      "mask": "0x04",
+      "host_pre_utc": "2026-12-10T19:02:01.049511+00:00",
+      "tune": "TUNE nf=0x00000a14 status=0x00000000 cur_nf=0x00000a14 lock_ms=12",
+      "v1_pre": {
+        "DlMCS": 22,
+        "DlTpt": 38.15292,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1807,
+        "dschErr": 38,
+        "sync": 1,
+        "ssfn": 1250405,
+        "raw": "07-30 22:44:52.086 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 38.152920, DlFreq 2584, DlBw 5, dschNum 1807, dschErr 38, Noise0 4432, Noise1 4420, RSSI0 4447, RSSI1 8, RSRP0 4447, RSRP1 4447, sync 1, errRemain 0, dist 0, h 0, ssfn 131465"
+      },
+      "iq": "IQ_CAPTURE st=0x73285961 cfg=0x00103100 len=1310720 -> /data/local/tmp/g3-iq-isolation-20261210T190153Z/04.iq in 64.4 ms (19.40 MB/s)\nFirst 8 words: 011d00af 00000000 05100099 00000000 fd980211 00000000 fab105a1 00000000",
+      "pull_rc": 0,
+      "file_size": 1310720,
+      "sha256": "bb877d7c11c3c970fc5aef66dfd570eb8da4f572748602b43ceb057fa3949168",
+      "v1_post": {
+        "DlMCS": 22,
+        "DlTpt": 38.15292,
+        "DlFreq": 2584,
+        "DlBw": 5,
+        "dschNum": 1807,
+        "dschErr": 38,
+        "sync": 1,
+        "ssfn": 1251408,
+        "raw": "07-30 22:44:53.089 F/DUSS57  (  255): V5 fSINR 2, DlMCS 22, DlTpt 38.152920, DlFreq 2584, DlBw 5, dschNum 1807, dschErr 38, Noise0 4432, Noise1 4420, RSSI0 4447, RSSI1 8, RSRP0 4447, RSRP1 4447, sync 1, errRemain 0, dist 0, h 0, ssfn 131850"
+      },
+      "host_post_utc": "2026-12-10T19:02:03.200146+00:00"
+    }
+  ],
+  "restore": "RESTORE_DIGITAL status=0x00000000 scan_bw=0x00040a00",
+  "remote_remaining": "",
+  "completed_utc": "2026-12-10T19:02:03.376183+00:00",
+  "failure": null
+}

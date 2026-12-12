@@ -1,0 +1,119 @@
+{
+  "cp_X164.bin": {
+    "branch_targets": 10320,
+    "instructions": 111824,
+    "kinds": {
+      "prefix": 185,
+      "undef-16": 6742,
+      "x1622-16": 42001,
+      "x1622-32": 62896
+    },
+    "labels": {
+      "X1622_ORACLE_DECODE": 41453,
+      "XC_BOUNDARY_UNKNOWN": 813,
+      "XC_BRR_LOW8_ZERO": 147,
+      "XC_LENGTH_PROVED": 111011,
+      "XC_LOW8_UNKNOWN": 60258
+    },
+    "low8_annotated": 60479,
+    "nop_boundary_ratio": 0.6299741106529869,
+    "nop_halfwords": 10429,
+    "nop_on_walker_boundary": 6570,
+    "proved_high_bit_fields": 7855,
+    "templates": 4769
+  },
+  "cp_X450.bin": {
+    "branch_targets": 3552,
+    "instructions": 57421,
+    "kinds": {
+      "prefix": 408,
+      "truncated": 1,
+      "undef-16": 3465,
+      "x1622-16": 21208,
+      "x1622-32": 32339
+    },
+    "labels": {
+      "X1622_ORACLE_DECODE": 20673,
+      "XC_BOUNDARY_UNKNOWN": 850,
+      "XC_BRR_LOW8_ZERO": 1225,
+      "XC_LENGTH_PROVED": 56571,
+      "XC_LOW8_UNKNOWN": 28937
+    },
+    "low8_annotated": 29181,
+    "nop_boundary_ratio": 0.6233055885850178,
+    "nop_halfwords": 8410,
+    "nop_on_walker_boundary": 5242,
+    "proved_high_bit_fields": 7855,
+    "templates": 4769
+  },
+  "cp_X451.bin": {
+    "branch_targets": 2406,
+    "instructions": 35353,
+    "kinds": {
+      "prefix": 276,
+      "truncated": 1,
+      "undef-16": 1317,
+      "x1622-16": 12552,
+      "x1622-32": 21207
+    },
+    "labels": {
+      "X1622_ORACLE_DECODE": 12029,
+      "XC_BOUNDARY_UNKNOWN": 825,
+      "XC_BRR_LOW8_ZERO": 914,
+      "XC_LENGTH_PROVED": 34528,
+      "XC_LOW8_UNKNOWN": 18692
+    },
+    "low8_annotated": 18936,
+    "nop_boundary_ratio": 0.6087551299589603,
+    "nop_halfwords": 3655,
+    "nop_on_walker_boundary": 2225,
+    "proved_high_bit_fields": 7855,
+    "templates": 4769
+  },
+  "dsp_X450.bin": {
+    "branch_targets": 3427,
+    "instructions": 59076,
+    "kinds": {
+      "prefix": 393,
+      "undef-16": 3580,
+      "x1622-16": 22115,
+      "x1622-32": 32988
+    },
+    "labels": {
+      "X1622_ORACLE_DECODE": 21598,
+      "XC_BOUNDARY_UNKNOWN": 807,
+      "XC_BRR_LOW8_ZERO": 1227,
+      "XC_LENGTH_PROVED": 58269,
+      "XC_LOW8_UNKNOWN": 29626
+    },
+    "low8_annotated": 29849,
+    "nop_boundary_ratio": 0.6192012459672933,
+    "nop_halfwords": 8989,
+    "nop_on_walker_boundary": 5566,
+    "proved_high_bit_fields": 7855,
+    "templates": 4769
+  },
+  "dsp_X451.bin": {
+    "branch_targets": 2492,
+    "instructions": 37728,
+    "kinds": {
+      "prefix": 217,
+      "undef-16": 1822,
+      "x1622-16": 13833,
+      "x1622-32": 21856
+    },
+    "labels": {
+      "X1622_ORACLE_DECODE": 13331,
+      "XC_BOUNDARY_UNKNOWN": 752,
+      "XC_BRR_LOW8_ZERO": 947,
+      "XC_LENGTH_PROVED": 36976,
+      "XC_LOW8_UNKNOWN": 19410
+    },
+    "low8_annotated": 19609,
+    "nop_boundary_ratio": 0.5931253502708761,
+    "nop_halfwords": 5353,
+    "nop_on_walker_boundary": 3175,
+    "proved_high_bit_fields": 7855,
+    "templates": 4769
+  }
+}

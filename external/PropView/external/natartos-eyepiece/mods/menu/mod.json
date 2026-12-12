@@ -1,0 +1,9 @@
+{
+  "id": "menu",
+  "name": "Menu Framework",
+  "version": "3.0",
+  "type": "preload",
+  "so": "hook_menu.so",
+  "description": "Menu injection framework. Provides natartos_menu_register() API — app mods register their own entries.",
+  "menu": null
+}

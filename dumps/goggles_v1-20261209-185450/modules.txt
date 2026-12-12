@@ -1,0 +1,9 @@
+snd_soc_nau8825 33238 1 - Live 0xbf0db000
+designware_i2s 9964 2 - Live 0xbf0d5000
+snd_soc_cs47l35 400591 0 - Live 0xbf069000
+snd_soc_simple_card 8637 1 snd_soc_cs47l35, Live 0xbf062000
+snd_soc_simple_card_utils 4954 1 snd_soc_simple_card, Live 0xbf05d000
+fusion 98873 2 - Live 0xbf036000 (O)
+pigeon_modem 50210 12 - Live 0xbf023000 (O)
+icc_chnl_v2 84016 1 pigeon_modem, Live 0xbf007000 (O)
+gpio_keys 9193 0 - Live 0xbf000000

@@ -1,0 +1,22 @@
+class captures/rosetta1/s_01.iq: phase=0 offset=13059 rows=7 coherence=0.364
+class captures/rosetta1/s_02.iq: phase=5 offset=13054 rows=7 coherence=0.282
+class captures/rosetta1/s_03.iq: phase=5 offset=13049 rows=7 coherence=0.341
+class captures/rosetta1/s_04.iq: phase=5 offset=13046 rows=7 coherence=0.294
+class captures/rosetta1/s_05.iq: phase=0 offset=13038 rows=7 coherence=0.367
+class captures/rosetta1/s_06.iq: phase=0 offset=13032 rows=6 coherence=0.342
+class captures/rosetta1/s_07.iq: phase=0 offset=13028 rows=6 coherence=0.295
+class captures/rosetta1/s_08.iq: phase=0 offset=13022 rows=6 coherence=0.375
+class captures/rosetta1/s_09.iq: phase=5 offset=13020 rows=7 coherence=0.338
+class captures/rosetta1/s_10.iq: phase=0 offset=13011 rows=7 coherence=0.303
+class work/current-g3-centers-lane0/center-pair.iq: phase=0 offset=3950 rows=7 coherence=0.517
+class work/current-g3-centers-lane0/center-single.iq: phase=0 offset=4018 rows=8 coherence=0.623
+search: train=10 held-out=2 M=960..1440 step 12 offset=-48..48 step 6
+
+model frequency:
+  train-selected M=1092 offset=+12 u=20 v=1 q=740 direct
+  train median=0.1786; frozen held-out median=0.2346; held-out rank=11/697
+  train per-capture=0.1818,0.1744,0.1862,0.1714,0.1801,0.1783,0.1737,0.1817,0.1790,0.1729
+  held-out per-capture=0.2339,0.2353
+  held-out refit M=1068 offset=+0 u=9 v=1 q=342 conjugate median=0.2367
+  allocation stability: delta_M=-24 delta_offset=-12; within one grid step=False
+  null median/p95=0.0981/0.1004; empirical p=0.0078

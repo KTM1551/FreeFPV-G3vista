@@ -1,0 +1,17 @@
+{
+  "port": 0,
+  "interface": 3,
+  "configured_in": "0x84",
+  "configured_out": "0x4",
+  "transfer": "libusb_bulk_transfer_ion",
+  "request_bytes": 1048576,
+  "host_ion_ingress": {
+    "usb_sha256": "4c9fc67ab1304026d2f720c2665c7d7fb4b35dc85e3e45e2e322e18661b23b37",
+    "host_backend": "linux_usbfs_backend",
+    "request_buffer": "host HAL physical slot base + accumulated bytes + per-URB displacement",
+    "actual_bytes": "sum of completed URB actual lengths, separate from request capacity",
+    "normal_release": "free bulk URB metadata, notify sync caller, copy count, free transfer; host slot retained",
+    "timeout_with_bytes": "framework returns the partial count",
+    "peer_buffer_address_or_session_observed": false
+  }
+}

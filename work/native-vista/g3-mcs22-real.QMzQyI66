@@ -1,0 +1,2 @@
+make: Nothing to be done for `g3'.
+{"file": "work/g3-vista-live16-accepted-20261211T000132Z/ant2.iq", "source": "G3-recorded RF", "input_sha256": "812aa6d645bfb343d97ebbfe99c0f42b401fdba3f1c6aba924b1cfcb451a2e69", "mcs22": [{"sample": 181535, "side": -1, "mcs": 22, "blocks": 6, "crc24b_mask": 7, "complete": false}, {"sample": 181535, "side": 1, "mcs": 22, "blocks": 6, "crc24b_mask": 1, "complete": false}], "complete_packets": 0}

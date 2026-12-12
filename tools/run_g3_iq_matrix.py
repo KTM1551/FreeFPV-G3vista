@@ -165,6 +165,58 @@ def classify_capture_result(
     return reasons, classification
 
 
+def classify_manifest_capture(record: dict) -> str:
+    """Recover a capture classification from old append-only manifest rows."""
+    stored = record.get("capture_classification")
+    if isinstance(stored, str) and stored:
+        return stored
+
+    iq_status = record.get("iq_status")
+    first_line = iq_status.splitlines()[0] if isinstance(iq_status, str) and iq_status else ""
+    match = IQ_RE.search(first_line)
+    status = int(match.group(1), 16) if match else 0
+    reported = int(match.group(3)) if match else 0
+    file_size = record.get("file_size")
+    if not isinstance(file_size, int) or isinstance(file_size, bool):
+        file_size = 0
+    sha = record.get("sha256")
+    sha = sha if isinstance(sha, str) and sha else None
+    rejection = record.get("rejection_reason")
+    duplicate = isinstance(rejection, str) and "duplicate IQ SHA-256" in rejection
+    _, classification = classify_capture_result(
+        parsed=match is not None,
+        status=status,
+        reported=reported,
+        file_size=file_size,
+        sha=sha,
+        seen_hashes={sha} if duplicate and sha is not None else set(),
+    )
+    return classification
+
+
+def select_recovery_method(
+    *,
+    classification: str,
+    previous_accepted_mask: int | None,
+    requested_mask: int,
+) -> str | None:
+    """Allow tune recovery only for a same-mask dump-start timeout.
+
+    An away/back tune changes RF selection, but it does not establish that the
+    dump engine accepted a pair-to-single antenna transition.  The captured
+    sequence-6 evidence showed that retry to be ineffective, so mask-transition
+    failures stop for offline diagnosis instead of issuing another capture.
+    """
+    if classification not in {
+        "dump-start-timeout",
+        "dump-start-timeout-with-stale-buffer",
+    }:
+        return None
+    if previous_accepted_mask is not None and previous_accepted_mask != requested_mask:
+        return None
+    return "away-back-tune"
+
+
 def attempt_artifact_filename(filename: str, attempt: int, accepted: bool) -> str:
     """Give every rejected attempt a non-colliding evidence filename."""
     if accepted:
@@ -190,6 +242,7 @@ def capture_attempt(
     g3_transport: int,
     v1_transport: int,
     seen_hashes: set[str],
+    previous_accepted_mask: int | None,
     recovery: dict[str, object] | None = None,
 ) -> tuple[bool, bool, str | None]:
     """Return accepted, recoverable, reason."""
@@ -258,7 +311,12 @@ def capture_attempt(
     if int(post["dschErr"]) > int(pre["dschErr"]):
         reasons.append("V1 dschErr increased")
 
-    recoverable = bool(reasons) and all(
+    recovery_method = select_recovery_method(
+        classification=capture_classification,
+        previous_accepted_mask=previous_accepted_mask,
+        requested_mask=slot.mask,
+    )
+    recoverable = bool(reasons) and recovery_method is not None and all(
         reason.startswith(("IQ_CAPTURE status", "short IQ capture", "duplicate IQ"))
         for reason in reasons
     )
@@ -282,6 +340,7 @@ def capture_attempt(
         "filename": slot.filename,
         "artifact_filename": artifact_filename,
         "capture_classification": capture_classification,
+        "next_recovery_method": recovery_method,
         "recovery": recovery,
         "host_utc_pre": pre_utc,
         "iq_start_utc": iq_start,
@@ -355,6 +414,7 @@ def main() -> int:
     manifest = run_dir / "manifest.jsonl"
     seen_hashes: set[str] = set()
     accepted_sequences: set[int] = set()
+    accepted_masks_by_sequence: dict[int, int] = {}
     attempts_by_sequence: dict[int, list[dict]] = {}
 
     if args.resume:
@@ -368,11 +428,38 @@ def main() -> int:
             attempts_by_sequence.setdefault(sequence, []).append(record)
             if record.get("accepted") is True:
                 accepted_sequences.add(sequence)
+                mask = record.get("mask")
+                try:
+                    accepted_masks_by_sequence[sequence] = int(mask, 0) if isinstance(mask, str) else int(mask)
+                except (TypeError, ValueError):
+                    raise SystemExit(f"sequence {sequence} has an invalid accepted mask")
             sha = record.get("sha256")
             if isinstance(sha, str) and sha:
                 seen_hashes.add(sha)
         if len(accepted_sequences) == len(validator.EXPECTED_MATRIX):
             raise SystemExit("run is already complete")
+        for slot in validator.EXPECTED_MATRIX:
+            if slot.sequence in accepted_sequences:
+                continue
+            prior = attempts_by_sequence.get(slot.sequence, [])
+            if len(prior) > 1 or (prior and prior[-1].get("accepted") is not False):
+                raise SystemExit(f"sequence {slot.sequence} has unsafe resume history")
+            previous_mask = accepted_masks_by_sequence.get(slot.sequence - 1)
+            if slot.sequence > 1 and previous_mask is None:
+                raise SystemExit(f"sequence {slot.sequence} lacks an accepted predecessor")
+            if prior:
+                classification = classify_manifest_capture(prior[-1])
+                method = select_recovery_method(
+                    classification=classification,
+                    previous_accepted_mask=previous_mask,
+                    requested_mask=slot.mask,
+                )
+                if method is None:
+                    raise SystemExit(
+                        f"sequence {slot.sequence} cannot resume: {classification} "
+                        "is not eligible for automatic recovery in this transition"
+                    )
+            break
         for name in ("bw.txt", "restore.txt"):
             source = run_dir / name
             backup = run_dir / f"{source.stem}-before-resume{source.suffix}"
@@ -415,6 +502,9 @@ def main() -> int:
             if len(prior) > 1 or (prior and prior[-1].get("accepted") is not False):
                 raise RuntimeError(f"sequence {slot.sequence} has unsafe resume history")
             attempt = 2 if prior else 1
+            previous_mask = accepted_masks_by_sequence.get(slot.sequence - 1)
+            if slot.sequence > 1 and previous_mask is None:
+                raise RuntimeError(f"sequence {slot.sequence} lacks an accepted predecessor")
             print(
                 f"[{slot.sequence:02d}/38] {slot.phase} nf=0x{slot.nf:03x} "
                 f"mask=0x{slot.mask:02x} attempt={attempt}",
@@ -422,6 +512,16 @@ def main() -> int:
             )
             recovery: dict[str, object] | None = None
             if attempt == 2:
+                classification = classify_manifest_capture(prior[-1])
+                method = select_recovery_method(
+                    classification=classification,
+                    previous_accepted_mask=previous_mask,
+                    requested_mask=slot.mask,
+                )
+                if method != "away-back-tune":
+                    raise RuntimeError(
+                        f"sequence {slot.sequence} recovery is not eligible: {classification}"
+                    )
                 recovery = _recover_tune(args.g3_transport, slot)
             accepted, recoverable, reason = capture_attempt(
                 slot=slot,
@@ -432,10 +532,12 @@ def main() -> int:
                 g3_transport=args.g3_transport,
                 v1_transport=args.v1_transport,
                 seen_hashes=seen_hashes,
+                previous_accepted_mask=previous_mask,
                 recovery=recovery,
             )
             if accepted:
                 accepted_sequences.add(slot.sequence)
+                accepted_masks_by_sequence[slot.sequence] = slot.mask
                 continue
             if attempt != 1 or not recoverable:
                 raise RuntimeError(f"sequence {slot.sequence} rejected: {reason}")
@@ -449,11 +551,13 @@ def main() -> int:
                 g3_transport=args.g3_transport,
                 v1_transport=args.v1_transport,
                 seen_hashes=seen_hashes,
+                previous_accepted_mask=previous_mask,
                 recovery=recovery,
             )
             if not accepted:
                 raise RuntimeError(f"sequence {slot.sequence} recovery failed: {reason}")
             accepted_sequences.add(slot.sequence)
+            accepted_masks_by_sequence[slot.sequence] = slot.mask
     except Exception as exc:
         failure = exc
     finally:

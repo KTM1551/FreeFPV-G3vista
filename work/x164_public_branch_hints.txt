@@ -1,0 +1,312 @@
+{
+  "firmware": "work/fw/cp_X164.bin",
+  "logical_type1_bytes": 349440,
+  "aligned_candidates": 174720,
+  "unique_32bit_masked_keys": 23020,
+  "kinds": {
+    "x1622-16-exact-label": 96354,
+    "x1622-32-zero-low8-hint": 70770,
+    "x1622-f4xx-fbxx-packet-control": 7173,
+    "x1622-3dxx-packet-control": 423
+  },
+  "top_families": [
+    [
+      "undef",
+      18886
+    ],
+    [
+      "SQ.nop",
+      10597
+    ],
+    [
+      "SC.mov",
+      8898
+    ],
+    [
+      "x1622-f4xx-fbxx-packet-control",
+      7173
+    ],
+    [
+      "LS0.ld{b,u}",
+      6344
+    ],
+    [
+      "SC.cmps{eq}",
+      6214
+    ],
+    [
+      "LS0.st{b}",
+      6180
+    ],
+    [
+      "SC.adds",
+      5079
+    ],
+    [
+      "A.S.clr",
+      4136
+    ],
+    [
+      "SQ.call{t}",
+      3923
+    ],
+    [
+      "LS0.push{dw}",
+      3210
+    ],
+    [
+      "SQ.brr{nt}",
+      2974
+    ],
+    [
+      "LS1.ld{b,u}",
+      2899
+    ],
+    [
+      "A.S.copy",
+      2794
+    ],
+    [
+      "SQ.brr",
+      2764
+    ],
+    [
+      "LS0.modr",
+      2702
+    ],
+    [
+      "A.S.sub",
+      2690
+    ],
+    [
+      "LS0.ld{b}",
+      2675
+    ],
+    [
+      "LS0.st{dw}",
+      2499
+    ],
+    [
+      "SC.cmps{gt}",
+      2495
+    ],
+    [
+      "SC.cmps{neq}",
+      2371
+    ],
+    [
+      "A.S.add",
+      2336
+    ],
+    [
+      "A.S.mov",
+      2293
+    ],
+    [
+      "M0.cmp{dw,eq}",
+      2292
+    ],
+    [
+      "M0.cmp{dw,neq}",
+      2291
+    ],
+    [
+      "SC.cmps{lt}",
+      1933
+    ],
+    [
+      "SC.subs",
+      1885
+    ],
+    [
+      "LS0.pop{dw}",
+      1857
+    ],
+    [
+      "LS0.st{w}",
+      1824
+    ],
+    [
+      "A.S.shift{dw,ar}",
+      1760
+    ],
+    [
+      "SQ.brr{ds1}",
+      1691
+    ],
+    [
+      "SC.shifts{ar}",
+      1610
+    ],
+    [
+      "A.L.tst{bit}",
+      1493
+    ],
+    [
+      "SQ.brr{t}",
+      1459
+    ],
+    [
+      "A.S.mov{u}",
+      1458
+    ],
+    [
+      "LS1.st{b}",
+      1391
+    ],
+    [
+      "LS0.ld{dw}",
+      1354
+    ],
+    [
+      "A.S.clr{rnd}",
+      1321
+    ],
+    [
+      "SQ.brr{ds2}",
+      1138
+    ],
+    [
+      "A.L.and",
+      1083
+    ]
+  ],
+  "compatibility_warning": "The public corpus is X1622. X1643 labels are hypotheses; XC4500 results are compatibility statistics only."
+}
+type1@0x00000006 9aa0 d99f  x1622-32-zero-low8-hint: SQ.brr{t} 0x364,?pra0 low8=0x9f UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 868, 'actual_encoding_low8': 159, 'complete_target_known': False}
+type1@0x0000000a 9ab7 2282  x1622-32-zero-low8-hint: SQ.brr{t} 0xFFFFDC88,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 4294958216, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x0000002e 3007       x1622-16-exact-label: SQ.brr 0x0
+type1@0x0000004e 9aa3 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0xC00,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 3072, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x0000006e 9aa3 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0xC00,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 3072, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x0000008e daa2 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0x800,?pra0 low8=0x00 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 2048, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x000000ce 3007       x1622-16-exact-label: SQ.brr 0x0
+type1@0x0000010e 3007       x1622-16-exact-label: SQ.brr 0x0
+type1@0x0000014e daa7 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0x1C00,?pra0 low8=0x00 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 7168, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x000001ce 3007       x1622-16-exact-label: SQ.brr 0x0
+type1@0x0000020e 9aa3 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0xC00,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 3072, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x0000024e 9aa4 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0x1000,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 4096, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x0000028e 9aa4 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0x1000,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 4096, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x000002ce 3007       x1622-16-exact-label: SQ.brr 0x0
+type1@0x000002ea 9aa0 3ca0  x1622-32-zero-low8-hint: SQ.brr{t} 0xF0,?pra0 low8=0xa0 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 240, 'actual_encoding_low8': 160, 'complete_target_known': False}
+type1@0x00000304 9af6 2282  x1622-32-zero-low8-hint: SQ.callr{t} 0xFFFFD888,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.callr{t}', 'zero_low8_displacement': 4294957192, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x00000318 dafb c11f  x1622-32-zero-low8-hint: SQ.callr{t} 0xFFFFEF04,?pra0 low8=0x1f UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.callr{t}', 'zero_low8_displacement': 4294962948, 'actual_encoding_low8': 31, 'complete_target_known': False}
+type1@0x0000031c 9aff 24ff  x1622-32-zero-low8-hint: SQ.callr{t} 0xFFFFFC90,?pra0 low8=0xff UNKNOWN
+  partial-branch={'family': 'SQ.callr{t}', 'zero_low8_displacement': 4294966416, 'actual_encoding_low8': 255, 'complete_target_known': False}
+type1@0x0000032e 9af7 005f  x1622-32-zero-low8-hint: SQ.callr{t} 0xFFFFDC00,?pra0 low8=0x5f UNKNOWN
+  partial-branch={'family': 'SQ.callr{t}', 'zero_low8_displacement': 4294958080, 'actual_encoding_low8': 95, 'complete_target_known': False}
+type1@0x00000342 9aff 24ff  x1622-32-zero-low8-hint: SQ.callr{t} 0xFFFFFC90,?pra0 low8=0xff UNKNOWN
+  partial-branch={'family': 'SQ.callr{t}', 'zero_low8_displacement': 4294966416, 'actual_encoding_low8': 255, 'complete_target_known': False}
+type1@0x0000034a 9af7 2282  x1622-32-zero-low8-hint: SQ.callr{t} 0xFFFFDC88,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.callr{t}', 'zero_low8_displacement': 4294958216, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x00000418 db76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x00000422 9b76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x00000430 9b64 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1088,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 4232, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x00000444 9b65 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1488,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 5256, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x0000044a 302c       x1622-16-exact-label: SQ.brr 0x0A,?prg0
+type1@0x0000047e db7c cb84  x1622-32-zero-low8-hint: SQ.call{t} 0x732C,?pra0 low8=0x84 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 29484, 'actual_encoding_low8': 132, 'complete_target_known': False}
+type1@0x000004ae db76 f801  x1622-32-zero-low8-hint: SQ.call{t} 0x5BE0,?pra0 low8=0x01 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 23520, 'actual_encoding_low8': 1, 'complete_target_known': False}
+type1@0x000004b6 9b76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x000004c4 9b64 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1088,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 4232, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x000004d0 3284       x1622-16-exact-label: SQ.brr{ds1} 0x20,?prg0
+type1@0x000004e2 9b76 2282  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x000004fc daa0 5a00  x1622-32-zero-low8-hint: SQ.brr{t} 0x168,?pra0 low8=0x00 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 360, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x00000500 33ff       x1622-16-exact-label: SQ.brr{ds1} 0x7E
+type1@0x00000508 9b66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x00000528 db66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x0000053c 33ff       x1622-16-exact-label: SQ.brr{ds1} 0x7E
+type1@0x00000544 db66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x00000558 33ff       x1622-16-exact-label: SQ.brr{ds1} 0x7E
+type1@0x00000564 db66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x0000056a db89 97b5  x1622-32-zero-low8-hint: SQ.brar r5,?pra0 low8=0xb5 UNKNOWN vliw_next=1
+type1@0x00000574 33ff       x1622-16-exact-label: SQ.brr{ds1} 0x7E
+type1@0x00000584 9a80 3901  x1622-32-zero-low8-hint: SQ.brr{nt} 0xE4,?pra0 low8=0x01 UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'zero_low8_displacement': 228, 'actual_encoding_low8': 1, 'complete_target_known': False}
+type1@0x0000058a 3515       x1622-16-exact-label: SQ.brr{ds2} 0x44,?prg1
+type1@0x000005e4 305e       x1622-16-exact-label: SQ.brr 0x16,?prg2
+type1@0x000005f0 30af       x1622-16-exact-label: SQ.brr 0x2A
+type1@0x000005f2 33ff       x1622-16-exact-label: SQ.brr{ds1} 0x7E
+type1@0x000005fa 9b66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x00000604 db66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x00000628 3076       x1622-16-exact-label: SQ.brr 0x1C,?prg2
+type1@0x00000630 9b65 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1488,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 5256, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x00000638 db96 9a9f  x1622-32-zero-low8-hint: SQ.brar r6,?pra0 low8=0x9f UNKNOWN vliw_next=1
+type1@0x0000063a 9a9f 118c  x1622-32-zero-low8-hint: SQ.brr{nt} 0xFFFFFC44,?pra0 low8=0x8c UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'zero_low8_displacement': 4294966340, 'actual_encoding_low8': 140, 'complete_target_known': False}
+type1@0x00000642 3114       x1622-16-exact-label: SQ.brr 0x44,?prg0
+type1@0x00000654 db6e 3bfe  x1622-32-zero-low8-hint: SQ.call{t} 0x38EC,?pra0 low8=0xfe UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 14572, 'actual_encoding_low8': 254, 'complete_target_known': False}
+type1@0x0000066c db7d 1600  x1622-32-zero-low8-hint: SQ.call{t} 0x7458,?pra0 low8=0x00 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 29784, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x00000686 db7c 5a20  x1622-32-zero-low8-hint: SQ.call{t} 0x7168,?pra0 low8=0x20 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 29032, 'actual_encoding_low8': 32, 'complete_target_known': False}
+type1@0x000006a6 9b64 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1088,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 4232, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x000006c0 9b76 2282  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x000006ce 3284       x1622-16-exact-label: SQ.brr{ds1} 0x20,?prg0
+type1@0x000006da daa0 5a00  x1622-32-zero-low8-hint: SQ.brr{t} 0x168,?pra0 low8=0x00 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 360, 'actual_encoding_low8': 0, 'complete_target_known': False}
+type1@0x000006ea 9b76 2282  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x000006fc 9b76 2282  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x82 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 130, 'complete_target_known': False}
+type1@0x00000714 9b66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x0000072c 33ff       x1622-16-exact-label: SQ.brr{ds1} 0x7E
+type1@0x0000073a 9b76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x0000074c 9a9f 301d  x1622-32-zero-low8-hint: SQ.brr{nt} 0xFFFFFCC0,?pra0 low8=0x1d UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'zero_low8_displacement': 4294966464, 'actual_encoding_low8': 29, 'complete_target_known': False}
+type1@0x0000074e 301d       x1622-16-exact-label: SQ.brr 0x6,?prg1
+type1@0x00000796 9b66 2280  x1622-32-zero-low8-hint: SQ.call{t} 0x1888,?pra0 low8=0x80 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 6280, 'actual_encoding_low8': 128, 'complete_target_known': False}
+type1@0x000007a4 db76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x000007c6 9b76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x000007ce 9a00 9aa0  x1622-32-zero-low8-hint: SQ.breako{sl1} 0x268,?pra0 low8=0xa0 UNKNOWN
+type1@0x000007d0 9aa0 4c6b  x1622-32-zero-low8-hint: SQ.brr{t} 0x130,?pra0 low8=0x6b UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 304, 'actual_encoding_low8': 107, 'complete_target_known': False}
+type1@0x000007d6 9a80 0e1d  x1622-32-zero-low8-hint: SQ.brr{nt} 0x38,?pra0 low8=0x1d UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'zero_low8_displacement': 56, 'actual_encoding_low8': 29, 'complete_target_known': False}
+type1@0x000007e8 9b76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x000007f0 9aa0 4c6f  x1622-32-zero-low8-hint: SQ.brr{t} 0x130,?pra0 low8=0x6f UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 304, 'actual_encoding_low8': 111, 'complete_target_known': False}
+type1@0x000007f6 9a80 0e1d  x1622-32-zero-low8-hint: SQ.brr{nt} 0x38,?pra0 low8=0x1d UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'zero_low8_displacement': 56, 'actual_encoding_low8': 29, 'complete_target_known': False}
+type1@0x00000808 9b76 2283  x1622-32-zero-low8-hint: SQ.call{t} 0x5888,?pra0 low8=0x83 UNKNOWN
+  partial-branch={'family': 'SQ.call{t}', 'zero_low8_displacement': 22664, 'actual_encoding_low8': 131, 'complete_target_known': False}
+type1@0x00000810 9aa0 4e63  x1622-32-zero-low8-hint: SQ.brr{t} 0x138,?pra0 low8=0x63 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'zero_low8_displacement': 312, 'actual_encoding_low8': 99, 'complete_target_known': False}
+type1@0x00000816 9a80 0e1d  x1622-32-zero-low8-hint: SQ.brr{nt} 0x38,?pra0 low8=0x1d UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'zero_low8_displacement': 56, 'actual_encoding_low8': 29, 'complete_target_known': False}

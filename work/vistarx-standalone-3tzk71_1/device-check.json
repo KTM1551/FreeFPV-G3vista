@@ -1,0 +1,279 @@
+{
+  "product": "e3t_zv902",
+  "build": "38460",
+  "process_uid": 2000,
+  "scope": "No radio IO; test binaries plus one independently encoded channel-0 text calibration sent. Noise file was already on device. Generated no-grant scans timed inside consumer_poll. No camera/video file supplied.",
+  "binary_and_fixture_sha256": {
+    "scan_before": "e5bed73032b8634b48164f5b2f4c63701d86e87cd9ef60fee523edd39a44d5f7",
+    "scan_after": "c63b9a5e13fba7bc9c910ceab149015e272977d1f020958172f2371919c318ea",
+    "vistarx": "d660fcc40962303abdf9fefee59d8ff12c3e039a31fa4d610fd7af9db91621b4",
+    "calibration.g3rx": "382bd367619516c97edaa4cb23cd2a1494b344fa3fd97470911c507440222e39"
+  },
+  "live": {
+    "receiver": "VistaRX",
+    "mode": "live",
+    "status": "no_internal_source",
+    "clear_frames": 0
+  },
+  "nonvideo_calibration": [
+    {
+      "event": "verified_transport",
+      "source": "file_replay",
+      "sample": 0,
+      "mcs": 22,
+      "rv": 0,
+      "bytes": 4347,
+      "blocks": 6,
+      "block_mask": 63,
+      "crc24a": true,
+      "payload_crc32": "0efb2cbb",
+      "first_identical_sample": 0
+    },
+    {
+      "event": "replay_complete",
+      "grants": 1,
+      "verified_transports": 1,
+      "distinct_payloads": 1,
+      "complete_records": 0,
+      "clear_frames": 0,
+      "media_source": "no_trusted_clear_provider"
+    }
+  ],
+  "local_noise_sha256": "f687ef42009644a831ee58f2027c2f6bedae0ed87da938520a9e6a27591e29f2",
+  "local_noise": [
+    {
+      "event": "replay_complete",
+      "grants": 0,
+      "verified_transports": 0,
+      "distinct_payloads": 0,
+      "complete_records": 0,
+      "clear_frames": 0,
+      "media_source": "no_trusted_clear_provider"
+    }
+  ],
+  "scan_order": "before, after, after, before; exclude each invocation first pair",
+  "median_ms_by_source_ms": {
+    "scan_before": {
+      "5": 90.2459635,
+      "32": 674.6295574999999
+    },
+    "scan_after": {
+      "5": 65.9011715,
+      "32": 492.5484375
+    }
+  },
+  "runs": [
+    {
+      "binary": "scan_before",
+      "rows": [
+        {
+          "run": 0,
+          "source_ms": 5,
+          "poll_ns": 87254427,
+          "grants": 0
+        },
+        {
+          "run": 0,
+          "source_ms": 32,
+          "poll_ns": 675598698,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 5,
+          "poll_ns": 89153125,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 32,
+          "poll_ns": 692064323,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 5,
+          "poll_ns": 93520313,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 32,
+          "poll_ns": 657455990,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 5,
+          "poll_ns": 87301823,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 32,
+          "poll_ns": 671063542,
+          "grants": 0
+        }
+      ]
+    },
+    {
+      "binary": "scan_after",
+      "rows": [
+        {
+          "run": 0,
+          "source_ms": 5,
+          "poll_ns": 73569010,
+          "grants": 0
+        },
+        {
+          "run": 0,
+          "source_ms": 32,
+          "poll_ns": 494479948,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 5,
+          "poll_ns": 65111458,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 32,
+          "poll_ns": 528904427,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 5,
+          "poll_ns": 62658594,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 32,
+          "poll_ns": 484030208,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 5,
+          "poll_ns": 66690885,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 32,
+          "poll_ns": 493189583,
+          "grants": 0
+        }
+      ]
+    },
+    {
+      "binary": "scan_after",
+      "rows": [
+        {
+          "run": 0,
+          "source_ms": 5,
+          "poll_ns": 73808333,
+          "grants": 0
+        },
+        {
+          "run": 0,
+          "source_ms": 32,
+          "poll_ns": 562321614,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 5,
+          "poll_ns": 73181511,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 32,
+          "poll_ns": 491907292,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 5,
+          "poll_ns": 64635156,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 32,
+          "poll_ns": 483218750,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 5,
+          "poll_ns": 71010677,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 32,
+          "poll_ns": 494931250,
+          "grants": 0
+        }
+      ]
+    },
+    {
+      "binary": "scan_before",
+      "rows": [
+        {
+          "run": 0,
+          "source_ms": 5,
+          "poll_ns": 90626562,
+          "grants": 0
+        },
+        {
+          "run": 0,
+          "source_ms": 32,
+          "poll_ns": 667518489,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 5,
+          "poll_ns": 91338802,
+          "grants": 0
+        },
+        {
+          "run": 1,
+          "source_ms": 32,
+          "poll_ns": 655059375,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 5,
+          "poll_ns": 89092708,
+          "grants": 0
+        },
+        {
+          "run": 2,
+          "source_ms": 32,
+          "poll_ns": 680714062,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 5,
+          "poll_ns": 97053645,
+          "grants": 0
+        },
+        {
+          "run": 3,
+          "source_ms": 32,
+          "poll_ns": 678195573,
+          "grants": 0
+        }
+      ]
+    }
+  ]
+}

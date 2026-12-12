@@ -1,0 +1,15 @@
+{
+  "device_path": "/system/etc/dji_media_service.json",
+  "sha256": "3fa1bf9798435190859ab2974575e8bd6ceb9094feaf8f4272b1c30ac38fe88d",
+  "bytes": 2169,
+  "relevant_fields": {
+    "modes.liveview.supportable": true,
+    "modes.liveview.workmode_config.max_display_fps": 100,
+    "modes.liveview.workmode_config.app_liveview.supportable": true,
+    "modes.liveview.workmode_config.app_liveview.implement_in_rec_module": false,
+    "modes.liveview.workmode_config.wifi_share.supportable": true,
+    "modes.liveview.workmode_config.vst.supportable": true,
+    "modes.liveview.workmode_config.virtual_liveview.supportable": true,
+    "modes.wifi_liveview.supportable": false
+  }
+}

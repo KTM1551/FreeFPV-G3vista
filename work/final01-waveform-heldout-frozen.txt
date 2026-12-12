@@ -1,0 +1,6 @@
+capture work/g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq: rows=63 rail=0.0000% rails/FFT=0.00
+capture work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq: rows=63 rail=0.0000% rails/FFT=0.00
+capture work/g3-vista-heldbatch01-accepted-20261211T000638Z/08_pair05.iq: rows=63 rail=0.0000% rails/FFT=0.00
+metric: lower observed inverse-DFT envelope kurtosis than the clipping-matched random-phase null
+M=1356 offset= -16 observed=1.964041 null50/p05=1.976498/1.966466 effect=+0.012457 empirical_p=0.038911
+interpretation: separation supports cross-subcarrier phase structure only; it does not establish SC-FDMA, QAM, exact allocation, or LLRs

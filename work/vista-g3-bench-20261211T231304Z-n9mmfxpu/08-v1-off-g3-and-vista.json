@@ -1,0 +1,53 @@
+{
+  "stage": "v1-off",
+  "operator_observation": "V1 off, Vista and G3 still on",
+  "start_utc": "2026-12-11T23:32:49.905Z",
+  "g3": [
+    {
+      "utc": "2026-12-11T23:32:49.984Z",
+      "video_planes": [
+        {
+          "vop": 0,
+          "plane": 4,
+          "status": "disabled"
+        },
+        {
+          "vop": 1,
+          "plane": 4,
+          "status": "disabled"
+        }
+      ],
+      "radio_service": "running"
+    },
+    {
+      "utc": "2026-12-11T23:32:52.304Z",
+      "video_planes": [
+        {
+          "vop": 0,
+          "plane": 4,
+          "status": "disabled"
+        },
+        {
+          "vop": 1,
+          "plane": 4,
+          "status": "disabled"
+        }
+      ],
+      "radio_service": "running"
+    }
+  ],
+  "vista": [
+    {
+      "utc": "2026-12-11T23:32:50.052Z",
+      "uptime_s": 1225.89,
+      "video_service": "running"
+    },
+    {
+      "utc": "2026-12-11T23:32:52.377Z",
+      "uptime_s": 1228.21,
+      "video_service": "running"
+    }
+  ],
+  "raw_iq_recorded": false,
+  "end_utc": "2026-12-11T23:32:52.602Z"
+}

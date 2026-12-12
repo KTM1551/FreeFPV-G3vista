@@ -1,0 +1,6 @@
+Canonical checksum-valid extraction:
+  key-check/TBIE-2020-02/
+
+The earlier unpacked/ directory was produced with the wrong public key identifier and contains high-entropy, checksum-failing output. Do not use it for analysis.
+
+Only cp.img was extracted from the supplied archive. rta7_nvram_r2.bin was intentionally excluded.

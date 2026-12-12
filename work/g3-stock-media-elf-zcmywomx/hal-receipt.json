@@ -1,0 +1,16 @@
+{
+  "/system/lib64/libduml_vcodec.so": {
+    "size": 332784,
+    "device_and_host_sha256": "43e3a531a9eaf8b247872b4d48524d366d8d30b70afae2f0a05bc22098c5e57d",
+    "defines": {
+      "duss_hal_vdec_decstrm": "0x748c"
+    }
+  },
+  "/system/lib64/libduml_hal.so": {
+    "size": 986240,
+    "device_and_host_sha256": "a0eae435c39b1740de007235fce3cdffb20e86b9682491021308e653c93dfa1f",
+    "defines": {
+      "duss_hal_device_open": "0x23a60"
+    }
+  }
+}

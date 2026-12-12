@@ -129,24 +129,86 @@ but their raw time-domain absolute correlation was only 0.463 after one complex
 scalar, consistent with distinct antenna channels rather than duplicated data.
 No antenna combining is attempted yet.
 
+## Follow-up: patched-hook isolation and firmware pull
+
+The original G3 IQ hook returned the requested capture length even when its DMA
+engine never started. That exposed the previous contents of its fixed shared-RAM
+buffer as a full fresh capture. A minimal local AnalG3N source patch changes the
+no-start return length to zero and limits partial output to whole 8-byte S2
+frames. The original hook file was backed up, the patched hook was loaded into
+volatile Sparrow2 RAM, then the original on-device file was restored before any
+capture. The patched hook is preserved only as a local ignored build artifact
+and reviewable source patch.
+
+The approved four-step isolation matrix then completed without a stale result:
+
+| Step | NF | Mask | Result |
+|---|---:|---:|---|
+| center single | `0x0a18` | `0x04` | fresh, 1,310,720 B |
+| center pair | `0x0a18` | `0x0c` | fresh, 1,310,720 B |
+| center single after pair | `0x0a18` | `0x04` | fresh, 1,310,720 B |
+| lower single | `0x0a14` | `0x04` | fresh, 1,310,720 B |
+
+All four payload hashes differ. The prior status-zero event is therefore not
+reproduced by the pair-to-single antenna transition or `0x0a14` itself. It was
+a transient dump-start failure. The patched hook makes a recurrence fail closed
+rather than returning stale data.
+
+The isolation captures are useful for engine reliability, but their V1 brackets
+had higher and changing `dschErr` values. The paired capture did not reproduce
+the prior strong reference class, so it is not promoted to PHY evidence.
+
+A later raw-code audit also found that the earlier clean-link center and pair
+captures used by the MRC screen were hard-clipped at the Sparrow2 ±2047 sample
+rails. Center ANT2 averaged 28.62 rail-valued components per 2048-sample FFT;
+the pair averaged 41.24 on ANT2 and 24.06 on ANT3. The endpoint counts are
+85x--104x the neighboring-code average, which proves clipping rather than a
+natural maximum. The negative constellation result is therefore capture-limited
+and does not exclude the tested OFDM/DFT-spread or QAM families. A future RF
+session must use a restored clean link and a temporary receive-gain ladder to
+produce an unclipped pair before repeating QAM/LLR work. See
+`research/rf_capture_quality.md`.
+
+A clipping-matched follow-up still found real data-symbol phase structure. Five
+predeclared centered inverse-DFT widths were scored on `rosetta1`; `M=1440` had
+the largest training effect and was frozen. On twelve separate `vista_mcs22`
+held-out captures, inverse-DFT envelope kurtosis was `1.671337` versus a
+random-phase, re-clipped null p05 of `1.904006` (`p=0.003891`, 256 trials).
+This is consistent with a wider DFT-spread data region around 1356--1440, but
+it does not prove stock SC-FDMA, an exact width, QAM, or LLRs. See
+`research/waveform_phase_structure.md`.
+
+A read-only pull archived the active G3 `za530_pro` Sparrow2 profile. The
+AP/CP/DSP/L1C executable images are IM*H v2 TBIE containers. Every public TBIE
+variant in the local public tool failed decrypted-chunk checksum validation, so
+this session did not obtain plaintext executable contents. A later public-source
+review identified a stock-LK on-die verifier/decryptor plus UART RAM-dump path
+that does not expose hardware keys. A later bounded run extracted checksum-valid
+L1C/L1C2/DSP plaintext and restored stock Sparrow2; see
+`research/g3_sparrow2_plaintext_result.md`. `ipc.bin` and `pwr.bin` remain
+plaintext profile descriptors but do not identify a post-FFT/LLR export.
+
+After the matrix, G3 was fully reverted to `STOCK_DIGITAL`. The V1 link remained
+synchronized but later moved to `DlFreq 2653`, `DlBw 4`, with elevated errors.
+No more RF captures were taken.
+
 ## Current device state
 
 At the final verification:
 
-- V1: normal state, `sync 1`, MCS 22, frequency 2584, bandwidth 5, stable video.
-- G3: `ANALOG_HOOKED`, responsive; digital scan slots restored.
-- Remote IQ run directory: absent.
-- No more live commands are authorized by the completed IQ run.
+- V1: normal state and `sync 1`, but not in the prior clean 2584/20 MHz mode.
+- G3: `STOCK_DIGITAL`; no research hook is loaded in Sparrow2 RAM.
+- The original on-device G3 hook file is restored and hash-verified.
+- Remote isolation and firmware-pull temporary paths are absent or ignored under
+  local `work/`.
 
 ## Next work
 
-1. Diagnose the tune/capture stale-state transition offline before proposing a
-   new capture scope. Do not repeat the failed recovery under the completed
-   approval.
-2. Use the five accepted snapshots as an independent held-out set and retain
-   controls separately.
+1. Continue offline public X164 decoder work while treating XC4500 as unresolved.
+2. Collect an unclipped, gain-controlled dual-antenna dataset only after the
+   V1 link returns to clean 2584/Bw5/low-error operation; rerun model/QAM work
+   only after the raw rail-pileup gate passes.
 3. Consider the separately scoped boot-armed Vista command-104 H.264 experiment
    only after its startup ordering and cleanup procedure are finalized.
-4. A single statically identified, read-only V1 top-info selector read could
-   distinguish the 39,232-bit and 34,776-bit TBS maps, but it requires separate
-   approval and is not performed here.
+4. Before another G3 RF session, restore the Vista/V1 link to its intended
+   2584/20 MHz condition and require stable low-error telemetry.

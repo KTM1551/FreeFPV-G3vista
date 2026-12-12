@@ -1,5 +1,7 @@
 # Offline FEC and framing audit
 
+**Later implementation:** [Pilot and transport results](pilot_transport_result.md) document the independently checked LTE decoder and its negative trials on recorded RF. The statements below about QPP-only code describe the original audit.
+
 ## Scope and evidence boundary
 
 This audit used only local files: `research/fec_deframe_notes.md`, the extracted
@@ -28,7 +30,7 @@ The labels below have strict meanings:
 | Turbo/QPP | X451 type 2 contains all 188 LTE `(K,f1,f2)` rows at logical `0x0000c190/0x0000c308/0x0000c480`; exact reassembled copies occur in X451 and X164. | That the captured downlink payload invokes this table; constituent encoder polynomials, trellis termination, stream ordering, and decoder metric convention. |
 | Rate matching | X451 type 2 `0x0000c150` is the 32-column LTE sub-block permutation. BRP diagnostics mention `RM`, TBs, CB info, and filler `F`. | `E_r`, redundancy version, `N_cb`/soft-buffer limit, circular-buffer start, null/filler treatment, HARQ combining, codeword split, and on-air bit order. |
 | CRC | X451 type 2 `0x0002188c` is exactly the non-reflected polynomial-`0x1021` 256-entry CRC16 table. RTOS diagnostics report a frame CRC result. | TB CRC24A use, CB CRC24B use, initialization/xor conventions, CRC attachment order, and the media-frame CRC polynomial. Absence of CRC24 constants does not prove hardware implementation. |
-| Modulation | Capture metadata labels the link `DlMCS 22`; X451 contains modulation-type error paths. RTOS MCS records translate an MCS argument to a TBS column, but their other byte semantics are unnamed. | No confirmed mapping from MCS to Qm was found. The saved captures do not yield a validated constellation. QPSK/16-QAM/64-QAM and bit-to-symbol order remain unconfirmed for MCS 22. |
+| Modulation | Capture metadata labels the link `DlMCS 22`. MCS accessor `0x1006e900` returns record byte `+1`; initialized profile 0 has classes 0 for MCS 0–11, 1 for 12–18, and 2 for 19–30. MCS 22 therefore selects class 2. | The ordered classes strongly indicate QPSK/16-QAM/64-QAM, making MCS 22 strongly consistent with 64-QAM, but the numeric-to-Qm mapping and bit labeling are not instruction-level confirmed. Clipped captures still do not yield a validated constellation. |
 | AES/framing | RTOS contains AES-128/AES-256 key plumbing and three primitives whose assertions name `(in,out,key)`, `(in,out,key,ivec)`, and `(in,out,key,counter,num)` with `*num < 16`. Frame diagnostics name header/middle/tail packets, frame/package indices, integrity, and CRC status. A fixed `tee_hdr_len` assertion exists. | The third primitive is compatible with a stream mode, but the evidence does not distinguish CTR from all alternatives by itself. Encryption boundary, header layout, nonce/counter construction, reset cadence, byte order, padding, and authenticated-integrity behavior are unknown. |
 
 The firmware is therefore **LTE-derived**, but “standard LTE FEC end to end” is
@@ -97,9 +99,21 @@ its MCS argument. It computes this intermediate record address:
 ```
 
 It loads record byte `+2` as the TBS column, then returns
-`active_map[row][column]`. Record bytes `+0` and `+1` are not needed for this
-conclusion and remain opaque here; this audit does not name byte `+1` as a
-modulation value.
+`active_map[row][column]`. A second accessor at `0x1006e900` performs the same
+`profile*93 + mcs*3` address calculation and loads byte `+1`. Its five direct
+callers store the result beside the raw MCS and TBS-row fields. The initialized
+class runs are:
+
+```text
+profile 0: MCS 0..11 -> 0, 12..18 -> 1, 19..30 -> 2
+profile 1: MCS 0..11 -> 0, 12..30 -> 1
+```
+
+These three ordered ranges strongly identify byte `+1` as a modulation class.
+The mapping `0/1/2 -> QPSK/16-QAM/64-QAM` is a high-confidence interpretation,
+not yet instruction-level proof of `Qm=2/4/6` or the bit labeling. Initialized
+profile-0 MCS 22 selects class 2 and is therefore strongly consistent with
+64-QAM.
 
 The initialized RAM image is recoverable from the scatter descriptor at
 `0x101b56d8` and the firmware decompressor at `0x1002028c`. Its SHA-256 is
@@ -199,7 +213,8 @@ saved IQ
   -> slot timing / integer and fractional CFO                 PARTIAL
   -> exact allocation and reference class                    UNKNOWN
   -> channel estimate and OFDM-vs-DFT-spread equalization    UNKNOWN
-  -> modulation order and bit labeling                       UNKNOWN
+  -> modulation class                                      CLASS 2 (LIKELY 64-QAM)
+  -> exact Qm mapping and bit labeling                       UNKNOWN
   -> per-bit LLRs                                             BLOCKED ABOVE
   -> descrambling sequence and c_init                         UNKNOWN
   -> codeword/TB boundaries and E_r                           UNKNOWN
@@ -220,8 +235,10 @@ saved IQ
 
 The current IQ captures stop before reliable soft-bit production. Existing
 capture review found 2048-point, 30.72 MS/s normal-CP numerology to be a useful
-working model, but the exact allocation, reference classes, SC-FDMA model, and
-64-QAM constellation are unresolved. Consequently, the new QPP tests use
+working model. The exact allocation, reference classes, equalization model,
+and QAM bit labeling remain unresolved. Static MCS records now narrow MCS 22
+to modulation class 2, strongly consistent with 64-QAM, but clipped captures
+have not validated that interpretation. Consequently, the new QPP tests use
 synthetic LTE vectors only. Passing them does not validate any real payload,
 FEC chain, framing scheme, or decryption path.
 

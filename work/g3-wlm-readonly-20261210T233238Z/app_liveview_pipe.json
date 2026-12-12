@@ -1,0 +1,76 @@
+{
+    "Edges": [
+        {
+            "fromNode": 0,
+            "fromPort": 0,
+            "toNode": 1,
+            "toPort": 0
+        },
+        {
+            "fromNode": 1,
+            "fromPort": 1,
+            "toNode": 2,
+            "toPort": 0
+        }
+    ],
+    "Nodes": [
+        {
+            "name": "OMX.dji.video_reader.mdc",
+            "nodeId": 0,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 6
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"zv900_liveview_lcdc_chn\",\"type\":0}"
+            },
+            "role": "source"
+        },
+        {
+            "name": "OMX.dji.video_encoder.avc.vc8000e",
+            "nodeId": 1,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920,
+                        "codec": "avc",
+                        "vencMode": "storage",
+                        "bitRate": 20000000
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.avc.mdc_sender",
+            "nodeId": 2,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "codec": "avc"
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"zv900_app_liveview_chn\",\"type\":0}"
+            },
+            "role": "sink"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+sprdbt_tty 40960 0 - Live 0xffffffc008d65000 (O)
+snd_usb_audio 274432 0 - Live 0xffffffc008d21000
+uwe5622_bsp_sdio 245760 1 sprdbt_tty, Live 0xffffffc008ce4000 (O)
+spi_slave_nrf52810_rx 290816 2 - Live 0xffffffc008c9c000
+spi_nrf52810_rx 24576 2 - Live 0xffffffc008bf5000
+hci_uart 36864 0 - Live 0xffffffc008beb000
+bluetooth 581632 1 hci_uart, Live 0xffffffc008c0d000
+ecdh_generic 16384 1 bluetooth, Live 0xffffffc008a83000
+ecc 36864 1 ecdh_generic, Live 0xffffffc008c03000
+cfg80211 462848 0 - Live 0xffffffc008b79000
+snd_usbmidi_lib 36864 1 snd_usb_audio, Live 0xffffffc008b6f000
+snd_rawmidi 36864 1 snd_usbmidi_lib, Live 0xffffffc008b60000
+snd_hwdep 20480 1 snd_usb_audio, Live 0xffffffc008b5a000
+snd_soc_dji_dummy_codec 16384 1 - Live 0xffffffc008ae8000
+designware_i2s 28672 2 - Live 0xffffffc008b52000
+snd_soc_simple_card 24576 0 - Live 0xffffffc008b47000
+snd_soc_simple_card_utils 24576 1 snd_soc_simple_card, Live 0xffffffc008b40000
+dji_wl 16384 0 - Live 0xffffffc008b1c000 (O)
+vc_decoder 69632 0 - Live 0xffffffc008b2e000 (O)
+vc_encoder 40960 0 - Live 0xffffffc008b23000 (O)
+codec_h264e_e3t 126976 2 dji_wl, Live 0xffffffc008afc000 (O)
+codec_r2t_e3t 53248 1 - Live 0xffffffc008aee000 (O)
+codec_cdma_e3t 61440 1 - Live 0xffffffc008ad8000 (O)
+codec_h265e_e3t 147456 1 dji_wl, Live 0xffffffc008ab3000 (O)
+codec_pm 24576 4 vc_decoder,vc_encoder,codec_h264e_e3t,codec_h265e_e3t, Live 0xffffffc008aac000 (O)
+vc_encoder_pm_jpeg 24576 1 vc_encoder, Live 0xffffffc008aa5000 (O)
+ask_dsp_driver 45056 2 - Live 0xffffffc008a99000 (O)
+ask_dsp_pm 16384 1 ask_dsp_driver, Live 0xffffffc008a90000 (O)
+camecg_drv 16384 1 - Live 0xffffffc008a88000 (O)
+icc_chnl 188416 8 - Live 0xffffffc008a50000 (O)

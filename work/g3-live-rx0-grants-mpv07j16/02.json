@@ -1,0 +1,28 @@
+{
+  "attempt": 2,
+  "scope": "linked Vista/V1, G3 RX0, finite two subframes",
+  "nf_prior_readback": 2584,
+  "bw_prior_readback": 5,
+  "antenna_mask": 1,
+  "sf_count": 2,
+  "retuned": false,
+  "producer_sample_indices_available": false,
+  "pre": {
+    "sync": 1,
+    "DlFreq": 2584,
+    "DlBw": 5,
+    "DlMCS": 22,
+    "DlTpt": 37.727837,
+    "dschNum": 1817,
+    "dschErr": 1,
+    "ssfn": 334711,
+    "Noise0": 31830,
+    "Noise1": 31824,
+    "RSSI0": 31839,
+    "RSSI1": 8,
+    "RSRP0": 31839,
+    "RSRP1": 31845
+  },
+  "pre_line": "07-31 02:27:15.491 F/DUSS57  (  250): V5 fSINR 2, DlMCS 22, DlTpt 37.727837, DlFreq 2584, DlBw 5, dschNum 1817, dschErr 1, Noise0 31830, Noise1 31824, RSSI0 31839, RSSI1 8, RSRP0 31839, RSRP1 31845, sync 1, errRemain 0, dist 0, h 0, ssfn 51b77",
+  "error": "pre-bracket changed: {'sync': 1, 'DlFreq': 2584, 'DlBw': 5, 'DlMCS': 22, 'DlTpt': 37.727837, 'dschNum': 1817, 'dschErr': 1, 'ssfn': 334711, 'Noise0': 31830, 'Noise1': 31824, 'RSSI0': 31839, 'RSSI1': 8, 'RSRP0': 31839, 'RSRP1': 31845}"
+}

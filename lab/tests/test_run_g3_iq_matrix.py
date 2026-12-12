@@ -60,3 +60,53 @@ def test_tune_validation_requires_requested_and_current_nf() -> None:
     assert not runner.tune_succeeded(wrong_current, 0x0A18)
     assert not runner.tune_succeeded(wrong_request, 0x0A18)
     assert not runner.tune_succeeded(failed, 0x0A18)
+
+
+def test_legacy_manifest_timeout_duplicate_is_reconstructed() -> None:
+    stale_sha = "ec" * 32
+    record = {
+        "iq_status": (
+            "IQ_CAPTURE st=0x00000000 cfg=0x00103100 "
+            f"len={runner.CAPTURE_BYTES} -> stale.iq"
+        ),
+        "file_size": runner.CAPTURE_BYTES,
+        "sha256": stale_sha,
+        "rejection_reason": "IQ_CAPTURE status was zero; duplicate IQ SHA-256",
+    }
+    assert (
+        runner.classify_manifest_capture(record)
+        == "dump-start-timeout-with-stale-buffer"
+    )
+
+
+def test_same_mask_dump_timeout_allows_one_away_back_recovery() -> None:
+    assert (
+        runner.select_recovery_method(
+            classification="dump-start-timeout-with-stale-buffer",
+            previous_accepted_mask=0x04,
+            requested_mask=0x04,
+        )
+        == "away-back-tune"
+    )
+
+
+def test_mask_transition_dump_timeout_blocks_away_back_recovery() -> None:
+    assert (
+        runner.select_recovery_method(
+            classification="dump-start-timeout-with-stale-buffer",
+            previous_accepted_mask=0x0C,
+            requested_mask=0x04,
+        )
+        is None
+    )
+
+
+def test_nonzero_stale_buffer_never_uses_tune_recovery() -> None:
+    assert (
+        runner.select_recovery_method(
+            classification="stale-buffer",
+            previous_accepted_mask=0x04,
+            requested_mask=0x04,
+        )
+        is None
+    )

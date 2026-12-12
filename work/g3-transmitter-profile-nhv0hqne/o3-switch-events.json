@@ -1,0 +1,32 @@
+{
+  "scope": "USB descriptors grouped by bInterfaceNumber (-1 = device/configuration). Stock kernel events after the O4 Pro baseline.",
+  "descriptor_bytes_before": 412,
+  "descriptor_bytes_after": 412,
+  "changed_descriptor_groups": {
+    "0": {
+      "before": [
+        "0904000002ff430108",
+        "07058102000400",
+        "063000000000",
+        "07050102000400",
+        "063000000000"
+      ],
+      "after": [
+        "0904000002ff430105",
+        "07050102000400",
+        "063000000000",
+        "07058102000400",
+        "063000000000"
+      ]
+    }
+  },
+  "kernel_events": [
+    "[18893.103785] (kworker/0:0) usb 2-1: USB disconnect, device number 3",
+    "[18895.453074] (fastboot) flash:modem-sparrow-ipc:OKAY [  0.017s]",
+    "[18895.756104] (fastboot) flash:modem-sparrow-cp:OKAY [  0.211s]",
+    "[18895.848096] (fastboot) flash:modem-sparrow-ap:OKAY [  0.192s]",
+    "[18895.858703] (sa_bootctrl) fastboot /etc/s2_fastboot.json success",
+    "[18896.262556] (kworker/0:0) usb 2-1: new SuperSpeed Gen 1 USB device number 4 using xhci-hcd",
+    "[18896.293779] (kworker/0:0) usb 2-1: New USB device found, idVendor=2ca3, idProduct=1020, bcdDevice= 4.04"
+  ]
+}

@@ -1,0 +1,34 @@
+'proc_ap_cp_set_v1_route_strategy:from %d to %d' string=0x1c2f1c runtime=0x101e2f1c
+ refs: 0x1c2e1c/adr
+  ref=0x1c2e1c runtime=0x101e2e1c function~=0x1c2cf4 runtime~=0x101e2cf4
+   0x101e2e0c: beq     #0x101e2e2c
+   0x101e2e10: ldr     r0, [pc, #0x100]
+   0x101e2e14: ldrb    r1, [r0, #0x48]
+   0x101e2e18: mov     r2, r5
+>> 0x101e2e1c: add     r0, pc, #0xf8
+   0x101e2e20: bl      #0x1006d2b4
+   0x101e2e24: ldr     r0, [pc, #0xec]
+   0x101e2e28: strb    r5, [r0, #0x48]
+   0x101e2e2c: b       #0x101e2f54
+   0x101e2e30: rsbsne  sb, pc, r8, lsr r3
+   0x101e2e34: rsbsne  sb, pc, pc, lsr r3
+   0x101e2e38: rsbsne  sb, pc, lr, lsr r3
+   0x101e2e3c: rsbsne  sb, pc, sl, lsr r3
+   0x101e2e40: rsbsne  sb, pc, ip, lsr r3
+'../../../../protocol/P1/src/media_mac_if.c' string=0x20aadc runtime=0x1022aadc
+ refs: 0x20a918/adr
+  ref=0x20a918 runtime=0x1022a918 function~=0x20a8a0 runtime~=0x1022a8a0
+   0x1022a908: ldrsh   r0, [r0]
+   0x1022a90c: cmp     r0, #0
+   0x1022a910: bge     #0x1022a938
+   0x1022a914: movw    r0, #0x1aa
+>> 0x1022a918: add     r3, pc, #0x1bc
+   0x1022a91c: add     r2, pc, #0x1e4
+   0x1022a920: add     r1, pc, #0x20c
+   0x1022a924: str     r0, [sp]
+   0x1022a928: ldr     r0, [pc, #0x22c]
+   0x1022a92c: bl      #0x10257cf0
+   0x1022a930: mov     r0, #0
+   0x1022a934: bl      #0x10020da8
+   0x1022a938: nop     
+   0x1022a93c: mrs     r6, apsr

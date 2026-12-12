@@ -1,0 +1,74 @@
+{
+  "manifest": "work/native-vista/local-pilot-archive-2kfrfm9a.jsonl",
+  "views_checked": 375,
+  "full_transports": 7,
+  "complete_channel1_records": 0,
+  "reports": [
+    {
+      "file": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/01_pair05.iq",
+      "fmt": "ci16",
+      "records": [
+        {
+          "sequence": 57389,
+          "fragments": [
+            3
+          ],
+          "sources": [
+            {
+              "sample": 50980,
+              "side": -1,
+              "mcs": 4,
+              "fragment": 3
+            }
+          ],
+          "complete_record": false,
+          "reason": "missing fragment"
+        }
+      ]
+    },
+    {
+      "file": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/06_pair05.iq",
+      "fmt": "ci16",
+      "records": [
+        {
+          "sequence": 57629,
+          "fragments": [
+            3
+          ],
+          "sources": [
+            {
+              "sample": 235290,
+              "side": -1,
+              "mcs": 4,
+              "fragment": 3
+            }
+          ],
+          "complete_record": false,
+          "reason": "missing fragment"
+        }
+      ]
+    },
+    {
+      "file": "work/g3-vista-live18-rejected-20261211T000050Z/rx1.iq",
+      "fmt": "ci16",
+      "records": [
+        {
+          "sequence": 43529,
+          "fragments": [
+            1
+          ],
+          "sources": [
+            {
+              "sample": 121371,
+              "side": 1,
+              "mcs": 2,
+              "fragment": 1
+            }
+          ],
+          "complete_record": false,
+          "reason": "missing fragment"
+        }
+      ]
+    }
+  ]
+}

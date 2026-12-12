@@ -1,0 +1,51 @@
+{
+  "cp_sha256": "500084bc3e4ab7e86d9ada084bfabd9a6eb3d55369bb23205dd798e004f3dd97",
+  "software_vector": {
+    "nist_first_block_matches": true,
+    "nist_second_block_matches": false,
+    "software_second_block_matches_first_eight_byte_increment": true
+  },
+  "media_descriptor_cases": [
+    {
+      "record_bytes": 19,
+      "counter24": 16513785,
+      "tag_bytes": 0,
+      "descriptor_count": 0,
+      "processed_bytes": 0,
+      "suffix_bytes": 15
+    },
+    {
+      "record_bytes": 20,
+      "counter24": 16513785,
+      "tag_bytes": 0,
+      "descriptor_count": 3,
+      "processed_bytes": 16,
+      "suffix_bytes": 0
+    },
+    {
+      "record_bytes": 29,
+      "counter24": 16513785,
+      "tag_bytes": 8,
+      "descriptor_count": 3,
+      "processed_bytes": 16,
+      "suffix_bytes": 1
+    },
+    {
+      "record_bytes": 20,
+      "counter24": 65536,
+      "tag_bytes": 0,
+      "descriptor_count": 3,
+      "processed_bytes": 16,
+      "suffix_bytes": 0
+    },
+    {
+      "record_bytes": 2530,
+      "counter24": 372454,
+      "tag_bytes": 0,
+      "descriptor_count": 3,
+      "processed_bytes": 2512,
+      "suffix_bytes": 14
+    }
+  ],
+  "hardware_cipher_executed": false
+}

@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     'work/vistarx-standalone-3tzk71_1/test_records'
+relocations:     []
+...

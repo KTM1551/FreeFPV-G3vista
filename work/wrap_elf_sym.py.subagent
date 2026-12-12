@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Wrap a raw ARM Thumb (Cortex-M) blob in an ELF32 LE with a symbol table:
+a `$t` mapping symbol (marks the whole image Thumb) plus named STT_FUNC
+entries so a container disassembler can verify Thumb mode and name handlers.
+
+Usage: wrap_elf_sym.py <in.bin> <out.elf> <load_hex> <syms_file>
+  syms_file: lines "<name> <hex_addr>"; a trailing odd bit marks Thumb (kept).
+"""
+import struct, sys
+
+def main():
+    inp, outp, load_s, syms_file = sys.argv[1:5]
+    load = int(load_s, 16)
+    data = open(inp, "rb").read()
+
+    syms = []  # (name, value, is_func)
+    for line in open(syms_file):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        name, addr = line.split()
+        syms.append((name, int(addr, 16), True))
+
+    # String tables
+    shstr = b"\x00"
+    def add_sh(s):
+        nonlocal shstr
+        o = len(shstr); shstr += s.encode() + b"\x00"; return o
+    n_text = add_sh(".text")
+    n_symtab = add_sh(".symtab")
+    n_strtab = add_sh(".strtab")
+    n_shstr = add_sh(".shstrtab")
+
+    strtab = b"\x00"
+    def add_str(s):
+        nonlocal strtab
+        o = len(strtab); strtab += s.encode() + b"\x00"; return o
+
+    # Build symbols. Order: null, locals (mapping), then globals (funcs).
+    STB_LOCAL, STB_GLOBAL = 0, 1
+    STT_NOTYPE, STT_FUNC = 0, 2
+    def sym(nameoff, value, info, shndx=1):
+        return struct.pack("<IIIBBH", nameoff, value, 0, info, 0, shndx)
+
+    symbols = [sym(0, 0, 0, 0)]  # null
+    # mapping symbol $t at load (Thumb from here on) -- LOCAL NOTYPE
+    symbols.append(sym(add_str("$t"), load, (STB_LOCAL << 4) | STT_NOTYPE))
+    first_global = len(symbols)
+    for name, value, _ in syms:
+        symbols.append(sym(add_str(name), value, (STB_GLOBAL << 4) | STT_FUNC))
+    symtab = b"".join(symbols)
+
+    EHSIZE, PHENTSIZE, SHENTSIZE = 52, 32, 40
+    nph = 1
+    phoff = EHSIZE
+    data_off = phoff + nph * PHENTSIZE
+    data_off += (-data_off) % 16
+    cur = data_off + len(data)
+    symtab_off = cur + ((-cur) % 4); cur = symtab_off + len(symtab)
+    strtab_off = cur; cur = strtab_off + len(strtab)
+    shstr_off = cur; cur = shstr_off + len(shstr)
+    shoff = cur + ((-cur) % 4)
+
+    nsh = 5  # NULL, .text, .symtab, .strtab, .shstrtab
+    SEC_TEXT, SEC_SYMTAB, SEC_STRTAB, SEC_SHSTR = 1, 2, 3, 4
+
+    e = bytearray(b"\x7fELF" + bytes([1,1,1,0]) + b"\x00"*8)
+    e += struct.pack("<HHI", 2, 40, 1)           # ET_EXEC, EM_ARM, ver
+    e += struct.pack("<III", (load+0x1 if syms else load) & ~0 if False else 0x1, phoff, shoff)  # placeholder entry fixed below
+    # (entry set properly next line; overwrite)
+    e = e[:24]
+    e += struct.pack("<I", load | 1)             # e_entry (Thumb)
+    e += struct.pack("<I", phoff)
+    e += struct.pack("<I", shoff)
+    e += struct.pack("<I", 0x05000000)           # flags EABI5
+    e += struct.pack("<HHHHHH", EHSIZE, PHENTSIZE, nph, SHENTSIZE, nsh, SEC_SHSTR)
+    assert len(e) == EHSIZE, len(e)
+
+    ph = struct.pack("<IIIIIIII", 1, data_off, load, load, len(data), len(data), 7, 0x1000)
+
+    out = bytearray()
+    out += e + ph
+    out += b"\x00" * (data_off - len(out))
+    out += data
+    out += b"\x00" * (symtab_off - len(out)); out += symtab
+    out += b"\x00" * (strtab_off - len(out)); out += strtab
+    out += b"\x00" * (shstr_off - len(out)); out += shstr
+    out += b"\x00" * (shoff - len(out))
+
+    def sh(name, typ, flags, addr, off, size, link=0, info=0, align=1, entsize=0):
+        return struct.pack("<IIIIIIIIII", name, typ, flags, addr, off, size, link, info, align, entsize)
+    out += sh(0,0,0,0,0,0)
+    out += sh(n_text, 1, 0x6, load, data_off, len(data), align=4)                 # .text
+    out += sh(n_symtab, 2, 0, 0, symtab_off, len(symtab), link=SEC_STRTAB,
+              info=first_global, align=4, entsize=16)                             # .symtab
+    out += sh(n_strtab, 3, 0, 0, strtab_off, len(strtab), align=1)                # .strtab
+    out += sh(n_shstr, 3, 0, 0, shstr_off, len(shstr), align=1)                   # .shstrtab
+
+    open(outp, "wb").write(out)
+    print(f"wrote {outp}: {len(out)} B, load=0x{load:x}, {len(syms)} func syms, $t@0x{load:x}")
+
+if __name__ == "__main__":
+    main()

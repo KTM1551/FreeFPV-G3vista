@@ -1,0 +1,224 @@
+{
+  "source": "synthetic clear channel-1 record",
+  "frames_encoded": 60,
+  "chunk_count": 27,
+  "h264_sha256": "74304ae8e8d70e001606ac401cd8ca11deabb7ff5d1cc06bcbc668705bab8f47",
+  "h264_bytes": 30254,
+  "crc24b_passed": 42,
+  "crc24a_passed": 7,
+  "samples": [
+    0,
+    30720,
+    61440,
+    92160,
+    122880,
+    153600,
+    184320
+  ],
+  "display": {
+    "client_exit": 0,
+    "events": [
+      "player_start called!, status =0.",
+      "#\u001b[1m\u001b[32m MEDIA_STARTED \u001b[0m @DjiMediaPlayerTest",
+      "\u001b[33m setParameter:kFullScreenFAILED,error:-2147479547 \u001b[0m",
+      "\u001b[33m MEDIA_PLAYBACK_COMPLETE \u001b[0m"
+    ],
+    "before": {
+      "unused": true,
+      "owner_pid": null,
+      "enabled": false,
+      "dsi_on": true,
+      "frame_count": null,
+      "frame": null
+    },
+    "samples": [
+      {
+        "t": 0.0,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.28,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.606,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 8,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 0.899,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 15,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 1.188,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 22,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 1.487,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 29,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 1.808,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 37,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 2.146,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 46,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 2.485,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 54,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 2.845,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 60,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 3.168,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 60,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 3.483,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 60,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 3.785,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 60,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 4.111,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 60,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      },
+      {
+        "t": 4.438,
+        "unused": false,
+        "owner_pid": 951,
+        "enabled": true,
+        "dsi_on": false,
+        "frame_count": 60,
+        "frame": [
+          "1920x1080",
+          "yuv420sp-8"
+        ]
+      }
+    ],
+    "after": {
+      "unused": true,
+      "owner_pid": null,
+      "enabled": false,
+      "dsi_on": true,
+      "frame_count": null,
+      "frame": null
+    },
+    "player_pid": 951,
+    "playback_complete": true,
+    "lcd_plane_advanced": false,
+    "lcd_plane_released": true,
+    "optical_confirmation": false
+  }
+}

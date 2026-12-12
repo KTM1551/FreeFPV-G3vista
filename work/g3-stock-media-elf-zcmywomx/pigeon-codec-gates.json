@@ -1,0 +1,100 @@
+{
+  "cp_sha256": "500084bc3e4ab7e86d9ada084bfabd9a6eb3d55369bb23205dd798e004f3dd97",
+  "software_vector": {
+    "nist_first_block_matches": true,
+    "nist_second_block_matches": false,
+    "software_second_block_matches_first_eight_byte_increment": true
+  },
+  "media_descriptor_cases": [
+    {
+      "record_bytes": 19,
+      "counter24": 16513785,
+      "tag_bytes": 0,
+      "descriptor_count": 0,
+      "processed_bytes": 0,
+      "suffix_bytes": 15
+    },
+    {
+      "record_bytes": 20,
+      "counter24": 16513785,
+      "tag_bytes": 0,
+      "descriptor_count": 3,
+      "processed_bytes": 16,
+      "suffix_bytes": 0
+    },
+    {
+      "record_bytes": 29,
+      "counter24": 16513785,
+      "tag_bytes": 8,
+      "descriptor_count": 3,
+      "processed_bytes": 16,
+      "suffix_bytes": 1
+    },
+    {
+      "record_bytes": 20,
+      "counter24": 65536,
+      "tag_bytes": 0,
+      "descriptor_count": 3,
+      "processed_bytes": 16,
+      "suffix_bytes": 0
+    },
+    {
+      "record_bytes": 2530,
+      "counter24": 372454,
+      "tag_bytes": 0,
+      "descriptor_count": 3,
+      "processed_bytes": 2512,
+      "suffix_bytes": 14
+    }
+  ],
+  "hardware_cipher_executed": false,
+  "reference_comparison": {
+    "goggles2_cp_sha256": "e877b1e355f69cdfb781718fa606b8e537bcf661e742bbcbf147e2e75e2afb2a",
+    "same_selector_1_descriptor_bytes": 840,
+    "v1_codec_enable": "normalized runtime algorithm selector",
+    "goggles2_codec_enable": "zero after the traced context refresh",
+    "goggles2_tagged_prefix_chars": "PGXISR",
+    "v1_tagged_prefix_chars": "PGOI",
+    "goggles2_second_hardware_caller": "P1 MAC",
+    "goggles2_mac_hardware_key_sizes_bytes": [
+      16,
+      32
+    ],
+    "same_media_session_proven": false,
+    "goggles3_reachability_proven_by_this_comparison": false
+  },
+  "v1_codec_dispatch": [
+    {
+      "input_flag": 0,
+      "stored_enable": 0,
+      "selected_codec_transform": false
+    },
+    {
+      "input_flag": 1,
+      "stored_enable": 1,
+      "selected_codec_transform": true
+    },
+    {
+      "input_flag": 165,
+      "stored_enable": 1,
+      "selected_codec_transform": true
+    }
+  ],
+  "goggles2_codec_dispatch": [
+    {
+      "input_flag": 0,
+      "stored_enable": 0,
+      "selected_codec_transform": false
+    },
+    {
+      "input_flag": 1,
+      "stored_enable": 0,
+      "selected_codec_transform": false
+    },
+    {
+      "input_flag": 165,
+      "stored_enable": 0,
+      "selected_codec_transform": false
+    }
+  ]
+}

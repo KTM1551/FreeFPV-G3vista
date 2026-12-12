@@ -1,0 +1,12 @@
+{
+  "transmitter_nf": 2584,
+  "receiver_nf": 2592,
+  "antenna": "rx1",
+  "bw": 5,
+  "preset": 1,
+  "distance": "Vista to V1 <1m per operator",
+  "upper_tune": "TUNE nf=0x00000a20 status=0x00000000 cur_nf=0x00000a20 lock_ms=11",
+  "1": "SET_RX_GAIN status=0x00000000 r21=0x0000007c r25=0x00000002 tpls=4160 rb21=0x00000202",
+  "restore": "SET_RX_GAIN status=0x00000000 r21=0x0000007c r25=0x00000016 tpls=4160 rb21=0x00001616",
+  "restored_center": "TUNE nf=0x00000a18 status=0x00000000 cur_nf=0x00000a18 lock_ms=11"
+}

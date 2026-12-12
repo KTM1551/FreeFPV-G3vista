@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Wrap a raw ARM (Thumb/Cortex-M) firmware blob in a minimal ELF32 LE so that
+container-only disassemblers (e.g. zword) will map and analyze it.
+
+Usage: wrap_elf.py <in.bin> <out.elf> <load_vaddr_hex> <entry_vaddr_hex> [machine]
+  machine: arm (default, EM_ARM=40) | aarch64 (EM_AARCH64=183)
+
+One PT_LOAD / single PROGBITS section covering the whole file at <load_vaddr>.
+Thumb entry: pass entry with bit0 set (e.g. 0x689).
+"""
+import struct, sys
+
+def main():
+    inp, outp, load_s, entry_s = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+    machine = (sys.argv[5] if len(sys.argv) > 5 else "arm").lower()
+    EM = {"arm": 40, "aarch64": 183}[machine]
+    load = int(load_s, 16)
+    entry = int(entry_s, 16)
+    with open(inp, "rb") as f:
+        data = f.read()
+
+    EHSIZE = 52
+    PHENTSIZE = 32
+    SHENTSIZE = 40
+    nph = 1
+    nsh = 3  # NULL, .text, .shstrtab
+
+    phoff = EHSIZE
+    data_off = phoff + nph * PHENTSIZE
+    # align file data offset so (data_off % page) == (load % page) is not required
+    # for a simple map; keep it simple and align to 16.
+    pad = (-data_off) % 16
+    data_off += pad
+    data_end = data_off + len(data)
+
+    shstr = b"\x00.text\x00.shstrtab\x00"
+    shstr_off = data_end
+    shoff = shstr_off + len(shstr)
+    shoff += (-shoff) % 4
+
+    # ELF header
+    e = bytearray()
+    e += b"\x7fELF"
+    e += bytes([1, 1, 1, 0])  # 32-bit, LE, version, SYSV
+    e += b"\x00" * 8
+    e += struct.pack("<H", 2)        # ET_EXEC
+    e += struct.pack("<H", EM)
+    e += struct.pack("<I", 1)        # version
+    e += struct.pack("<I", entry)
+    e += struct.pack("<I", phoff)
+    e += struct.pack("<I", shoff)
+    e += struct.pack("<I", 0x05000000 if machine == "arm" else 0)  # flags (EABI v5 for ARM)
+    e += struct.pack("<H", EHSIZE)
+    e += struct.pack("<H", PHENTSIZE)
+    e += struct.pack("<H", nph)
+    e += struct.pack("<H", SHENTSIZE)
+    e += struct.pack("<H", nsh)
+    e += struct.pack("<H", 2)        # shstrndx
+    assert len(e) == EHSIZE
+
+    # Program header: PT_LOAD RWX
+    ph = struct.pack("<IIIIIIII",
+                     1,          # PT_LOAD
+                     data_off,   # p_offset
+                     load,       # p_vaddr
+                     load,       # p_paddr
+                     len(data),  # p_filesz
+                     len(data),  # p_memsz
+                     7,          # RWX
+                     0x1000)     # align
+    assert len(ph) == PHENTSIZE
+
+    out = bytearray()
+    out += e
+    out += ph
+    out += b"\x00" * pad
+    assert len(out) == data_off
+    out += data
+    out += shstr
+    out += b"\x00" * ((-len(out)) % 4)
+
+    # Section headers
+    def sh(name, typ, flags, addr, off, size, link=0, info=0, align=1, entsize=0):
+        return struct.pack("<IIIIIIIIII", name, typ, flags, addr, off, size,
+                           link, info, align, entsize)
+    sections = b""
+    sections += sh(0, 0, 0, 0, 0, 0)                                   # NULL
+    sections += sh(1, 1, 0x6, load, data_off, len(data), align=4)      # .text PROGBITS AX
+    sections += sh(7, 3, 0, 0, shstr_off, len(shstr), align=1)         # .shstrtab STRTAB
+    out += sections
+
+    with open(outp, "wb") as f:
+        f.write(out)
+    print(f"wrote {outp}: {len(out)} bytes, EM={EM}, load=0x{load:x}, entry=0x{entry:x}, "
+          f"text@file 0x{data_off:x} size {len(data)}")
+
+if __name__ == "__main__":
+    main()

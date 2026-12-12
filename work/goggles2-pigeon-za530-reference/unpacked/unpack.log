@@ -1,0 +1,60 @@
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:511: DeprecationWarning: Due to '_pack_', the 'ImgPkgHeader' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgPkgHeader(LittleEndianStructure):
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:636: DeprecationWarning: Due to '_pack_', the 'ImgChunkHeader' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgChunkHeader(LittleEndianStructure):
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:680: DeprecationWarning: Due to '_pack_', the 'ImgRSAPublicKey64' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgRSAPublicKey64(LittleEndianStructure):
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:690: DeprecationWarning: Due to '_pack_', the 'ImgRSAPublicKey96' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgRSAPublicKey96(LittleEndianStructure):
+cp.sig: Warning: Header field 'reserved' is non-zero; the tool is not designed to handle this.
+cp.sig: Warning: Image file head signature verification failed. Continuing anyway.
+cp.sig: Warning: Decrypted chunks checksum verification failed. Continuing anyway.
+cp.sig: Opening for extraction and un-signing
+cp.sig: Unpacking image...
+OrderedDict([('magic', b'IM*H'),
+            ('header_version', 2),
+            ('size', 6318304),
+            ('reserved', b'\x00\x00\x17\x00'),
+            ('header_size', 448),
+            ('signature_size', 256),
+            ('payload_size', 6317600),
+            ('target_size', 6318304),
+            ('os', 0),
+            ('arch', 0),
+            ('compression', 0),
+            ('anti_version', 0),
+            ('auth_alg', 2),
+            ('auth_key', 'PRAK'),
+            ('enc_key', 'TBIE'),
+            ('scram_key', b'?r-|\xf1\xf3[\xee\x8f\x84\xc6\x96\xef\xd0\xafi'),
+            ('name', 'cp'),
+            ('type', 'TKRN'),
+            ('version', 0),
+            ('date', 539234852),
+            ('encr_cksum', 78866746),
+            ('reserved2', b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'),
+            ('userdata', b''),
+            ('entry', b'\x00\x00\x02\x10\x00\x00\x00\x00'),
+            ('plain_cksum', 893075479),
+            ('chunk_num', 8),
+            ('payload_digest', b"\xdbt\x11\x06\x8a\xd8\xc5\x16\xe9\x11\\\xb1\xa2\x03\xc1:T)\xb5\xda\x91\xe2'\x8d\x05\xbc\x1cc\xd2\x07\x94K")])
+cp.sig: Warning: Image file head signature verification caused cryptographic exception: Incorrect signature
+cp.sig: Encrypted data checksum 0x04B3693A matches.
+cp.sig: Unpacking encrypted chunk 'RTOS'...
+OrderedDict({'id': 'RTOS', 'offset': 0, 'size': 3819124, 'attrib': 0, 'address': 268566528, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'M0IM'...
+OrderedDict({'id': 'M0IM', 'offset': 3819136, 'size': 6112, 'attrib': 0, 'address': 268419072, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'X164'...
+OrderedDict({'id': 'X164', 'offset': 3825248, 'size': 1007584, 'attrib': 0, 'address': 310394880, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'X450'...
+OrderedDict({'id': 'X450', 'offset': 4832832, 'size': 928704, 'attrib': 0, 'address': 312492032, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'X451'...
+OrderedDict({'id': 'X451', 'offset': 5761536, 'size': 482272, 'attrib': 0, 'address': 314589184, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'SHRI'...
+OrderedDict({'id': 'SHRI', 'offset': 6243808, 'size': 56, 'attrib': 0, 'address': 4294713344, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'PHYS'...
+OrderedDict({'id': 'PHYS', 'offset': 6243872, 'size': 8192, 'attrib': 0, 'address': 196960256, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Unpacking encrypted chunk 'RFNV'...
+OrderedDict({'id': 'RFNV', 'offset': 6252064, 'size': 65536, 'attrib': 0, 'address': 196501504, 'reserved': b'\x00\x00\x00\x00\x00\x00\x00\x00'})
+cp.sig: Un-signed 8 chunks, skipped/truncated 0 chunks.
+cp.sig: Decrypted chunks checksum 0x77685F22, expected 0x353B4017.

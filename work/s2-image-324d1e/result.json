@@ -1,0 +1,481 @@
+{
+  "reproduce": "sh work/s2-image-324d1e/reproduce.sh",
+  "training": "Per grant, the mask and 74 branch checks independently recover each copy from training negative tones; both words must match and have a nonzero message. No CRC filtering. Mirrored frequency pairs share one holdout assignment: 8 per 40 absolute bins (seed 220610). Fit complex ridge regressions in separate 40-tone bands. Control cross-validation: train symbol 0 only, test held bins of symbol 1. Data prediction: train both control copies on the nonheld bins, calibrate each slot with its own pilot; no data-directed taps.",
+  "image": "rx_mirror = FFT(raw * LO) + weighted FFT(conj(raw) * LO), with complex coefficients and pilot normalization. tx_mirror uses the conjugate at -k after CFO correction and pilot normalization. pilot_null_rx fits leak on complementary pilot bins and tests alternate held bins; no assumption of a physically silent second stream.",
+  "split": "s_01 discovery, s_06 fixed transfer. All ten data symbols withheld from receiver fitting. Previously withheld 70 negative tones are identical to the earlier MCS6 decoder holdout. The bracket 701..730 is an extension selected on discovery. The adjacent-pair model was a secondary negative control, not the selected receiver.",
+  "labels": "Independent forward CRC attachment, recursive encoding with termination, QPP, rate-matcher and Gold generator. Per payload, all 23,970 nontail air bits agree with the previous separately implemented re-encoder.",
+  "proxy": "The 64-QAM fixture adds each measured MCS6 complex residual to a known 34,776-bit TB encoding through the same ten rows and negative 730 bins. bit_gmi is the empirical mean of 1-log2(1+exp(-signed_LLR)); the sum over received bits estimates information with this demapper. Not a capacity upper bound; assumes additive residuals transfer between modulations. Per-grant control proxies use whole-symbol holdout residuals and uniform labels.",
+  "equations": "Per branch counts: [tested, satisfied, satisfied after one-chip Gold shift]. Equations share bits. Top quartile uses the smallest absolute LLR in each check within code block, branch and tap set.",
+  "inputs": {
+    "captures/vista_mcs22/s_01.iq": "fa9474d1aa2977ece76a62ea79a3a7aac2d577f1d4566b4f38f5fd3d85fc1925",
+    "captures/vista_mcs22/s_02.iq": "8be914100857bd6a537ca7f9500c07de82d4caa748b96894de5ab0f8d240261b",
+    "captures/vista_mcs22/s_03.iq": "400fb7bcc9ce8c5b2740f7d1c4d5a742560fa9b3bb2baaacf592e58be5f5a4cb",
+    "captures/vista_mcs22/s_04.iq": "0607b176a01dc1ca1c9dcab3fe629ccc57caa9ec3dd2b857c0d118e1a883be4a",
+    "captures/vista_mcs22/s_05.iq": "ee746bb0389f4a429660194bc2e3a8fd66c74df237e548c2b39a528936bbd433",
+    "captures/vista_mcs22/s_06.iq": "4694045ecb4f6e3ab5abe0c25b30a01e913400620bf642f46929c76ccdd261b4",
+    "captures/vista_mcs22/s_07.iq": "6a7fd34fc5eb688d9813c9e3b1cf78406e677e4e5608cf57c26b455ab9df8e39",
+    "captures/vista_mcs22/s_08.iq": "526a16479170bd68f4b6c01055f801313ebebd4505e383d476205955c1055463",
+    "captures/vista_mcs22/s_09.iq": "b4c429818215c327f6db2bb12d901c496a2f517839c76cbc153616c70c1f57ec",
+    "captures/vista_mcs22/s_10.iq": "48de99d1807db4ebcc7963409217be9508d3c3a99b68aeebf6b48d12e3919504",
+    "captures/vista_mcs22/s_11.iq": "e6e18c8f8f9740ff33bb9cccefeba9438778e4b77a76eeffa025d683cbcf5423",
+    "captures/vista_mcs22/s_12.iq": "bcf8a320af81c5d6fcbfa2dc493fbc51607586e5e27283ae92243d0505594f10"
+  },
+  "oracles": [
+    {
+      "path": "captures/vista_mcs22/s_01.iq",
+      "start": 100928,
+      "sha256": "fa9474d1aa2977ece76a62ea79a3a7aac2d577f1d4566b4f38f5fd3d85fc1925",
+      "oracle_payload_sha256": "212df720e8f75e9b23bdbd306571a4bad726be8c71b497a2eacab5196bc1ee51",
+      "independent_encoder_bits_crosschecked": 23970,
+      "models": {
+        "scalar": {
+          "held_bits": 1400,
+          "errors": 54,
+          "evm": 0.5450389480021304,
+          "held_control_negative_evm": 0.5186733447541564,
+          "held_control_positive_evm": 1.9575652306860034
+        },
+        "tx_mirror": {
+          "held_bits": 1400,
+          "errors": 53,
+          "evm": 0.5420824151077753,
+          "held_control_negative_evm": 0.5191195431955291,
+          "held_control_positive_evm": 1.6619391093951121
+        },
+        "rx_mirror": {
+          "held_bits": 1400,
+          "errors": 38,
+          "evm": 0.48067795911095046,
+          "held_control_negative_evm": 0.4625585369440758,
+          "held_control_positive_evm": 1.6086150055691588
+        },
+        "both": {
+          "held_bits": 1400,
+          "errors": 40,
+          "evm": 0.4810708120416886,
+          "held_control_negative_evm": 0.46926581542034534,
+          "held_control_positive_evm": 1.541985114605098
+        },
+        "both_ici": {
+          "held_bits": 1400,
+          "errors": 49,
+          "evm": 0.49567544184523427,
+          "held_control_negative_evm": 0.4798583506543793,
+          "held_control_positive_evm": 1.6274562384737605
+        },
+        "wrong_mirror": {
+          "held_bits": 1400,
+          "errors": 51,
+          "evm": 0.5526840293744575,
+          "held_control_negative_evm": 0.5302864472138513,
+          "held_control_positive_evm": 1.6512301406828678
+        },
+        "pilot_null_rx": {
+          "held_bits": 1400,
+          "errors": 47,
+          "evm": 0.5193793896755288,
+          "held_control_negative_evm": 0.5025773238395321,
+          "held_control_positive_evm": 2.303321100756606
+        },
+        "rx_neighbor_pair": {
+          "held_bits": 1400,
+          "errors": 47,
+          "evm": 0.4895761003510108,
+          "held_control_negative_evm": 0.46746442379532105,
+          "held_control_positive_evm": 1.466448738345188
+        }
+      },
+      "rx_edge": {
+        "-720..-701": {
+          "correct": 386,
+          "total": 400,
+          "agreement": 0.965
+        },
+        "-730..-721": {
+          "correct": 156,
+          "total": 200,
+          "agreement": 0.78
+        },
+        "-740..-731": {
+          "correct": 114,
+          "total": 200,
+          "agreement": 0.57
+        },
+        "-1020..-741": {
+          "correct": 2856,
+          "total": 5600,
+          "agreement": 0.51
+        }
+      },
+      "noise_replay": {
+        "width": 730,
+        "clean": [
+          [
+            [
+              1552,
+              1552,
+              794
+            ],
+            [
+              468,
+              468,
+              254
+            ]
+          ],
+          [
+            [
+              1422,
+              1422,
+              674
+            ],
+            [
+              447,
+              447,
+              210
+            ]
+          ]
+        ],
+        "with_measured_residual": [
+          [
+            [
+              1552,
+              789,
+              799
+            ],
+            [
+              392,
+              198,
+              223
+            ]
+          ],
+          [
+            [
+              1422,
+              714,
+              710
+            ],
+            [
+              358,
+              204,
+              164
+            ]
+          ]
+        ],
+        "bit_ber": [
+          0.1063013698630137,
+          0.11150684931506849,
+          0.20465753424657535,
+          0.20232876712328768,
+          0.3573972602739726,
+          0.3584931506849315
+        ],
+        "bit_gmi": [
+          0.6474605116642927,
+          0.6447954826837418,
+          0.37609686002007975,
+          0.3701982036213901,
+          0.09512149338799804,
+          0.08969775679329506
+        ],
+        "projected_bits": 16230.603249646829,
+        "optimistic_evm_inner_per_band_and_row": 0.47094393875080004
+      },
+      "rx_all_inner_evm": 0.4872497378894047
+    },
+    {
+      "path": "captures/vista_mcs22/s_06.iq",
+      "start": 70181,
+      "sha256": "4694045ecb4f6e3ab5abe0c25b30a01e913400620bf642f46929c76ccdd261b4",
+      "oracle_payload_sha256": "fab0fd6e3bafba845ad5ff29c7ea7698ddeddedb333d01d3f5e4a625f10034de",
+      "independent_encoder_bits_crosschecked": 23970,
+      "models": {
+        "scalar": {
+          "held_bits": 1400,
+          "errors": 64,
+          "evm": 0.6021863378346932,
+          "held_control_negative_evm": 0.4421559111091499,
+          "held_control_positive_evm": 2.2519533308102675
+        },
+        "tx_mirror": {
+          "held_bits": 1400,
+          "errors": 64,
+          "evm": 0.5970770538362393,
+          "held_control_negative_evm": 0.45170393118695934,
+          "held_control_positive_evm": 1.6139952603099954
+        },
+        "rx_mirror": {
+          "held_bits": 1400,
+          "errors": 47,
+          "evm": 0.5640148323205516,
+          "held_control_negative_evm": 0.41862944896411114,
+          "held_control_positive_evm": 1.9364708186893853
+        },
+        "both": {
+          "held_bits": 1400,
+          "errors": 45,
+          "evm": 0.5625159291522379,
+          "held_control_negative_evm": 0.4284633619333626,
+          "held_control_positive_evm": 1.4090665707962167
+        },
+        "both_ici": {
+          "held_bits": 1400,
+          "errors": 55,
+          "evm": 0.5656687102512101,
+          "held_control_negative_evm": 0.4342499415239592,
+          "held_control_positive_evm": 1.4637975365277052
+        },
+        "wrong_mirror": {
+          "held_bits": 1400,
+          "errors": 65,
+          "evm": 0.6053495270887305,
+          "held_control_negative_evm": 0.45530287161830535,
+          "held_control_positive_evm": 1.879915393720378
+        },
+        "pilot_null_rx": {
+          "held_bits": 1400,
+          "errors": 64,
+          "evm": 0.5903663698002443,
+          "held_control_negative_evm": 0.4385053226552407,
+          "held_control_positive_evm": 3.0240276987506554
+        },
+        "rx_neighbor_pair": {
+          "held_bits": 1400,
+          "errors": 50,
+          "evm": 0.5690703206897987,
+          "held_control_negative_evm": 0.4380719453415242,
+          "held_control_positive_evm": 1.3956191135997997
+        }
+      },
+      "rx_edge": {
+        "-720..-701": {
+          "correct": 385,
+          "total": 400,
+          "agreement": 0.9625
+        },
+        "-730..-721": {
+          "correct": 165,
+          "total": 200,
+          "agreement": 0.825
+        },
+        "-740..-731": {
+          "correct": 112,
+          "total": 200,
+          "agreement": 0.56
+        },
+        "-1020..-741": {
+          "correct": 2892,
+          "total": 5600,
+          "agreement": 0.5164285714285715
+        }
+      },
+      "noise_replay": {
+        "width": 730,
+        "clean": [
+          [
+            [
+              1552,
+              1552,
+              794
+            ],
+            [
+              477,
+              477,
+              258
+            ]
+          ],
+          [
+            [
+              1422,
+              1422,
+              674
+            ],
+            [
+              447,
+              447,
+              210
+            ]
+          ]
+        ],
+        "with_measured_residual": [
+          [
+            [
+              1552,
+              770,
+              746
+            ],
+            [
+              392,
+              190,
+              185
+            ]
+          ],
+          [
+            [
+              1422,
+              706,
+              720
+            ],
+            [
+              358,
+              181,
+              182
+            ]
+          ]
+        ],
+        "bit_ber": [
+          0.12506849315068494,
+          0.12356164383561644,
+          0.23328767123287672,
+          0.23095890410958905,
+          0.3923287671232877,
+          0.3919178082191781
+        ],
+        "bit_gmi": [
+          0.5727061251465001,
+          0.5743371346339058,
+          0.25467007752208937,
+          0.24931436983904415,
+          0.006549713578059458,
+          0.009518185306367817
+        ],
+        "projected_bits": 12169.797923989554,
+        "optimistic_evm_inner_per_band_and_row": 0.4942701583353759
+      },
+      "rx_all_inner_evm": 0.5547697371516931
+    }
+  ],
+  "rf_700": {
+    "negative": {
+      "grants": 11,
+      "all_branch_counts": [
+        [
+          12210,
+          6162,
+          6127
+        ],
+        [
+          12210,
+          6024,
+          6076
+        ]
+      ],
+      "strong_quartile_counts": [
+        [
+          3080,
+          1568,
+          1540
+        ],
+        [
+          3080,
+          1531,
+          1527
+        ]
+      ],
+      "held_control_projected_bits_min_median_max": [
+        14985.460000000001,
+        16402.079999999998,
+        17986.46
+      ]
+    },
+    "positive": {
+      "grants": 12,
+      "all_branch_counts": [
+        [
+          5352,
+          2674,
+          2654
+        ],
+        [
+          8712,
+          4418,
+          4404
+        ]
+      ],
+      "strong_quartile_counts": [
+        [
+          1344,
+          665,
+          661
+        ],
+        [
+          2184,
+          1128,
+          1105
+        ]
+      ],
+      "held_control_projected_bits_min_median_max": [
+        3103.94,
+        4151.97,
+        5690.12
+      ]
+    }
+  },
+  "rf_730": {
+    "negative": {
+      "grants": 11,
+      "all_branch_counts": [
+        [
+          17072,
+          8576,
+          8556
+        ],
+        [
+          15642,
+          7740,
+          7848
+        ]
+      ],
+      "strong_quartile_counts": [
+        [
+          4312,
+          2177,
+          2135
+        ],
+        [
+          3938,
+          1963,
+          1968
+        ]
+      ],
+      "held_control_projected_bits_min_median_max": [
+        15239.66,
+        16848.04,
+        18474.01
+      ]
+    },
+    "positive": {
+      "grants": 12,
+      "all_branch_counts": [
+        [
+          5352,
+          2674,
+          2654
+        ],
+        [
+          8712,
+          4418,
+          4404
+        ]
+      ],
+      "strong_quartile_counts": [
+        [
+          1344,
+          665,
+          661
+        ],
+        [
+          2184,
+          1128,
+          1105
+        ]
+      ],
+      "held_control_projected_bits_min_median_max": [
+        3103.94,
+        4151.97,
+        5690.12
+      ]
+    }
+  },
+  "rf_mcs22_transport_crc_trials": 0,
+  "conclusion": "RX image correction and ~30 extra negative QPSK tones transfer. High-order magnitude information is weak; neither side shows aggregate MCS22 constituent parity above its controls. No supported MCS22 payload candidate."
+}

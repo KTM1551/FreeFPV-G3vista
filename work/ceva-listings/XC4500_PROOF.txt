@@ -1,0 +1,39 @@
+XC4500 structural proof passed
+endpoint closure only; a compensating pair of wrong widths is not excluded
+coverage is between the first and last clean return, not the remaining bytes
+  cp_X164_clean_ret: 499
+  cp_X164_coverage: 0.9939
+  cp_X164_delay_5c10: 0
+  cp_X164_delay_nop: 386
+  cp_X164_span_misses: 0
+  cp_X164_spans: 497
+  cp_X450_clean_ret: 110
+  cp_X450_coverage: 0.9871
+  cp_X450_delay_5c10: 77
+  cp_X450_delay_nop: 7
+  cp_X450_span_misses: 0
+  cp_X450_spans: 107
+  cp_X451_clean_ret: 94
+  cp_X451_coverage: 0.9802
+  cp_X451_delay_5c10: 69
+  cp_X451_delay_nop: 4
+  cp_X451_span_misses: 0
+  cp_X451_spans: 91
+  dsp_X164_clean_ret: 485
+  dsp_X164_coverage: 0.9938
+  dsp_X164_delay_5c10: 0
+  dsp_X164_delay_nop: 372
+  dsp_X164_span_misses: 0
+  dsp_X164_spans: 483
+  dsp_X450_clean_ret: 117
+  dsp_X450_coverage: 0.9882
+  dsp_X450_delay_5c10: 86
+  dsp_X450_delay_nop: 4
+  dsp_X450_span_misses: 0
+  dsp_X450_spans: 114
+  dsp_X451_clean_ret: 83
+  dsp_X451_coverage: 0.9833
+  dsp_X451_delay_5c10: 62
+  dsp_X451_delay_nop: 4
+  dsp_X451_span_misses: 0
+  dsp_X451_spans: 80

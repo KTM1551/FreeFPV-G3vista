@@ -1,0 +1,138 @@
+{
+  "counts": {
+    "grants": 6,
+    "algebraic_valid_CB": 4,
+    "tb_verified": 0,
+    "iterative_eligible": 1,
+    "iterative_valid_CB": 1
+  },
+  "records": [
+    {
+      "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq",
+      "sample": 143137,
+      "side": -1,
+      "mcs": 22,
+      "tbs": 34776,
+      "rows": 4,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq",
+      "sample": 143137,
+      "side": 1,
+      "mcs": 18,
+      "tbs": 27056,
+      "rows": 2,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/04_pair05.iq",
+      "sample": 143132,
+      "side": -1,
+      "mcs": 15,
+      "tbs": 20360,
+      "rows": 4,
+      "fragment_hashes": [
+        [
+          0,
+          "b6031f85af197479323091d411b509bbe596db2a6232dbd7a8e083cf4c8da9ec"
+        ],
+        [
+          1,
+          "15a21285792b72d8d78b7d089831e408f74ee3a91aba32b0f8be86e22884b985"
+        ]
+      ]
+    },
+    {
+      "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/04_pair05.iq",
+      "sample": 143132,
+      "side": 1,
+      "mcs": 13,
+      "tbs": 15456,
+      "rows": 3,
+      "fragment_hashes": [
+        [
+          0,
+          "838df78332a86e78b7961b172e8a4a85f507e5a21b06f998af3a0acaaccfd6e1"
+        ]
+      ]
+    },
+    {
+      "path": "work/g3-vista-live12-accepted-20261211T000157Z/ant2.iq",
+      "sample": 150135,
+      "side": -1,
+      "mcs": 22,
+      "tbs": 34776,
+      "rows": 4,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-live12-accepted-20261211T000157Z/ant2.iq",
+      "sample": 150135,
+      "side": 1,
+      "mcs": 21,
+      "tbs": 32472,
+      "rows": 10,
+      "iterative_crc": false,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-live12-accepted-20261211T000157Z/ant3.iq",
+      "sample": 150135,
+      "side": -1,
+      "mcs": 10,
+      "tbs": 12384,
+      "rows": 4,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-live12-accepted-20261211T000157Z/ant3.iq",
+      "sample": 150135,
+      "side": 1,
+      "mcs": 16,
+      "tbs": 22664,
+      "rows": 3,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-live12-accepted-20261211T000157Z/rx0.iq",
+      "sample": 150141,
+      "side": -1,
+      "mcs": 16,
+      "tbs": 22664,
+      "rows": 3,
+      "fragment_hashes": [
+        [
+          0,
+          "b2ec9cf6f7ef6b86e9a9734733a97238a2230a78b15eba19cd4b454ab5a3ab1b"
+        ]
+      ]
+    },
+    {
+      "path": "work/g3-vista-live12-accepted-20261211T000157Z/rx0.iq",
+      "sample": 150141,
+      "side": 1,
+      "mcs": 16,
+      "tbs": 22664,
+      "rows": 0
+    },
+    {
+      "path": "work/g3-vista-live16-accepted-20261211T000132Z/rx0.iq",
+      "sample": 150822,
+      "side": -1,
+      "mcs": 22,
+      "tbs": 34776,
+      "rows": 5,
+      "fragment_hashes": []
+    },
+    {
+      "path": "work/g3-vista-live16-accepted-20261211T000132Z/rx0.iq",
+      "sample": 150822,
+      "side": 1,
+      "mcs": 22,
+      "tbs": 34776,
+      "rows": 5,
+      "fragment_hashes": []
+    }
+  ]
+}

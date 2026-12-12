@@ -1,0 +1,36 @@
+'cur_tx_power=%d' string=0x3fc68 runtime=0x1005fc68
+ refs: 0x3fa60/adr
+  ref=0x3fa60 runtime=0x1005fa60 function~=0x3f9f4 runtime~=0x1005f9f4
+   0x1005fa50: movw    r1, #0x1a0
+   0x1005fa54: strh    r0, [r1, r4]
+   0x1005fa58: movw    r0, #0x1a0
+   0x1005fa5c: ldrsh   r1, [r0, r4]
+>> 0x1005fa60: add     r0, pc, #0x200
+   0x1005fa64: bl      #0x100228f0
+   0x1005fa68: movw    r0, #0x1a0
+   0x1005fa6c: ldrsh   r1, [r0, r4]
+   0x1005fa70: mov     r2, #1
+   0x1005fa74: mov     r0, r4
+   0x1005fa78: bl      #0x10041a70
+   0x1005fa7c: pop     {r4, pc}
+   0x1005fa80: push    {r4, r5, r6, lr}
+   0x1005fa84: mov     r5, r0
+'DJI_MSG_AMT_EU_TEST_REQ: test:%d; area_id=%d; daa_flag=%d; forse_tx=%d; dl_mcs=%d; ul_mcs=%d; dl_freq=%d; dl_bw=%d' string=0x190cf0 runtime=0x101b0cf0
+ refs: 0x15160/ldr/lit=0x15428
+  ref=0x15160 runtime=0x10035160 function~=0x14b30 runtime~=0x10034b30
+   0x10035150: str     r0, [sp]
+   0x10035154: ldrh    r3, [r4, #0x24]
+   0x10035158: ldrh    r2, [r4, #0x22]
+   0x1003515c: ldrh    r1, [r4, #0x20]
+>> 0x10035160: ldr     r0, [pc, #0x2c0]
+   0x10035164: bl      #0x100228f0
+   0x10035168: ldrb    r0, [r5, #1]
+   0x1003516c: cmp     r0, #0
+   0x10035170: bne     #0x10035364
+   0x10035174: ldrh    r0, [r5, #6]
+   0x10035178: bl      #0x1005d1dc
+   0x1003517c: cmp     r0, #2
+   0x10035180: bne     #0x10035364
+   0x10035184: mov     r0, #1
+'MAC_MEDIA_TX' string=0x1902cc runtime=0x101b02cc
+ refs: -

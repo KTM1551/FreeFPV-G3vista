@@ -9,6 +9,82 @@ Run the tests from this directory:
 PYTHONPATH=.. ../.venv/bin/python -m pytest
 ```
 
+## Standalone VistaRX application
+
+`vistarx` runs as a separate native process on the host or the G3 application processor. It does not use the selected DJI aircraft profile. The executable has two modes:
+
+- `replay` takes one saved upper-offset capture or one validated compact grant file. It verifies transports, compares equal payloads byte for byte, and assembles channel-1 fragments. It reports sample positions and integrity results. It does not put media bytes on standard output.
+- `live` returns `no_internal_source` (exit 3). The bounded sample queue exists, but no supported Sparrow2 producer supplies it with samples and source timestamps. This executable does not install an aircraft-menu entry.
+
+The [native decoder API](native/vista_rx_decoder.h) connects the bounded sample queue to the same transport decoder as file replay. It retains the original source stamp for each accepted grant. Transport callbacks start only after the entire source interval passes its continuity checks. The [physical G3 check](../work/vistarx-standalone-3tzk71_1/final-g3.json) exercised the final executable with a non-video calibration.
+
+From the repository root:
+
+```sh
+make -C lab/native vistarx-host vistarx-g3 test-frame
+work/native-vista/vistarx_host replay work/g3-upper8-k5565lmp/02.iq
+```
+
+The default input is paired S2 I/Q, lane 0, with the second-slot pilot. Use `--g3rx` for indexed raw replay or `--packed` for compact G3RX replay. Each run uses a single file. File coordinates do not certify physical continuity. The genuine `02.iq` regression contains four verified transmissions, three distinct payloads, and one complete protected record. It produces no clear frame.
+
+For a known-clear regression, `replay --verify-frame FIRST LAST REF_DIR FILE` checks one inclusive sequence range across a possible rollover. `REF_DIR` contains independently known clear MAC record bodies named by decimal sequence, for example `321.bin`. Each file must match the complete reassembled record byte for byte. The frame checker then verifies the normal V1 record prefixes, order, trailer length and byte sum. All candidate frame bytes come from the receiver. This check establishes encoded frame integrity, not successful video decode or eyepiece output.
+
+With `--verify-frame`, add `--output-annexb NEW_FILE` to publish the verified access unit for a local decoder. The command requires a new output path. The host regression decodes this file and checks its pixels against a generated lossless test pattern. No clear reference exists for the protected Vista camera record.
+
+### Install and run the command on Goggles 3
+
+VistaRX is a native command-line program. Use the Mac Terminal to run it on the goggles. The G3 build does not need an APK installer, a modem profile change, or a firmware flash. It does not start at boot or add a menu item. Leave the Vista and V1 off for these examples.
+
+1. Open a terminal in the repository root. Both executables are already in `work/native-vista/` on the development Mac. To rebuild them, use:
+
+   ```sh
+   make -C lab/native vistarx-host vistarx-g3
+   ```
+
+   The G3 target requires the Android NDK. If it is outside `/opt/homebrew/share/android-ndk`, pass `NDK=/path/to/your/ndk` to `make`.
+
+2. Connect the G3 with its authorized ADB connection. Use the G3 as the only USB ADB device for the `-d` commands below.
+
+   ```sh
+   adb devices -l
+   adb -d shell getprop ro.product.device
+   ```
+
+   The expected product is `e3t_zv902`.
+
+3. Copy the Android executable to a fresh temporary directory. Keep this terminal open for the remaining commands. `RX` stores the directory on the goggles.
+
+   ```sh
+   RX=$(adb -d shell mktemp -d /data/local/tmp/vistarx.XXXXXXXX | tr -d '\r')
+   adb -d push work/native-vista/vistarx_g3 "${RX:?}/vistarx"
+   adb -d shell chmod 755 "${RX:?}/vistarx"
+   echo "$RX"
+   ```
+
+4. Run the local non-video calibration. Only the G3 executes the decoder in this example. ADB transfers the calibration file and returns text results.
+
+   ```sh
+   adb -d push work/vistarx-standalone-3tzk71_1/nonvideo-control.g3rx "${RX:?}/cal.g3rx"
+   adb -d shell "${RX:?}/vistarx" replay --packed "$RX/cal.g3rx"
+   ```
+
+   Expect one `verified_transport` of 4,347 bytes, `block_mask:63`, `crc24a:true`, and `payload_crc32:"0efb2cbb"`. The final summary gives `verified_transports:1` and `clear_frames:0`. The calibration contains text on channel 0.
+
+5. Check the current live status:
+
+   ```sh
+   adb -d shell "${RX:?}/vistarx" live
+   ```
+
+   `no_internal_source` and exit code 3 mean there is no connected radio sample provider. This result is expected after a successful installation.
+
+6. To remove this copy, delete the two files from step 3 and step 4. Then remove the empty directory.
+
+   ```sh
+   adb -d shell rm "${RX:?}/vistarx" "$RX/cal.g3rx"
+   adb -d shell rmdir "${RX:?}"
+   ```
+
 ## S2 selected-bin replay exporter
 
 `v1lab.data_plane.S2SelectedBinExporter` reads a regular local `.iq` file through

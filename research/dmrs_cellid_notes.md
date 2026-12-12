@@ -28,7 +28,7 @@ caller, or string xref has been decoded.
 |---|---|
 | DMRS base sequence / hopping / cyclic shift | **NOT found in firmware.** The bare second-difference test lacks a direct-ZC signature; later bounded testing favors direct frequency mapping over one extra DFT but does not prove standard ZC. Per-slot hopping is not established (section 1). |
 | N_cell_id | **NOT found.** No literal, no string, no config field located (section 2). |
-| Scrambler c_init / Gold generator | **NOT found as the searched data signatures.** Code construction, another representation, and hardware remain open (section 3). |
+| Scrambler c_init / Gold generator | A bit-exact 31-bit LTE-form Gold generator exists at `0x100382b4`, including `Nc=1600`. Its only direct consumer builds a 40-entry two-frequency/two-bandwidth hopping schedule. The payload descrambler seed and use remain **NOT found** (section 3). |
 
 Nothing below is an invented constant. Everything under "firmware" is a negative result.
 
@@ -64,12 +64,38 @@ All [CONFIRMED on our captures], independent of the firmware:
 - There is no sign of a 504-hypothesis search constant (searched ARM for cmp/mov #503/#504 near scrambler-like shifts: only unrelated hits). [CONFIRMED absence in ARM]
 - Best hypothesis: N_cell_id (or its equivalent) is derived from the pairing ID in the DSP at link set-up. Capture-based way to pin it: once the PN generator family is known, hypothesise c_init formulae and test against the repeated DMRS template above (the template is the ground truth to match).
 
-## 3. Scrambler init and Gold generator
+## 3. Gold generator found; payload descrambler remains open
 
-- Searched all four images for the length-31 Gold x1 sequence (seed x1(0)=1, x1(n+31)=x1(n+3)+x1(n)): as bit-packed streams (LSB/MSB-first, all 8 bit shifts, plain and inverted, both start n=0 and n=1600), and for the 31-bit register state after Nc=1600 (0x5e485840 LSB-first or 0x010d093d MSB-first, as aligned u32 LE/BE and as split 16-bit halves with up to 6 bytes gap for Ceva immediates). No hits. [CONFIRMED absence]
-- ARM: no `cmp/mov #1600` near a shift-by-14/13/9 assembly (the few `#0x640` hits at cp_RTOS 0xaa58, 0xb210, 0xbc10, 0x18310 are unrelated size checks, not examined further).
-- The BRP diagnostic labels form a 490-byte type-2 data block shared by X164 and X451. That semantic vocabulary is consistent with descriptor/register handling, but no instruction references, register writes, or `c_init` fields have been recovered. Hardware and code-generation hypotheses remain open. [CONFIRMED data block; no xref]
-- [ASSUMED-LTE] only (not from firmware): x1 init 1, x2 init = c_init, polynomials x^31+x^3+1 and x^31+x^3+x^2+x+1, Nc=1600, PDSCH c_init = n_RNTI*2^14 + q*2^13 + floor(ns/2)*2^9 + N_cell_id.
+- ARM function `0x100382b4` is a bit-exact 31-bit Gold generator. It initializes
+  the `{0,3}` LFSR to 1 and the `{0,1,2,3}` LFSR from its 31-bit input, advances
+  to `Nc=1600` (`cmp r2,#0x640` at `0x10038310`), then emits one XOR bit per
+  `u16` output element. [CONFIRMED code]
+- Its sole direct caller at `0x10038420` requests 40 bits from context seed
+  `+0x70`. Each bit selects either frequency/bandwidth pair `+0x9c/+0xa0` or
+  `+0x9e/+0xa2`; the selected 40-entry schedules are written at `+0xa8` and
+  `+0x148`. Nearby initialized frequencies include 1010, 1067, 2550, 2559, and
+  2653. This is frequency/resource hopping, not payload XOR. [CONFIRMED]
+- Seed setter `0x10036e88` mirrors its input to context `+0x70`; pairing handlers
+  pass 32-bit peer-message fields into it. Pair identity therefore seeds this
+  hopping sequence, but no path connects the same seed to payload scrambling or
+  DMRS generation. [CONFIRMED seed flow / no payload claim]
+- The earlier static bitstream searches remain valid as absence results: no
+  stored Gold output stream or post-`Nc` register-state literal was found. The
+  generator is constructed in ARM instructions, which those searches could not
+  detect.
+- The BRP diagnostic labels form a 490-byte type-2 data block shared by X164 and
+  X451. No instruction reference, descriptor write, payload `c_init`, or
+  descrambling buffer has been recovered from that block. [CONFIRMED data / no xref]
+- [ASSUMED-LTE] only for candidate testing: PDSCH `c_init =
+  n_RNTI*2^14 + q*2^13 + floor(ns/2)*2^9 + N_cell_id`. The recovered hopping
+  generator proves the recurrence implementation, not this seed formula or its
+  use on Vista payload data.
+
+Reproduce the code anchors with:
+
+```sh
+PYTHONPATH=.:lab .venv/bin/python tools/verify_pigeon_phy_control.py
+```
 
 ## 4. Where to continue (ranked by payoff)
 

@@ -1,0 +1,44 @@
+{
+  "clocks": {
+    "pigeon_wm150_tiny": {
+      "host_before": "2026-12-11T23:29:12.317919+00:00",
+      "host_after": "2026-12-11T23:29:12.462942+00:00",
+      "uptime_seconds": 1008.19,
+      "device_unix_s": 1722391890,
+      "estimated_host_boot_utc": "2026-12-11T23:12:24.200431+00:00"
+    },
+    "pigeon_wm150_gls": {
+      "host_before": "2026-12-11T23:29:12.318111+00:00",
+      "host_after": "2026-12-11T23:29:12.422266+00:00",
+      "uptime_seconds": 927.43,
+      "device_unix_s": 1722391890,
+      "estimated_host_boot_utc": "2026-12-11T23:13:44.940189+00:00"
+    },
+    "e3t_zv902": {
+      "host_before": "2026-12-11T23:29:12.321196+00:00",
+      "host_after": "2026-12-11T23:29:12.450784+00:00",
+      "uptime_seconds": 1447.01,
+      "device_unix_s": 1797031775,
+      "estimated_host_boot_utc": "2026-12-11T23:05:05.375990+00:00"
+    }
+  },
+  "linked_v1": [
+    {
+      "sync": 1,
+      "ssfn": 6427398,
+      "DlFreq": 2584,
+      "DlMCS": 22,
+      "DlTpt": 37.024349,
+      "dschErr": 0
+    },
+    {
+      "sync": 1,
+      "ssfn": 6428168,
+      "DlFreq": 2584,
+      "DlMCS": 22,
+      "DlTpt": 37.90115,
+      "dschErr": 0
+    }
+  ],
+  "logged_utc": "2026-12-11T23:29:14.009939+00:00"
+}

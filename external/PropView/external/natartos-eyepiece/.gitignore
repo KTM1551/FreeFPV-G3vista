@@ -1,0 +1,21 @@
+*.so
+*.o
+*.png
+*.wad
+dist/
+# built binaries (produced by CI, never committed)
+assets/apps/stream/fb_receiver
+assets/apps/doom/doom_goggles
+tools/dm_noverity
+backups/
+.agent/
+.idea/
+
+# internal working notes — not public
+reviews/
+DESIGN.md
+MANIFEST.md
+TODO.md
+
+# eyepiece_bridge local build output
+mods/eyepiece/bridge/out/

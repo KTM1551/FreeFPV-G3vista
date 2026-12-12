@@ -1,0 +1,339 @@
+{
+  "firmware": "work/fw/cp_X164.bin",
+  "logical_type1_bytes": 349440,
+  "aligned_candidates": 111824,
+  "unique_32bit_masked_keys": 18997,
+  "kinds": {
+    "x1622-16-exact-label": 48743,
+    "x1622-32-zero-low8-hint": 56598,
+    "x1622-f4xx-fbxx-packet-control": 6298,
+    "x1622-3dxx-packet-control": 185
+  },
+  "top_families": [
+    [
+      "undef",
+      8676
+    ],
+    [
+      "SQ.nop",
+      6612
+    ],
+    [
+      "x1622-f4xx-fbxx-packet-control",
+      6298
+    ],
+    [
+      "SC.mov",
+      5789
+    ],
+    [
+      "LS0.ld{b,u}",
+      5509
+    ],
+    [
+      "LS0.st{b}",
+      4801
+    ],
+    [
+      "SC.adds",
+      4006
+    ],
+    [
+      "SC.cmps{eq}",
+      3075
+    ],
+    [
+      "SQ.brr{nt}",
+      2708
+    ],
+    [
+      "SQ.call{t}",
+      2653
+    ],
+    [
+      "A.S.clr",
+      2304
+    ],
+    [
+      "LS0.push{dw}",
+      2180
+    ],
+    [
+      "LS0.ld{b}",
+      1857
+    ],
+    [
+      "A.S.mov",
+      1773
+    ],
+    [
+      "LS1.ld{b,u}",
+      1753
+    ],
+    [
+      "LS0.modr",
+      1749
+    ],
+    [
+      "LS0.pop{dw}",
+      1550
+    ],
+    [
+      "A.S.sub",
+      1510
+    ],
+    [
+      "SC.subs",
+      1485
+    ],
+    [
+      "SC.cmps{gt}",
+      1403
+    ],
+    [
+      "A.S.copy",
+      1379
+    ],
+    [
+      "SQ.brr",
+      1345
+    ],
+    [
+      "A.S.add",
+      1299
+    ],
+    [
+      "SC.cmps{lt}",
+      1263
+    ],
+    [
+      "SQ.brr{t}",
+      1248
+    ],
+    [
+      "SC.cmps{neq}",
+      1206
+    ],
+    [
+      "M0.cmp{dw,neq}",
+      1188
+    ],
+    [
+      "M0.cmp{dw,eq}",
+      1179
+    ],
+    [
+      "A.S.mov{u}",
+      1162
+    ],
+    [
+      "A.S.shift{dw,ar}",
+      1149
+    ],
+    [
+      "LS0.st{dw}",
+      1073
+    ],
+    [
+      "LS1.st{b}",
+      952
+    ],
+    [
+      "A.L.mov{u}",
+      906
+    ],
+    [
+      "SC.shifts{ar}",
+      851
+    ],
+    [
+      "A.S.insert",
+      839
+    ],
+    [
+      "SQ.brr{ds1}",
+      830
+    ],
+    [
+      "A.M0.cmp{dw,u,lt}",
+      823
+    ],
+    [
+      "LS0.st{w}",
+      784
+    ],
+    [
+      "A.S.prm{and}",
+      779
+    ],
+    [
+      "A.L.tst{bit}",
+      751
+    ]
+  ],
+  "direct_branch_hints": 3956,
+  "branch_targets_in_type1": 3939,
+  "top_in_type1_targets": [
+    {
+      "target": 289470178,
+      "candidate_references": 5
+    },
+    {
+      "target": 51434,
+      "candidate_references": 3
+    },
+    {
+      "target": 121908,
+      "candidate_references": 3
+    },
+    {
+      "target": 289468130,
+      "candidate_references": 3
+    },
+    {
+      "target": 289470184,
+      "candidate_references": 3
+    },
+    {
+      "target": 289549816,
+      "candidate_references": 3
+    },
+    {
+      "target": 289559614,
+      "candidate_references": 3
+    },
+    {
+      "target": 3598,
+      "candidate_references": 2
+    },
+    {
+      "target": 40450,
+      "candidate_references": 2
+    },
+    {
+      "target": 45962,
+      "candidate_references": 2
+    },
+    {
+      "target": 49116,
+      "candidate_references": 2
+    },
+    {
+      "target": 57968,
+      "candidate_references": 2
+    },
+    {
+      "target": 80592,
+      "candidate_references": 2
+    },
+    {
+      "target": 82394,
+      "candidate_references": 2
+    },
+    {
+      "target": 83402,
+      "candidate_references": 2
+    },
+    {
+      "target": 84668,
+      "candidate_references": 2
+    },
+    {
+      "target": 88712,
+      "candidate_references": 2
+    },
+    {
+      "target": 97278,
+      "candidate_references": 2
+    },
+    {
+      "target": 97208,
+      "candidate_references": 2
+    },
+    {
+      "target": 100410,
+      "candidate_references": 2
+    },
+    {
+      "target": 105194,
+      "candidate_references": 2
+    },
+    {
+      "target": 111210,
+      "candidate_references": 2
+    },
+    {
+      "target": 111520,
+      "candidate_references": 2
+    },
+    {
+      "target": 117772,
+      "candidate_references": 2
+    },
+    {
+      "target": 118782,
+      "candidate_references": 2
+    },
+    {
+      "target": 118780,
+      "candidate_references": 2
+    },
+    {
+      "target": 117332,
+      "candidate_references": 2
+    },
+    {
+      "target": 118788,
+      "candidate_references": 2
+    },
+    {
+      "target": 118812,
+      "candidate_references": 2
+    },
+    {
+      "target": 123242,
+      "candidate_references": 2
+    },
+    {
+      "target": 129156,
+      "candidate_references": 2
+    },
+    {
+      "target": 129208,
+      "candidate_references": 2
+    },
+    {
+      "target": 130914,
+      "candidate_references": 2
+    },
+    {
+      "target": 132220,
+      "candidate_references": 2
+    },
+    {
+      "target": 140238,
+      "candidate_references": 2
+    },
+    {
+      "target": 143212,
+      "candidate_references": 2
+    },
+    {
+      "target": 147218,
+      "candidate_references": 2
+    },
+    {
+      "target": 151952,
+      "candidate_references": 2
+    },
+    {
+      "target": 152000,
+      "candidate_references": 2
+    },
+    {
+      "target": 159844,
+      "candidate_references": 2
+    }
+  ],
+  "compatibility_warning": "The public corpus is X1622. X1643 labels are hypotheses; XC4500 results are compatibility statistics only."
+}

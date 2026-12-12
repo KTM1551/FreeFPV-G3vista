@@ -1,0 +1,41 @@
+{
+  "stage": "v1-relinked",
+  "operator_v1_video": "visible",
+  "started_utc": "2026-12-11T23:35:29.532Z",
+  "g3_planes": [
+    {
+      "utc": "2026-12-11T23:35:29.813Z",
+      "video": [
+        {
+          "vop": 0,
+          "plane": 4,
+          "status": "disabled"
+        },
+        {
+          "vop": 1,
+          "plane": 4,
+          "status": "disabled"
+        }
+      ]
+    },
+    {
+      "utc": "2026-12-11T23:35:30.904Z",
+      "video": [
+        {
+          "vop": 0,
+          "plane": 4,
+          "status": "disabled"
+        },
+        {
+          "vop": 1,
+          "plane": 4,
+          "status": "disabled"
+        }
+      ]
+    }
+  ],
+  "v1_samples": [],
+  "vista_uptime_seconds": 1385.51,
+  "v1_adb": "not visible as an authorized transport at check",
+  "ended_utc": "2026-12-11T23:35:30.932Z"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "doom",
+  "name": "Doom",
+  "version": "1.0",
+  "type": "app",
+  "so": "mod_doom.so",
+  "source": "mod_menu.c",
+  "menu": {
+    "label": "Doom",
+    "action": "launch"
+  },
+  "notes": "Registers Doom in menu. Launches doom_goggles with freedoom1.wad, sets fb_override for overlay injection."
+}

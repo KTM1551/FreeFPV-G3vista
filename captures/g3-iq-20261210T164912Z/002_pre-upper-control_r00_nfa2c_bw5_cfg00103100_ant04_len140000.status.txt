@@ -1,0 +1,3 @@
+TUNE nf=0x00000a2c status=0x00000000 cur_nf=0x00000a2c lock_ms=107
+IQ_CAPTURE st=0x7327c121 cfg=0x00103100 len=1310720 -> /data/local/tmp/g3-iq-20261210T164912Z/002-a1.iq in 60.0 ms (20.83 MB/s)
+First 8 words: 023ffce0 00000000 0522029d 00000000 fdab0711 00000000 f801feed 00000000

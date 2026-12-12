@@ -1,0 +1,222 @@
+{
+    "Edges": [
+        {
+            "fromNode": 0,
+            "fromPort": 0,
+            "toNode": 1,
+            "toPort": 0
+        },
+        {
+            "fromNode": 1,
+            "fromPort": 1,
+            "toNode": 3,
+            "toPort": 0
+        },
+        {
+            "fromNode": 1,
+            "fromPort": 2,
+            "toNode": 4,
+            "toPort": 0
+        },
+        {
+            "fromNode": 4,
+            "fromPort": 1,
+            "toNode": 5,
+            "toPort": 0
+        },
+        {
+            "fromNode": 1,
+            "fromPort": 3,
+            "toNode": 7,
+            "toPort": 0
+        },
+        {
+            "fromNode": 8,
+            "fromPort": 0,
+            "toNode": 3,
+            "toPort": 1
+        }
+    ],
+    "Nodes": [
+        {
+            "name": "OMX.dji.video_reader.wlvdec",
+            "nodeId": 0,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ],
+                "url": "{\"wl_port_id\":0,\"usb_ep_in\":132,\"usb_ep_out\":4,\"usb_vid\":11427,\"usb_pid\":4128,\"usb_interface\":3,\"usb_recv_len\":2040,\"input_fmt\":\"h265\",\"vdec_disp_async_mode\":false}"
+            },
+            "role": "source"
+        },
+        {
+            "name": "OMX.dji.video_splitter.yuv",
+            "nodeId": 1,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_processor.nopsc.gdc",
+            "nodeId": 2,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1088,
+                        "portIndex": 1,
+                        "width": 1920
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.yuv.extra_blending",
+            "nodeId": 3,
+            "parameter": {
+                "threadPriority": 23,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 360,
+                        "portIndex": 1,
+                        "width": 640,
+                        "bufferCount": 7
+                    }
+                ],
+                "url":"{\"config_file\":\"/etc/display_frame_rate_map.json\",\"enable_aux_liveview\":false,\"sub_stream_h_offset\":144,\"sub_stream_v_offset\":64,\"sub_stream_width\":496,\"sub_stream_height\":280,\"notify_sub_stream_alive_status\":true}"
+            },
+            "role": "sink"
+        },
+        {
+            "name": "OMX.dji.camera_2d.lazymode",
+            "nodeId": 4,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.yuv.mdc_sender",
+            "nodeId": 5,
+            "parameter": {
+                "threadPriority": 3,
+                 "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"zv900_liveview_pigeon_chn\",\"type\":0}"
+            },
+            "role": "sink"
+        },
+        {
+            "name": "OMX.dji.iv_processor.mctf",
+            "nodeId": 6,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.yuv.mdc_sender",
+            "nodeId": 7,
+            "parameter": {
+                "threadPriority": 3,
+                 "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"liveview_wlvdec_chn\",\"type\":0,\"dfb_format_check\":true}"
+            },
+            "role": "sink"
+        },
+        {
+            "name": "OMX.dji.video_reader.mdc",
+            "nodeId": 8,
+            "parameter": {
+                "threadPriority": 3,
+                 "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 360,
+                        "portIndex": 0,
+                        "width": 640,
+                        "bufferCount": 7
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"secondary_liveview_chn\",\"type\":0,\"portsettingchange_enable\":false,\"wl_meta_append_enable\":true}"
+            },
+            "role": "source"
+        }
+    ]
+}

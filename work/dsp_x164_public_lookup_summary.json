@@ -1,0 +1,1061 @@
+{
+  "firmware": "work/fw/dsp_X164.bin",
+  "logical_type1_bytes": 339712,
+  "aligned_candidates": 169856,
+  "unique_32bit_masked_keys": 22533,
+  "kinds": {
+    "x1622-16-exact-label": 93677,
+    "x1622-32-zero-low8-hint": 68705,
+    "x1622-f4xx-fbxx-packet-control": 7071,
+    "x1622-3dxx-packet-control": 403
+  },
+  "top_families": [
+    [
+      "undef",
+      18597
+    ],
+    [
+      "SQ.nop",
+      10354
+    ],
+    [
+      "SC.mov",
+      8678
+    ],
+    [
+      "x1622-f4xx-fbxx-packet-control",
+      7071
+    ],
+    [
+      "LS0.ld{b,u}",
+      6157
+    ],
+    [
+      "SC.cmps{eq}",
+      5910
+    ],
+    [
+      "LS0.st{b}",
+      5853
+    ],
+    [
+      "SC.adds",
+      4894
+    ],
+    [
+      "A.S.clr",
+      3898
+    ],
+    [
+      "SQ.call{t}",
+      3827
+    ],
+    [
+      "LS0.push{dw}",
+      3165
+    ],
+    [
+      "SQ.brr",
+      2865
+    ],
+    [
+      "SQ.brr{nt}",
+      2729
+    ],
+    [
+      "A.S.copy",
+      2677
+    ],
+    [
+      "LS0.modr",
+      2635
+    ],
+    [
+      "A.S.sub",
+      2626
+    ],
+    [
+      "M0.cmp{dw,eq}",
+      2589
+    ],
+    [
+      "LS0.ld{b}",
+      2564
+    ],
+    [
+      "LS0.st{dw}",
+      2431
+    ],
+    [
+      "SC.cmps{gt}",
+      2384
+    ],
+    [
+      "LS1.ld{b,u}",
+      2352
+    ],
+    [
+      "SC.cmps{neq}",
+      2275
+    ],
+    [
+      "A.S.add",
+      2270
+    ],
+    [
+      "M0.cmp{dw,neq}",
+      2203
+    ],
+    [
+      "A.S.mov",
+      2071
+    ],
+    [
+      "SC.cmps{lt}",
+      1874
+    ],
+    [
+      "SC.subs",
+      1848
+    ],
+    [
+      "LS0.pop{dw}",
+      1831
+    ],
+    [
+      "LS0.st{w}",
+      1795
+    ],
+    [
+      "A.S.shift{dw,ar}",
+      1729
+    ],
+    [
+      "SQ.brr{ds1}",
+      1729
+    ],
+    [
+      "LS0.ld{dw}",
+      1558
+    ],
+    [
+      "SC.shifts{ar}",
+      1517
+    ],
+    [
+      "A.L.tst{bit}",
+      1445
+    ],
+    [
+      "SQ.brr{t}",
+      1371
+    ],
+    [
+      "A.S.mov{u}",
+      1340
+    ],
+    [
+      "LS1.st{b}",
+      1330
+    ],
+    [
+      "A.S.clr{rnd}",
+      1270
+    ],
+    [
+      "SQ.brr{ds2}",
+      1136
+    ],
+    [
+      "SC.shifts{lg}",
+      1078
+    ]
+  ],
+  "direct_branch_hints": 8148,
+  "branch_targets_in_type1": 8122,
+  "top_in_type1_targets": [
+    {
+      "target": 12424,
+      "candidate_references": 312
+    },
+    {
+      "target": 27784,
+      "candidate_references": 270
+    },
+    {
+      "target": 25960,
+      "candidate_references": 261
+    },
+    {
+      "target": 3208,
+      "candidate_references": 211
+    },
+    {
+      "target": 17544,
+      "candidate_references": 98
+    },
+    {
+      "target": 6212,
+      "candidate_references": 92
+    },
+    {
+      "target": 24576,
+      "candidate_references": 76
+    },
+    {
+      "target": 15496,
+      "candidate_references": 65
+    },
+    {
+      "target": 16520,
+      "candidate_references": 64
+    },
+    {
+      "target": 7304,
+      "candidate_references": 64
+    },
+    {
+      "target": 9352,
+      "candidate_references": 62
+    },
+    {
+      "target": 11400,
+      "candidate_references": 54
+    },
+    {
+      "target": 25840,
+      "candidate_references": 47
+    },
+    {
+      "target": 24800,
+      "candidate_references": 44
+    },
+    {
+      "target": 19592,
+      "candidate_references": 40
+    },
+    {
+      "target": 3312,
+      "candidate_references": 35
+    },
+    {
+      "target": 25600,
+      "candidate_references": 34
+    },
+    {
+      "target": 25824,
+      "candidate_references": 34
+    },
+    {
+      "target": 7360,
+      "candidate_references": 33
+    },
+    {
+      "target": 2288,
+      "candidate_references": 31
+    },
+    {
+      "target": 1264,
+      "candidate_references": 30
+    },
+    {
+      "target": 14472,
+      "candidate_references": 28
+    },
+    {
+      "target": 24936,
+      "candidate_references": 28
+    },
+    {
+      "target": 16744,
+      "candidate_references": 27
+    },
+    {
+      "target": 9304,
+      "candidate_references": 26
+    },
+    {
+      "target": 25792,
+      "candidate_references": 26
+    },
+    {
+      "target": 4232,
+      "candidate_references": 25
+    },
+    {
+      "target": 9272,
+      "candidate_references": 25
+    },
+    {
+      "target": 28808,
+      "candidate_references": 25
+    },
+    {
+      "target": 10376,
+      "candidate_references": 24
+    },
+    {
+      "target": 8328,
+      "candidate_references": 24
+    },
+    {
+      "target": 31880,
+      "candidate_references": 23
+    },
+    {
+      "target": 5256,
+      "candidate_references": 21
+    },
+    {
+      "target": 4336,
+      "candidate_references": 21
+    },
+    {
+      "target": 6280,
+      "candidate_references": 20
+    },
+    {
+      "target": 25888,
+      "candidate_references": 20
+    },
+    {
+      "target": 25684,
+      "candidate_references": 19
+    },
+    {
+      "target": 12344,
+      "candidate_references": 18
+    },
+    {
+      "target": 22612,
+      "candidate_references": 18
+    },
+    {
+      "target": 20616,
+      "candidate_references": 18
+    }
+  ],
+  "top_call_targets": [
+    {
+      "target": 12424,
+      "candidate_references": 312,
+      "sample_sources": [
+        6090,
+        9120,
+        9218,
+        9324,
+        9588,
+        9784,
+        10408,
+        11234,
+        11322,
+        21218,
+        22778,
+        22860
+      ]
+    },
+    {
+      "target": 27784,
+      "candidate_references": 270,
+      "sample_sources": [
+        114264,
+        128984,
+        134618,
+        176874,
+        179386,
+        289421840,
+        289421880,
+        289422016,
+        289422130,
+        289422182,
+        289422220,
+        289422234
+      ]
+    },
+    {
+      "target": 25960,
+      "candidate_references": 261,
+      "sample_sources": [
+        1670,
+        5666,
+        6016,
+        8402,
+        8940,
+        9170,
+        10042,
+        10194,
+        10752,
+        11184,
+        11460,
+        11994
+      ]
+    },
+    {
+      "target": 3208,
+      "candidate_references": 211,
+      "sample_sources": [
+        3048,
+        3116,
+        32698,
+        42180,
+        42920,
+        44100,
+        79436,
+        115880,
+        157074,
+        289418032,
+        289418204,
+        289444652
+      ]
+    },
+    {
+      "target": 17544,
+      "candidate_references": 98,
+      "sample_sources": [
+        24496,
+        25256,
+        25286,
+        25302,
+        25718,
+        25916,
+        25920,
+        25974,
+        38920,
+        46920,
+        47050,
+        50492
+      ]
+    },
+    {
+      "target": 6212,
+      "candidate_references": 92,
+      "sample_sources": [
+        66722,
+        66760,
+        66858,
+        66864,
+        66902,
+        66940,
+        67000,
+        67044,
+        67082,
+        67142,
+        67180,
+        67186
+      ]
+    },
+    {
+      "target": 24576,
+      "candidate_references": 75,
+      "sample_sources": [
+        43552,
+        83018,
+        89060,
+        96576,
+        103234,
+        116170,
+        116408,
+        118610,
+        123714,
+        125056,
+        125452,
+        127344
+      ]
+    },
+    {
+      "target": 15496,
+      "candidate_references": 65,
+      "sample_sources": [
+        23816,
+        114234,
+        116540,
+        135994,
+        136072,
+        136436,
+        137622,
+        289422050,
+        289422090,
+        289476824,
+        289479868,
+        289488904
+      ]
+    },
+    {
+      "target": 16520,
+      "candidate_references": 64,
+      "sample_sources": [
+        1048,
+        1058,
+        1206,
+        1850,
+        1956,
+        1990,
+        2024,
+        2056,
+        2088,
+        2132,
+        2164,
+        2396
+      ]
+    },
+    {
+      "target": 7304,
+      "candidate_references": 64,
+      "sample_sources": [
+        42444,
+        115860,
+        124838,
+        125196,
+        126180,
+        131482,
+        140004,
+        140730,
+        144616,
+        144978,
+        147642,
+        147962
+      ]
+    },
+    {
+      "target": 9352,
+      "candidate_references": 62,
+      "sample_sources": [
+        1250,
+        1728,
+        1770,
+        1788,
+        2404,
+        2578,
+        2636,
+        2922,
+        2944,
+        3012,
+        3026,
+        3080
+      ]
+    },
+    {
+      "target": 11400,
+      "candidate_references": 54,
+      "sample_sources": [
+        143090,
+        146440,
+        146904,
+        147194,
+        149814,
+        289417930,
+        289418020,
+        289418972,
+        289446970,
+        289447038,
+        289449428,
+        289449452
+      ]
+    },
+    {
+      "target": 25840,
+      "candidate_references": 47,
+      "sample_sources": [
+        13534,
+        20078,
+        22196,
+        37422,
+        42736,
+        52558,
+        55534,
+        62350,
+        63996,
+        65452,
+        65894,
+        75086
+      ]
+    },
+    {
+      "target": 24800,
+      "candidate_references": 44,
+      "sample_sources": [
+        40042,
+        45320,
+        45478,
+        89140,
+        89264,
+        114078,
+        115386,
+        121156,
+        124760,
+        127888,
+        128786,
+        131084
+      ]
+    },
+    {
+      "target": 19592,
+      "candidate_references": 40,
+      "sample_sources": [
+        52404,
+        52690,
+        53020,
+        289425170,
+        289426682,
+        289431074,
+        289478368,
+        289478544,
+        289479130,
+        289479200,
+        289479492,
+        289479912
+      ]
+    },
+    {
+      "target": 25600,
+      "candidate_references": 34,
+      "sample_sources": [
+        8882,
+        9144,
+        19878,
+        26274,
+        32498,
+        35284,
+        35382,
+        51818,
+        52232,
+        52836,
+        53820,
+        54070
+      ]
+    },
+    {
+      "target": 25824,
+      "candidate_references": 34,
+      "sample_sources": [
+        32356,
+        36546,
+        36880,
+        37938,
+        38062,
+        39796,
+        43850,
+        44568,
+        60128,
+        64046,
+        77718,
+        83174
+      ]
+    },
+    {
+      "target": 7360,
+      "candidate_references": 33,
+      "sample_sources": [
+        38018,
+        47818,
+        57014,
+        57066,
+        57266,
+        57300,
+        57366,
+        57576,
+        57642,
+        57684,
+        57768,
+        57810
+      ]
+    },
+    {
+      "target": 14472,
+      "candidate_references": 28,
+      "sample_sources": [
+        12656,
+        61340,
+        62312,
+        110506,
+        110768,
+        110810,
+        111024,
+        111218,
+        111260,
+        135148,
+        135756,
+        136090
+      ]
+    },
+    {
+      "target": 24936,
+      "candidate_references": 28,
+      "sample_sources": [
+        25012,
+        43712,
+        126968,
+        128418,
+        128490,
+        137030,
+        137324,
+        151836,
+        156868,
+        187446,
+        289442978,
+        289472346
+      ]
+    },
+    {
+      "target": 16744,
+      "candidate_references": 27,
+      "sample_sources": [
+        289407550,
+        289491704,
+        289491730,
+        289491788,
+        289491814,
+        289491840,
+        289491898,
+        289491924,
+        289492008,
+        289492034,
+        289492092,
+        289492118
+      ]
+    },
+    {
+      "target": 9304,
+      "candidate_references": 26,
+      "sample_sources": [
+        19904,
+        19964,
+        40922,
+        40936,
+        82644,
+        110756,
+        116948,
+        117064,
+        132314,
+        152244,
+        155750,
+        289467650
+      ]
+    },
+    {
+      "target": 25792,
+      "candidate_references": 26,
+      "sample_sources": [
+        23674,
+        23698,
+        23718,
+        23744,
+        23754,
+        23922,
+        32362,
+        36552,
+        37944,
+        38012,
+        39570,
+        39584
+      ]
+    },
+    {
+      "target": 4232,
+      "candidate_references": 25,
+      "sample_sources": [
+        1072,
+        1220,
+        1702,
+        79418,
+        103270,
+        103606,
+        141668,
+        289407656,
+        289407750,
+        289407868,
+        289408708,
+        289408802
+      ]
+    },
+    {
+      "target": 9272,
+      "candidate_references": 25,
+      "sample_sources": [
+        22848,
+        23132,
+        23332,
+        75432,
+        106278,
+        109296,
+        109766,
+        109782,
+        110594,
+        110748,
+        111552,
+        152264
+      ]
+    },
+    {
+      "target": 28808,
+      "candidate_references": 25,
+      "sample_sources": [
+        115852,
+        289422170,
+        289426956,
+        289428356,
+        289432072,
+        289432968,
+        289432986,
+        289433108,
+        289433130,
+        289433146,
+        289433164,
+        289433636
+      ]
+    },
+    {
+      "target": 10376,
+      "candidate_references": 24,
+      "sample_sources": [
+        12672,
+        115220,
+        115354,
+        128454,
+        137946,
+        169596,
+        169628,
+        174298,
+        289417906,
+        289417922,
+        289418040,
+        289418064
+      ]
+    },
+    {
+      "target": 8328,
+      "candidate_references": 24,
+      "sample_sources": [
+        79744,
+        79792,
+        79842,
+        79894,
+        114914,
+        139754,
+        141310,
+        144394,
+        147890,
+        167750,
+        187274,
+        187544
+      ]
+    },
+    {
+      "target": 31880,
+      "candidate_references": 23,
+      "sample_sources": [
+        79132,
+        79146,
+        79176,
+        79192,
+        115426,
+        115458,
+        289438458,
+        289439444,
+        289439812,
+        289440178,
+        289440596,
+        289441016
+      ]
+    },
+    {
+      "target": 5256,
+      "candidate_references": 21,
+      "sample_sources": [
+        1092,
+        1584,
+        2420,
+        289407736,
+        289407832,
+        289407924,
+        289408788,
+        289408810,
+        289408884,
+        289408906,
+        289408978,
+        289408988
+      ]
+    },
+    {
+      "target": 6280,
+      "candidate_references": 20,
+      "sample_sources": [
+        1288,
+        1320,
+        1348,
+        1380,
+        1530,
+        1540,
+        1812,
+        1942,
+        2228,
+        2282,
+        2326,
+        289469490
+      ]
+    },
+    {
+      "target": 25888,
+      "candidate_references": 20,
+      "sample_sources": [
+        2558,
+        20530,
+        25312,
+        50946,
+        51380,
+        53162,
+        55708,
+        55882,
+        102500,
+        103664,
+        109142,
+        117056
+      ]
+    },
+    {
+      "target": 25684,
+      "candidate_references": 19,
+      "sample_sources": [
+        2416,
+        23494,
+        23946,
+        37480,
+        39228,
+        44856,
+        78954,
+        98404,
+        134292,
+        134486,
+        134904,
+        154270
+      ]
+    },
+    {
+      "target": 12344,
+      "candidate_references": 18,
+      "sample_sources": [
+        19954,
+        155162,
+        155946,
+        160362,
+        164352,
+        166524,
+        176610,
+        187698,
+        188166,
+        289408164,
+        289418570,
+        289451700
+      ]
+    },
+    {
+      "target": 22612,
+      "candidate_references": 18,
+      "sample_sources": [
+        23706,
+        57078,
+        57320,
+        57336,
+        57386,
+        57402,
+        57556,
+        57588,
+        57596,
+        57622,
+        57654,
+        57748
+      ]
+    },
+    {
+      "target": 20616,
+      "candidate_references": 18,
+      "sample_sources": [
+        75802,
+        78810,
+        82826,
+        83144,
+        89466,
+        137974,
+        144650,
+        289423092,
+        289423108,
+        289423124,
+        289423140,
+        289423176
+      ]
+    },
+    {
+      "target": 12484,
+      "candidate_references": 16,
+      "sample_sources": [
+        132002,
+        132120,
+        132266,
+        151878,
+        289457216,
+        289457556,
+        289457734,
+        289472184,
+        289472358,
+        289474464,
+        289474872,
+        289499148
+      ]
+    },
+    {
+      "target": 9216,
+      "candidate_references": 16,
+      "sample_sources": [
+        189526,
+        289419110,
+        289419148,
+        289419154,
+        289419192,
+        289419236,
+        289419274,
+        289419280,
+        289419318,
+        289419356,
+        289419362,
+        289419400
+      ]
+    },
+    {
+      "target": 9440,
+      "candidate_references": 15,
+      "sample_sources": [
+        23418,
+        82708,
+        104022,
+        104152,
+        104296,
+        111138,
+        136610,
+        137176,
+        165316,
+        173324,
+        289465872,
+        289466898
+      ]
+    },
+    {
+      "target": 29832,
+      "candidate_references": 15,
+      "sample_sources": [
+        58060,
+        104724,
+        106012,
+        129318,
+        289432934,
+        289437322,
+        289437336,
+        289446866,
+        289446898,
+        289446922,
+        289449372,
+        289449396
+      ]
+    }
+  ],
+  "compatibility_warning": "The public corpus is X1622. X1643 labels are hypotheses; XC4500 results are compatibility statistics only."
+}

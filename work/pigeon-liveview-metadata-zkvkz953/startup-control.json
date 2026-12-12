@@ -1,0 +1,17 @@
+{
+  "cp_sha256": "500084bc3e4ab7e86d9ada084bfabd9a6eb3d55369bb23205dd798e004f3dd97",
+  "scope": "Synthetic clear data; CP callback with no second wrapper; Vista AP send arguments only",
+  "input_nal_headers": [
+    101,
+    104,
+    103,
+    101
+  ],
+  "output_packet_types": [
+    null,
+    null,
+    1,
+    0
+  ],
+  "link_or_encoder_restart_simulated": false
+}

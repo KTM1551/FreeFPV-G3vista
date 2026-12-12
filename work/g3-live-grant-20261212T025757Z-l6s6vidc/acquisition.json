@@ -1,0 +1,31 @@
+{
+  "capture_source": "built-in G3 receiver, single ANT2",
+  "scope": "one finite IQ snapshot",
+  "utc_start": "2026-12-12T02:57:57.292846+00:00",
+  "g3_transport": 9,
+  "v1_transport": 10,
+  "center_mhz": 5770.5,
+  "nf": 2584,
+  "bw": 5,
+  "mask": 4,
+  "nominal_samples_per_s": 30720000,
+  "source_path": "/data/local/tmp/vista-iq-26f421a97270419e99843b285c834412.iq",
+  "producer_sample_indices_available": false,
+  "baseline": {
+    "sync": 1,
+    "DlFreq": 2584,
+    "DlBw": 5,
+    "DlMCS": 22,
+    "DlTpt": 37.451118,
+    "dschNum": 1820,
+    "dschErr": 1,
+    "ssfn": 396847,
+    "Noise0": -30734,
+    "Noise1": -30746,
+    "RSSI0": -30719,
+    "RSSI1": 8,
+    "RSRP0": -30719,
+    "RSRP1": -30719
+  },
+  "error": "{'sync': 1, 'DlFreq': 2584, 'DlBw': 5, 'DlMCS': 22, 'DlTpt': 37.451118, 'dschNum': 1820, 'dschErr': 1, 'ssfn': 396847, 'Noise0': -30734, 'Noise1': -30746, 'RSSI0': -30719, 'RSSI1': 8, 'RSRP0': -30719, 'RSRP1': -30719}"
+}

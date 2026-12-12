@@ -1,0 +1,523 @@
+{
+  "source": "synthetic clear channel-1 record",
+  "frames_encoded": 60,
+  "chunk_count": 27,
+  "h264_sha256": "74304ae8e8d70e001606ac401cd8ca11deabb7ff5d1cc06bcbc668705bab8f47",
+  "h264_bytes": 30254,
+  "crc24b_passed": 42,
+  "crc24a_passed": 7,
+  "samples": [
+    0,
+    30720,
+    61440,
+    92160,
+    122880,
+    153600,
+    184320
+  ],
+  "display": {
+    "client_exit": 0,
+    "events": [
+      "player_start called!, status =0.",
+      "# MEDIA_STARTED  @DjiMediaPlayerTest",
+      "setParameter:kFullScreenFAILED,error:-2147479547",
+      "MEDIA_PLAYBACK_COMPLETE"
+    ],
+    "client_output": "***********file name  is /data/local/tmp/vista-replay-928d4a89f7aa4671bd02e63969f090fa/clip.mp4***********.\n ***********display index:0***********.\n 2026-12-11 22:51:19.876 24925 24925 DUSS84 :DjiPlayerSDK:playbackctrl [0x7eb747e000]:[player_create:89]\n2026-12-11 22:51:19.881 24925 24925 DUSS84 :[player_set_data_source:120]player_set_data_source:/data/local/tmp/vista-replay-928d4a89f7aa4671bd02e63969f090fa/clip.mp4 ENTER\n2026-12-11 22:51:19.912 24925 24925 DUSS84 :DjiPlayerSDK:playbackctrl [0x7eb747e000]:[player_add_video_render:353]\n2026-12-11 22:51:19.914 24925 24925 DUSS84 :DjiPlayerSDK:playbackctrl [0x7eb747e000]:[player_prepare:160]\nInput Command:\n[e] reset\n[d] seek to next 5s\n[a] seek to previous 5s\n[p]pause\n[r]resume\n[+]rate *2\n[-]rate /2\n[*]device volume up\n[/]device volume down\n[8]stream volume up\n[2]stream volume down\n[s]GUI  seek session start\n[>]GUI SEEK Move forward  100msecs\n[<]GUI SEEK Move backward 100msecs\n[c]GUI SEEK Session end\n[g]Example show how GUI SEEK Session works with fixed time and its effect\n[k]Example show how random GUI SEEK Session works with random  seek point \n[x]exit\n2026-12-11 22:51:19.953 24925 24925 DUSS84 :DjiPlayerSDK:playbackctrl [0x7eb747e000]:[player_start:173]\nplayer_start called!, status =0.\n# MEDIA_STARTED  @DjiMediaPlayerTest\n2026-12-11 22:51:19.996 24925 24929 DUSS84 :DjiPlayerSDK:playbackctrl  [0x7eb747e000]:[player_set_parameter:210]\n setParameter:kFullScreenFAILED,error:-2147479547 \n MEDIA_PLAYBACK_COMPLETE \n2026-12-11 22:51:24.165 24925 24925 DUSS84 :DjiPlayerSDK:playbackctrl [0x7eb747e000]:[player_release:323]\n",
+    "before": [
+      {
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "port": "DSI2DSI(on:1)",
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "port": "MIPI-DSI(on:1)",
+        "frame_count": null,
+        "frame": null
+      }
+    ],
+    "samples": [
+      {
+        "t": 0.0,
+        "controllers": [
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "DSI2DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 0.235,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": false,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": null,
+            "frame": null
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 0.547,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 6,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 0.795,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 12,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 1.037,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 18,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 1.272,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 23,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 1.499,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 29,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 1.722,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 34,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 1.955,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 40,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 2.185,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 45,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 2.417,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 51,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 2.654,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 57,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 2.894,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 3.141,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 3.366,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 3.607,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 3.853,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 4.088,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      },
+      {
+        "t": 4.322,
+        "controllers": [
+          {
+            "unused": false,
+            "owner_pid": 951,
+            "enabled": true,
+            "port": "DSI2DSI(on:2)",
+            "frame_count": 60,
+            "frame": [
+              "1920x1080",
+              "yuv420sp-8"
+            ]
+          },
+          {
+            "unused": true,
+            "owner_pid": null,
+            "enabled": false,
+            "port": "MIPI-DSI(on:1)",
+            "frame_count": null,
+            "frame": null
+          }
+        ]
+      }
+    ],
+    "after": [
+      {
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "port": "DSI2DSI(on:1)",
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "port": "MIPI-DSI(on:1)",
+        "frame_count": null,
+        "frame": null
+      }
+    ],
+    "player_pid": 951,
+    "playback_complete": true,
+    "lcd_plane_advanced": false,
+    "advanced_controllers": [],
+    "lcd_plane_released": true,
+    "optical_confirmation": false
+  },
+  "g3_remux_sha256": "5562e35702d128d587dcd715f3f50b89707ad664391c42fd1f13ea4eb60897fc"
+}

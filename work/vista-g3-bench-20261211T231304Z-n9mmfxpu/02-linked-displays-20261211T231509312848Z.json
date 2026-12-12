@@ -1,0 +1,10 @@
+{
+  "stage": "vista_on_v1_linked",
+  "operator_observation": {
+    "v1_display": "live Vista video",
+    "g3_display": "wallpaper"
+  },
+  "observation_logged_utc": "2026-12-11T23:15:09.312848+00:00",
+  "v1_telemetry_record": "02-v1-linked-2026-12-11T231426489Z.json",
+  "raw_g3_iq_recorded": false
+}

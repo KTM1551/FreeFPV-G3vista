@@ -1,0 +1,26 @@
+[
+  {
+    "sample": 12113,
+    "rv": 0,
+    "wrong": 8528,
+    "tested": 72000
+  },
+  {
+    "sample": 12113,
+    "rv": 2,
+    "wrong": 34434,
+    "tested": 72000
+  },
+  {
+    "sample": 104273,
+    "rv": 0,
+    "wrong": 34330,
+    "tested": 72000
+  },
+  {
+    "sample": 104273,
+    "rv": 2,
+    "wrong": 7912,
+    "tested": 72000
+  }
+]

@@ -1,0 +1,55 @@
+major minor  #blocks  name
+
+   7        0     262144 loop0
+ 179        0    7636800 mmcblk0
+ 179        1      16384 mmcblk0p1
+ 179        2      16384 mmcblk0p2
+ 179        3      16384 mmcblk0p3
+ 179        4      16384 mmcblk0p4
+ 179        5      32768 mmcblk0p5
+ 179        6      16384 mmcblk0p6
+ 179        7     262144 mmcblk0p7
+ 259        0     131072 mmcblk0p8
+ 259        1      32768 mmcblk0p9
+ 259        2       8192 mmcblk0p10
+ 259        3       8192 mmcblk0p11
+ 259        4       8192 mmcblk0p12
+ 259        5      57344 mmcblk0p13
+ 259        6     262144 mmcblk0p14
+ 259        7    1572864 mmcblk0p15
+ 259        8      49152 mmcblk0p16
+ 259        9      49152 mmcblk0p17
+ 259       10      15360 mmcblk0p18
+ 259       11       1024 mmcblk0p19
+ 259       12      16384 mmcblk0p20
+ 259       13      16384 mmcblk0p21
+ 259       14     262144 mmcblk0p22
+ 259       15     131072 mmcblk0p23
+ 259       16    4638508 mmcblk0p24
+ 179       24       4096 mmcblk0rpmb
+ 179       16       4096 mmcblk0boot1
+ 179        8       4096 mmcblk0boot0
+lrwxrwxrwx root     root              1970-01-01 00:00 amt -> /dev/block/mmcblk0p10
+lrwxrwxrwx root     root              1970-01-01 00:00 blackbox -> /dev/block/mmcblk0p15
+lrwxrwxrwx root     root              1970-01-01 00:00 cache -> /dev/block/mmcblk0p14
+lrwxrwxrwx root     root              1970-01-01 00:00 cp -> /dev/block/mmcblk0p16
+lrwxrwxrwx root     root              1970-01-01 00:00 cp_2 -> /dev/block/mmcblk0p17
+lrwxrwxrwx root     root              1970-01-01 00:00 dsp -> /dev/block/mmcblk0p20
+lrwxrwxrwx root     root              1970-01-01 00:00 env -> /dev/block/mmcblk0p2
+lrwxrwxrwx root     root              1970-01-01 00:00 factory -> /dev/block/mmcblk0p5
+lrwxrwxrwx root     root              1970-01-01 00:00 factory_raw -> /dev/block/mmcblk0p4
+lrwxrwxrwx root     root              1970-01-01 00:00 gpt -> /dev/block/mmcblk0p1
+lrwxrwxrwx root     root              1970-01-01 00:00 normal -> /dev/block/mmcblk0p6
+lrwxrwxrwx root     root              1970-01-01 00:00 normal_2 -> /dev/block/mmcblk0p21
+lrwxrwxrwx root     root              1970-01-01 00:00 panic -> /dev/block/mmcblk0p3
+lrwxrwxrwx root     root              1970-01-01 00:00 recovery -> /dev/block/mmcblk0p9
+lrwxrwxrwx root     root              1970-01-01 00:00 rf_nvram -> /dev/block/mmcblk0p11
+lrwxrwxrwx root     root              1970-01-01 00:00 rf_nvram_2 -> /dev/block/mmcblk0p12
+lrwxrwxrwx root     root              1970-01-01 00:00 rta7_nvram -> /dev/block/mmcblk0p13
+lrwxrwxrwx root     root              1970-01-01 00:00 rtos -> /dev/block/mmcblk0p18
+lrwxrwxrwx root     root              1970-01-01 00:00 share_info -> /dev/block/mmcblk0p19
+lrwxrwxrwx root     root              1970-01-01 00:00 system -> /dev/block/mmcblk0p7
+lrwxrwxrwx root     root              1970-01-01 00:00 system_2 -> /dev/block/mmcblk0p22
+lrwxrwxrwx root     root              1970-01-01 00:00 userdata -> /dev/block/mmcblk0p24
+lrwxrwxrwx root     root              1970-01-01 00:00 vendor -> /dev/block/mmcblk0p8
+lrwxrwxrwx root     root              1970-01-01 00:00 vendor_2 -> /dev/block/mmcblk0p23

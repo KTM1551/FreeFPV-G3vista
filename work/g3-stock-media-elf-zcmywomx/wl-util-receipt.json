@@ -1,0 +1,10 @@
+{
+  "source": "/system/lib64/libduml_util.so",
+  "sha256": "1df8a73e315c8282fdb85633e9b073a46301af9fe3cff90a6dbd6848ea6c63fb",
+  "defines": [
+    [
+      "work/g3-stock-media-elf-zcmywomx/libduml_util.so",
+      "0x4a5b4"
+    ]
+  ]
+}

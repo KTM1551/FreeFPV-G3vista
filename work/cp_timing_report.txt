@@ -1,0 +1,6 @@
+g3-vista-final01-accepted-20261211T000249Z/pair05.iq ant2 off=6863 peak/med=3.32 half_delta=6 cfo=954.6 half_cfo_delta=3259.1 coh=0.0894 noise=0.0634
+g3-vista-final01-accepted-20261211T000249Z/pair05.iq ant3 off=6861 peak/med=3.31 half_delta=6 cfo=923.2 half_cfo_delta=3548.2 coh=0.1024 noise=0.0634
+g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq ant2 off=490 peak/med=1.81 half_delta=1975 cfo=1029.3 half_cfo_delta=1335.2 coh=0.1046 noise=0.0556
+g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq ant3 off=2674 peak/med=1.84 half_delta=2066 cfo=1060.9 half_cfo_delta=1370.7 coh=0.1062 noise=0.0655
+g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq ant2 off=6330 peak/med=2.27 half_delta=1163 cfo=6736.8 half_cfo_delta=898.0 coh=0.1141 noise=0.0711
+g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq ant3 off=6329 peak/med=2.30 half_delta=1165 cfo=6767.7 half_cfo_delta=979.6 coh=0.1027 noise=0.0688

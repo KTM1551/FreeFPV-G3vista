@@ -1,0 +1,1162 @@
+{
+  "firmware": "work/fw/cp_X164.bin",
+  "logical_type1_bytes": 349440,
+  "aligned_candidates": 174720,
+  "unique_32bit_masked_keys": 23020,
+  "kinds": {
+    "x1622-16-exact-label": 96354,
+    "x1622-32-zero-low8-hint": 70770,
+    "x1622-f4xx-fbxx-packet-control": 7173,
+    "x1622-3dxx-packet-control": 423
+  },
+  "top_families": [
+    [
+      "undef",
+      18886
+    ],
+    [
+      "SQ.nop",
+      10597
+    ],
+    [
+      "SC.mov",
+      8898
+    ],
+    [
+      "x1622-f4xx-fbxx-packet-control",
+      7173
+    ],
+    [
+      "LS0.ld{b,u}",
+      6344
+    ],
+    [
+      "SC.cmps{eq}",
+      6214
+    ],
+    [
+      "LS0.st{b}",
+      6180
+    ],
+    [
+      "SC.adds",
+      5079
+    ],
+    [
+      "A.S.clr",
+      4136
+    ],
+    [
+      "SQ.call{t}",
+      3923
+    ],
+    [
+      "LS0.push{dw}",
+      3210
+    ],
+    [
+      "SQ.brr{nt}",
+      2974
+    ],
+    [
+      "LS1.ld{b,u}",
+      2899
+    ],
+    [
+      "A.S.copy",
+      2794
+    ],
+    [
+      "SQ.brr",
+      2764
+    ],
+    [
+      "LS0.modr",
+      2702
+    ],
+    [
+      "A.S.sub",
+      2690
+    ],
+    [
+      "LS0.ld{b}",
+      2675
+    ],
+    [
+      "LS0.st{dw}",
+      2499
+    ],
+    [
+      "SC.cmps{gt}",
+      2495
+    ],
+    [
+      "SC.cmps{neq}",
+      2371
+    ],
+    [
+      "A.S.add",
+      2336
+    ],
+    [
+      "A.S.mov",
+      2293
+    ],
+    [
+      "M0.cmp{dw,eq}",
+      2292
+    ],
+    [
+      "M0.cmp{dw,neq}",
+      2291
+    ],
+    [
+      "SC.cmps{lt}",
+      1933
+    ],
+    [
+      "SC.subs",
+      1885
+    ],
+    [
+      "LS0.pop{dw}",
+      1857
+    ],
+    [
+      "LS0.st{w}",
+      1824
+    ],
+    [
+      "A.S.shift{dw,ar}",
+      1760
+    ],
+    [
+      "SQ.brr{ds1}",
+      1691
+    ],
+    [
+      "SC.shifts{ar}",
+      1610
+    ],
+    [
+      "A.L.tst{bit}",
+      1493
+    ],
+    [
+      "SQ.brr{t}",
+      1459
+    ],
+    [
+      "A.S.mov{u}",
+      1458
+    ],
+    [
+      "LS1.st{b}",
+      1391
+    ],
+    [
+      "LS0.ld{dw}",
+      1354
+    ],
+    [
+      "A.S.clr{rnd}",
+      1321
+    ],
+    [
+      "SQ.brr{ds2}",
+      1138
+    ],
+    [
+      "A.L.and",
+      1083
+    ]
+  ],
+  "direct_branch_hints": 8598,
+  "branch_targets_in_type1": 8565,
+  "top_in_type1_targets": [
+    {
+      "target": 12424,
+      "candidate_references": 283
+    },
+    {
+      "target": 29032,
+      "candidate_references": 276
+    },
+    {
+      "target": 28808,
+      "candidate_references": 237
+    },
+    {
+      "target": 3208,
+      "candidate_references": 207
+    },
+    {
+      "target": 22664,
+      "candidate_references": 123
+    },
+    {
+      "target": 7236,
+      "candidate_references": 82
+    },
+    {
+      "target": 23688,
+      "candidate_references": 81
+    },
+    {
+      "target": 13448,
+      "candidate_references": 78
+    },
+    {
+      "target": 27648,
+      "candidate_references": 74
+    },
+    {
+      "target": 21640,
+      "candidate_references": 59
+    },
+    {
+      "target": 24712,
+      "candidate_references": 50
+    },
+    {
+      "target": 29936,
+      "candidate_references": 46
+    },
+    {
+      "target": 27872,
+      "candidate_references": 40
+    },
+    {
+      "target": 27784,
+      "candidate_references": 38
+    },
+    {
+      "target": 3312,
+      "candidate_references": 37
+    },
+    {
+      "target": 9272,
+      "candidate_references": 37
+    },
+    {
+      "target": 28008,
+      "candidate_references": 36
+    },
+    {
+      "target": 14472,
+      "candidate_references": 34
+    },
+    {
+      "target": 10376,
+      "candidate_references": 34
+    },
+    {
+      "target": 29920,
+      "candidate_references": 33
+    },
+    {
+      "target": 8384,
+      "candidate_references": 32
+    },
+    {
+      "target": 5360,
+      "candidate_references": 32
+    },
+    {
+      "target": 4336,
+      "candidate_references": 32
+    },
+    {
+      "target": 9304,
+      "candidate_references": 30
+    },
+    {
+      "target": 9352,
+      "candidate_references": 28
+    },
+    {
+      "target": 136,
+      "candidate_references": 26
+    },
+    {
+      "target": 28864,
+      "candidate_references": 25
+    },
+    {
+      "target": 18568,
+      "candidate_references": 24
+    },
+    {
+      "target": 30856,
+      "candidate_references": 24
+    },
+    {
+      "target": 19592,
+      "candidate_references": 23
+    },
+    {
+      "target": 5256,
+      "candidate_references": 22
+    },
+    {
+      "target": 29780,
+      "candidate_references": 22
+    },
+    {
+      "target": 7392,
+      "candidate_references": 22
+    },
+    {
+      "target": 3128,
+      "candidate_references": 20
+    },
+    {
+      "target": 29832,
+      "candidate_references": 20
+    },
+    {
+      "target": 29696,
+      "candidate_references": 19
+    },
+    {
+      "target": 7304,
+      "candidate_references": 19
+    },
+    {
+      "target": 9216,
+      "candidate_references": 18
+    },
+    {
+      "target": 4232,
+      "candidate_references": 17
+    },
+    {
+      "target": 6280,
+      "candidate_references": 17
+    }
+  ],
+  "top_call_targets": [
+    {
+      "target": 12424,
+      "candidate_references": 283,
+      "sample_sources": [
+        6090,
+        9120,
+        9218,
+        9324,
+        9588,
+        9784,
+        10408,
+        11234,
+        11322,
+        21218,
+        22874,
+        22956
+      ]
+    },
+    {
+      "target": 29032,
+      "candidate_references": 276,
+      "sample_sources": [
+        1670,
+        5666,
+        6016,
+        8402,
+        8940,
+        9170,
+        10042,
+        10194,
+        10752,
+        11184,
+        11460,
+        11994
+      ]
+    },
+    {
+      "target": 28808,
+      "candidate_references": 237,
+      "sample_sources": [
+        23912,
+        105564,
+        158894,
+        289422392,
+        289422436,
+        289422486,
+        289422500,
+        289422512,
+        289422614,
+        289422624,
+        289422666,
+        289422676
+      ]
+    },
+    {
+      "target": 3208,
+      "candidate_references": 207,
+      "sample_sources": [
+        3048,
+        3116,
+        81082,
+        81100,
+        117656,
+        117688,
+        289418032,
+        289418204,
+        289445036,
+        289445066,
+        289445074,
+        289445114
+      ]
+    },
+    {
+      "target": 22664,
+      "candidate_references": 123,
+      "sample_sources": [
+        1048,
+        1058,
+        1206,
+        1250,
+        1728,
+        1770,
+        1788,
+        1850,
+        1956,
+        1990,
+        2024,
+        2056
+      ]
+    },
+    {
+      "target": 7236,
+      "candidate_references": 82,
+      "sample_sources": [
+        68346,
+        68352,
+        68390,
+        68450,
+        68488,
+        68532,
+        68592,
+        68630,
+        68668,
+        68674,
+        68772,
+        68810
+      ]
+    },
+    {
+      "target": 23688,
+      "candidate_references": 81,
+      "sample_sources": [
+        24592,
+        25354,
+        25384,
+        25400,
+        25520,
+        25818,
+        25970,
+        25984,
+        26020,
+        26074,
+        38996,
+        48432
+      ]
+    },
+    {
+      "target": 13448,
+      "candidate_references": 78,
+      "sample_sources": [
+        42658,
+        118104,
+        118124,
+        136000,
+        136132,
+        138010,
+        142282,
+        142976,
+        146912,
+        147306,
+        149938,
+        151824
+      ]
+    },
+    {
+      "target": 27648,
+      "candidate_references": 74,
+      "sample_sources": [
+        32644,
+        43864,
+        84678,
+        90770,
+        98740,
+        105408,
+        116278,
+        118402,
+        118502,
+        118640,
+        120672,
+        125668
+      ]
+    },
+    {
+      "target": 21640,
+      "candidate_references": 59,
+      "sample_sources": [
+        58438,
+        58504,
+        58616,
+        58816,
+        59234,
+        81372,
+        81488,
+        81540,
+        116432,
+        118772,
+        137544,
+        138244
+      ]
+    },
+    {
+      "target": 24712,
+      "candidate_references": 50,
+      "sample_sources": [
+        56986,
+        57160,
+        57334,
+        118084,
+        289418020,
+        289431650,
+        289431772,
+        289447354,
+        289447422,
+        289449812,
+        289449836,
+        289497818
+      ]
+    },
+    {
+      "target": 29936,
+      "candidate_references": 46,
+      "sample_sources": [
+        13534,
+        20078,
+        22196,
+        37502,
+        50878,
+        52510,
+        62062,
+        65596,
+        67052,
+        67494,
+        99198,
+        103390
+      ]
+    },
+    {
+      "target": 27872,
+      "candidate_references": 40,
+      "sample_sources": [
+        40140,
+        46982,
+        90878,
+        91002,
+        117584,
+        123218,
+        128938,
+        129836,
+        132090,
+        136184,
+        137056,
+        139048
+      ]
+    },
+    {
+      "target": 27784,
+      "candidate_references": 38,
+      "sample_sources": [
+        12656,
+        62924,
+        63916,
+        112678,
+        112972,
+        112982,
+        113228,
+        113432,
+        289422138,
+        289422146,
+        289422314,
+        289422428
+      ]
+    },
+    {
+      "target": 9272,
+      "candidate_references": 37,
+      "sample_sources": [
+        22944,
+        23228,
+        23428,
+        77066,
+        77270,
+        77284,
+        77462,
+        80544,
+        84502,
+        84816,
+        105322,
+        105750
+      ]
+    },
+    {
+      "target": 28008,
+      "candidate_references": 36,
+      "sample_sources": [
+        44024,
+        46824,
+        129468,
+        129508,
+        139304,
+        154140,
+        157138,
+        159302,
+        166474,
+        169558,
+        190770,
+        289443362
+      ]
+    },
+    {
+      "target": 14472,
+      "candidate_references": 34,
+      "sample_sources": [
+        22490,
+        22684,
+        43392,
+        116884,
+        117144,
+        126908,
+        127234,
+        133914,
+        137786,
+        140412,
+        143574,
+        146690
+      ]
+    },
+    {
+      "target": 10376,
+      "candidate_references": 34,
+      "sample_sources": [
+        117396,
+        117450,
+        118246,
+        129472,
+        177250,
+        289417906,
+        289417922,
+        289418040,
+        289418064,
+        289418112,
+        289418220,
+        289451432
+      ]
+    },
+    {
+      "target": 29920,
+      "candidate_references": 33,
+      "sample_sources": [
+        32440,
+        36628,
+        36962,
+        38046,
+        39894,
+        44130,
+        44848,
+        57454,
+        61700,
+        62814,
+        79372,
+        84832
+      ]
+    },
+    {
+      "target": 8384,
+      "candidate_references": 32,
+      "sample_sources": [
+        58586,
+        58838,
+        58872,
+        58938,
+        59148,
+        59256,
+        59340,
+        59382,
+        59612,
+        109580,
+        289422156,
+        289422164
+      ]
+    },
+    {
+      "target": 9304,
+      "candidate_references": 30,
+      "sample_sources": [
+        19904,
+        19964,
+        25120,
+        41016,
+        41030,
+        84306,
+        112928,
+        135958,
+        154548,
+        158064,
+        165030,
+        289452748
+      ]
+    },
+    {
+      "target": 9352,
+      "candidate_references": 28,
+      "sample_sources": [
+        42422,
+        43176,
+        44412,
+        45984,
+        117572,
+        118572,
+        131034,
+        131046,
+        159508,
+        164544,
+        170152,
+        177964
+      ]
+    },
+    {
+      "target": 136,
+      "candidate_references": 26,
+      "sample_sources": [
+        2912,
+        80778,
+        80792,
+        80806,
+        80822,
+        80838,
+        80854,
+        132668,
+        289408124,
+        289408228,
+        289506138,
+        289506162
+      ]
+    },
+    {
+      "target": 28864,
+      "candidate_references": 25,
+      "sample_sources": [
+        23770,
+        23794,
+        23814,
+        23840,
+        23850,
+        24018,
+        36634,
+        38020,
+        38088,
+        38138,
+        39668,
+        39682
+      ]
+    },
+    {
+      "target": 18568,
+      "candidate_references": 24,
+      "sample_sources": [
+        52344,
+        52360,
+        53522,
+        53538,
+        145412,
+        148736,
+        149200,
+        149480,
+        149490,
+        289425424,
+        289425632,
+        289425686
+      ]
+    },
+    {
+      "target": 30856,
+      "candidate_references": 24,
+      "sample_sources": [
+        75928,
+        77330,
+        80528,
+        84824,
+        106898,
+        130372,
+        130960,
+        131458,
+        289418048,
+        289439472,
+        289447250,
+        289447282
+      ]
+    },
+    {
+      "target": 19592,
+      "candidate_references": 23,
+      "sample_sources": [
+        53954,
+        54240,
+        54570,
+        118052,
+        128320,
+        138038,
+        143276,
+        143632,
+        145402,
+        149836,
+        150170,
+        151450
+      ]
+    },
+    {
+      "target": 5256,
+      "candidate_references": 22,
+      "sample_sources": [
+        1092,
+        1584,
+        2420,
+        105444,
+        105780,
+        289407736,
+        289407832,
+        289407924,
+        289408788,
+        289408810,
+        289408884,
+        289408906
+      ]
+    },
+    {
+      "target": 29780,
+      "candidate_references": 22,
+      "sample_sources": [
+        2416,
+        24042,
+        45164,
+        46018,
+        63632,
+        63750,
+        63922,
+        80600,
+        100584,
+        112820,
+        116372,
+        136560
+      ]
+    },
+    {
+      "target": 3128,
+      "candidate_references": 20,
+      "sample_sources": [
+        6522,
+        10790,
+        11112,
+        60444,
+        61040,
+        103158,
+        104220,
+        289408106,
+        289409132,
+        289410308,
+        289438744,
+        289438760
+      ]
+    },
+    {
+      "target": 29832,
+      "candidate_references": 20,
+      "sample_sources": [
+        59600,
+        108186,
+        289418056,
+        289418124,
+        289433232,
+        289433250,
+        289433286,
+        289437690,
+        289437704,
+        289437718,
+        289447266,
+        289449772
+      ]
+    },
+    {
+      "target": 29696,
+      "candidate_references": 19,
+      "sample_sources": [
+        8882,
+        9144,
+        26374,
+        35368,
+        53784,
+        54386,
+        55364,
+        55926,
+        56676,
+        56904,
+        74076,
+        108314
+      ]
+    },
+    {
+      "target": 7304,
+      "candidate_references": 19,
+      "sample_sources": [
+        117524,
+        118532,
+        289416298,
+        289416386,
+        289416672,
+        289449932,
+        289469312,
+        289469328,
+        289496214,
+        289496226,
+        289496282,
+        289496294
+      ]
+    },
+    {
+      "target": 9216,
+      "candidate_references": 18,
+      "sample_sources": [
+        61944,
+        176132,
+        192850,
+        289419154,
+        289419192,
+        289419236,
+        289419274,
+        289419280,
+        289419318,
+        289419356,
+        289419362,
+        289419400
+      ]
+    },
+    {
+      "target": 4232,
+      "candidate_references": 17,
+      "sample_sources": [
+        1072,
+        1220,
+        1702,
+        81064,
+        289407656,
+        289407750,
+        289407868,
+        289408708,
+        289408802,
+        289408920,
+        289409888,
+        289410100
+      ]
+    },
+    {
+      "target": 6280,
+      "candidate_references": 17,
+      "sample_sources": [
+        1288,
+        1320,
+        1348,
+        1380,
+        1530,
+        1540,
+        1812,
+        1942,
+        2228,
+        2282,
+        2326,
+        118512
+      ]
+    },
+    {
+      "target": 30000,
+      "candidate_references": 17,
+      "sample_sources": [
+        11936,
+        12342,
+        34856,
+        54108,
+        61064,
+        88872,
+        164196,
+        164806,
+        187414,
+        289427348,
+        289442548,
+        289444240
+      ]
+    },
+    {
+      "target": 29984,
+      "candidate_references": 17,
+      "sample_sources": [
+        20530,
+        25410,
+        52936,
+        54712,
+        57074,
+        57248,
+        104674,
+        107180,
+        111316,
+        122236,
+        131848,
+        133608
+      ]
+    },
+    {
+      "target": 24660,
+      "candidate_references": 17,
+      "sample_sources": [
+        57002,
+        57176,
+        57350,
+        58626,
+        58650,
+        58892,
+        58908,
+        59136,
+        59160,
+        59202,
+        59226,
+        59328
+      ]
+    },
+    {
+      "target": 28672,
+      "candidate_references": 16,
+      "sample_sources": [
+        19878,
+        32582,
+        35466,
+        289409394,
+        289410934,
+        289413864,
+        289418284,
+        289444908,
+        289452714,
+        289491208,
+        289497124,
+        289501176
+      ]
+    }
+  ],
+  "compatibility_warning": "The public corpus is X1622. X1643 labels are hypotheses; XC4500 results are compatibility statistics only."
+}
+type1@0x00003040 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x00003042 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x00003044 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x00003046 5880       x1622-16-exact-label: LS0.pop{dw} retreg
+type1@0x00003048 5820       x1622-16-exact-label: LS0.pop{dw} g0
+type1@0x0000304a 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x0000304c 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x0000304e 03e8       x1622-16-exact-label: SC.cmps{lt} r0,#0x7,prs1
+type1@0x00003050 43ff       x1622-16-exact-label: LS0.ld{dw} (r7)+s0,a7l
+type1@0x00003052 d794 3801  x1622-32-zero-low8-hint: SC.subs r0,#0x0E,r0 low8=0x01 UNKNOWN vliw_next=1
+type1@0x00003054 3801       x1622-16-exact-label: undef 0x3801
+type1@0x00003056 ec80 d7b5  x1622-32-zero-low8-hint: B.S.cmp{neq} a0,#0x30,pra0i1,&pra2 low8=0xb5 UNKNOWN vliw_next=1
+type1@0x00003058 d7b5 5a20  x1622-32-zero-low8-hint: SC.mov #0xAD0,r0 low8=0x20 UNKNOWN vliw_next=1
+type1@0x0000305a 5a20       x1622-16-exact-label: LS0.push{dw} g0
+type1@0x0000305c 5b00       x1622-16-exact-label: LS0.push{dw} retreg
+type1@0x0000305e 3c1f       x1622-16-exact-label: SQ.ret
+type1@0x00003060 5aa0       x1622-16-exact-label: LS0.push{dw} a8
+type1@0x00003062 363c       x1622-16-exact-label: SQ.brr{ds4} 0x0E,?prg0
+type1@0x00003064 5001       x1622-16-exact-label: LS0.ld{dw} (r0),r0
+type1@0x00003066 411f       x1622-16-exact-label: LS0.ld{dw} (r1)-,a3l
+type1@0x00003068 d790 3957  x1622-32-zero-low8-hint: SC.adds r0,#0x0E,g0 low8=0x57 UNKNOWN vliw_next=1
+type1@0x0000306a 3957       x1622-16-exact-label: undef 0x3957
+type1@0x0000306c 14d0       x1622-16-exact-label: A.S.sub a0,#0x0D,a0
+type1@0x0000306e c9d7 c2f1  x1622-32-zero-low8-hint: A.M0.cmp{dw,u,eq} a0,#-0x10,pra2 low8=0xf1 UNKNOWN vliw_next=1
+type1@0x00003070 c2f1 cdff  x1622-32-zero-low8-hint: undef 0x82F1CD00 low8=0xff UNKNOWN vliw_next=1
+type1@0x00003072 cdff 3ca0  x1622-32-zero-low8-hint: undef 0x8DFF3C00 low8=0xa0 UNKNOWN vliw_next=1
+type1@0x00003074 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x00003076 0403       x1622-16-exact-label: SC.cmps{eq} r3,#-0x8,prs0
+type1@0x00003078 8793 1510  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)-,a5l low8=0x10 UNKNOWN
+type1@0x0000307a 1510       x1622-16-exact-label: A.S.copy a0,a1
+type1@0x0000307c 5e13       x1622-16-exact-label: LS0.pushd{2dw} r4,r5
+type1@0x0000307e 1581       x1622-16-exact-label: A.S.copy a1,a8
+type1@0x00003080 d7b4 0f22  x1622-32-zero-low8-hint: SC.mov #0x78,r0 low8=0x22 UNKNOWN vliw_next=1
+type1@0x00003082 0f22       x1622-16-exact-label: SC.mov a2,r2
+type1@0x00003084 39ff       x1622-16-exact-label: undef 0x39FF
+type1@0x00003086 d5f8 c9d7  x1622-32-zero-low8-hint: undef 0x95F8C900 low8=0xd7 UNKNOWN vliw_next=1
+type1@0x00003088 c9d7 380c  x1622-32-zero-low8-hint: A.M0.cmp{dw,u,lt} a0,#-0x40,pra0i2 low8=0x0c UNKNOWN vliw_next=1
+type1@0x0000308a 380c       x1622-16-exact-label: undef 0x380C
+type1@0x0000308c d203 d7b4  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x0E,d5l,?prs2 low8=0xb4 UNKNOWN vliw_next=1
+type1@0x0000308e d7b4 d7b5  x1622-32-zero-low8-hint: SC.mov #0x6B8,r0 low8=0xb5 UNKNOWN vliw_next=1
+type1@0x00003090 d7b5 0023  x1622-32-zero-low8-hint: SC.mov #0x800,r0 low8=0x23 UNKNOWN vliw_next=1
+type1@0x00003092 0023       x1622-16-exact-label: SC.cmps{neq} r3,#0x0,prs0
+type1@0x00003094 8793 3ca0  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0),a15l low8=0xa0 UNKNOWN
+type1@0x00003096 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x00003098 0862       x1622-16-exact-label: SC.subs r4,r2,r4
+type1@0x0000309a 97c9 380c  x1622-32-zero-low8-hint: SC.adds{<<1} r0,r0,g6 low8=0x0c UNKNOWN
+type1@0x0000309c 380c       x1622-16-exact-label: undef 0x380C
+type1@0x0000309e a284 0f10  x1622-32-zero-low8-hint: LS1.st{b} r3h,(r0)+#0x16,?prs2 low8=0x10 UNKNOWN
+type1@0x000030a0 0f10       x1622-16-exact-label: SC.mov a0,r1
+type1@0x000030a2 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x000030a4 364d       x1622-16-exact-label: SQ.brr{ds4} 0x12,?prg1
+type1@0x000030a6 3804       x1622-16-exact-label: undef 0x3804
+type1@0x000030a8 60c0       x1622-16-exact-label: M0.cmp{dw,eq} a0,a12,pra0
+type1@0x000030aa c9dc 3801  x1622-32-zero-low8-hint: A.M0.mpy{uu} a0h,#0x0,a8 low8=0x01 UNKNOWN vliw_next=1
+type1@0x000030ac 3801       x1622-16-exact-label: undef 0x3801
+type1@0x000030ae ec85 b49f  x1622-32-zero-low8-hint: B.S.cmp{dw,lt} a0,#-0x20,prg0,&pra2 low8=0x9f UNKNOWN vliw_next=1
+type1@0x000030b0 b49f db63  x1622-32-zero-low8-hint: SC.shifts{lg} r0,s0,s2,?prs1 low8=0x63 UNKNOWN
+type1@0x000030b2 db63 2043  x1622-32-zero-low8-hint: SQ.call{t} 0xC80,?pra0 low8=0x43 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'displacement': None, 'target': 3200, 'relative': False, 'actual_encoding_low8': 67, 'complete_target_known': True, 'predicate_complete': False}
+type1@0x000030b4 2043       x1622-16-exact-label: A.L.copy a3,a4
+type1@0x000030b6 871f 5c48  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#-0x8,b7l low8=0x48 UNKNOWN
+type1@0x000030b8 5c48       x1622-16-exact-label: LS0.modr (r4)+#0x8
+type1@0x000030ba 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x000030bc 0821       x1622-16-exact-label: SC.adds r4,r1,r4
+type1@0x000030be 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x000030c0 8793 0143  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)-,a0l low8=0x43 UNKNOWN
+type1@0x000030c2 0143       x1622-16-exact-label: SC.cmps{gt} r3,#0x2,prs0
+type1@0x000030c4 871f 5c46  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#-0x8,b7l low8=0x46 UNKNOWN
+type1@0x000030c6 5c46       x1622-16-exact-label: LS0.modr (r4)+#0x6
+type1@0x000030c8 2844       x1622-16-exact-label: A.L.and a4,a4,a4
+type1@0x000030ca d790 3008  x1622-32-zero-low8-hint: SC.adds r0,#0x0C,r0 low8=0x08 UNKNOWN vliw_next=1
+type1@0x000030cc 3008       x1622-16-exact-label: SQ.brr 0x2,?prs0
+type1@0x000030ce 9794 3056  x1622-32-zero-low8-hint: SC.subs r0,#0x0C,r0 low8=0x56 UNKNOWN
+type1@0x000030d0 3056       x1622-16-exact-label: SQ.brr 0x14,?prg2
+type1@0x000030d2 8003 89ef  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x0A,c2l,?prs0 low8=0xef UNKNOWN
+type1@0x000030d4 89ef d108  x1622-32-zero-low8-hint: A.M0.cmp{dw,u,le} a0,a0,pra1 low8=0x08 UNKNOWN
+type1@0x000030d6 d108 8bef  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#-0x1A,c2h,?prs1 low8=0xef UNKNOWN vliw_next=1
+type1@0x000030d8 8bef 9608  x1622-32-zero-low8-hint: A.M1.cmp{dw,u,neq} a0,a0,prg2 low8=0x08 UNKNOWN
+type1@0x000030da 9608 c9ef  x1622-32-zero-low8-hint: SC.xors r0,#0x32,g0,?prg0 low8=0xef UNKNOWN
+type1@0x000030dc c9ef 0c23  x1622-32-zero-low8-hint: A.M0.cmp{dw,eq} a0,a0,pra2i3 low8=0x23 UNKNOWN vliw_next=1
+type1@0x000030de 0c23       x1622-16-exact-label: SC.shifts{ar} r3,#0x4,r3
+type1@0x000030e0 9aa0 0346  x1622-32-zero-low8-hint: SQ.brr{t} 0x0C,?pra0 low8=0x46 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'displacement': 12, 'target': 12524, 'relative': True, 'actual_encoding_low8': 70, 'complete_target_known': True, 'predicate_complete': False}
+type1@0x000030e2 0346       x1622-16-exact-label: SC.cmps{gt} r6,#0x6,prs0
+type1@0x000030e4 875c dd9f  x1622-32-zero-low8-hint: LS0.ld{b,u} (g0+#-0x30),d7h low8=0x9f UNKNOWN
+type1@0x000030e6 dd9f db63  x1622-32-zero-low8-hint: SQ.trap low8=0x63 UNKNOWN vliw_next=1
+type1@0x000030e8 db63 4c21  x1622-32-zero-low8-hint: SQ.call{t} 0xD30,?pra0 low8=0x21 UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.call{t}', 'displacement': None, 'target': 3376, 'relative': False, 'actual_encoding_low8': 33, 'complete_target_known': True, 'predicate_complete': False}
+type1@0x000030ea 4c21       x1622-16-exact-label: LS0.st{w} a8l,(r2)
+type1@0x000030ec 0180       x1622-16-exact-label: SC.cmps{eq} r0,#0x3,prs0
+type1@0x000030ee 9a80 8204  x1622-32-zero-low8-hint: SQ.brr{nt} 0x208,?pra0 low8=0x04 UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'displacement': 520, 'target': 13046, 'relative': True, 'actual_encoding_low8': 4, 'complete_target_known': True, 'predicate_complete': False}
+type1@0x000030f0 8204 89ef  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x12,c2h,?prs2 low8=0xef UNKNOWN
+type1@0x000030f2 89ef 3ca0  x1622-32-zero-low8-hint: A.M0.cmp{dw,lt} a0,a0,pra2i3 low8=0xa0 UNKNOWN
+type1@0x000030f4 3ca0       x1622-16-exact-label: SQ.nop
+type1@0x000030f6 1023       x1622-16-exact-label: A.S.add a3,a2,a3
+type1@0x000030f8 8793 08c1  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0),a2l low8=0xc1 UNKNOWN
+type1@0x000030fa 08c1       x1622-16-exact-label: SC.xors r0,r1,r0
+type1@0x000030fc da80 199f  x1622-32-zero-low8-hint: SQ.brr{nt} 0x64,?pra0 low8=0x9f UNKNOWN vliw_next=1
+  partial-branch={'family': 'SQ.brr{nt}', 'displacement': 100, 'target': 12640, 'relative': True, 'actual_encoding_low8': 159, 'complete_target_known': True, 'predicate_complete': False}
+type1@0x000030fe 199f       x1622-16-exact-label: undef 0x199F

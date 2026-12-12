@@ -1,0 +1,42 @@
+{
+  "product": "e3t_zv902",
+  "build": "38460",
+  "process_uid": 2000,
+  "scope": "final standalone app and shared callbacks. Only executables and noncamera text calibration copied; no radio IO or video transfer.",
+  "sha256": {
+    "vistarx": "5473157e02b6d6473c7a64840142f5df772d121bcead264ad563e1339481a6bd",
+    "check": "10bb9d45abbed227c339e4783afbe895f838958ad21e9b813df3a589ed923370",
+    "cal.g3rx": "382bd367619516c97edaa4cb23cd2a1494b344fa3fd97470911c507440222e39"
+  },
+  "calibration": [
+    {
+      "event": "verified_transport",
+      "source": "file_replay",
+      "sample": 0,
+      "mcs": 22,
+      "rv": 0,
+      "bytes": 4347,
+      "blocks": 6,
+      "block_mask": 63,
+      "crc24a": true,
+      "payload_crc32": "0efb2cbb",
+      "first_identical_sample": 0
+    },
+    {
+      "event": "replay_complete",
+      "grants": 1,
+      "verified_transports": 1,
+      "distinct_payloads": 1,
+      "complete_records": 0,
+      "clear_frames": 0,
+      "media_source": "no_trusted_clear_provider"
+    }
+  ],
+  "api": "PASS: per-span receiver decoder",
+  "live": {
+    "receiver": "VistaRX",
+    "mode": "live",
+    "status": "no_internal_source",
+    "clear_frames": 0
+  }
+}

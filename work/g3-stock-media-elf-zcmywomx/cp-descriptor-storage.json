@@ -1,0 +1,11 @@
+{
+  "cp_sha256": "9ce64693bebd63d59e0294cb87279cbe533d6702c543c78302559974f3fd2e9e",
+  "ipc_sha256": "48062f16d7ca416c9c3b3364d9da5955ee8f2d73bf8b133e7de474281f4b57e5",
+  "scope": "CP instructions; private allocator and peer control fixtures",
+  "queue_0_cp_control_bytes": 44,
+  "queue_0_cp_ring_bytes": 4096,
+  "queue_4_5_without_peer": "open returned null",
+  "queue_4_5_with_peer": "attach without CP ring allocation",
+  "referenced_payload_allocator_identified": false,
+  "ap_consumer_identified": false
+}

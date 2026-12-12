@@ -1,0 +1,102 @@
+{
+  "za530_pro": {
+    "ap.img": {
+      "sha256": "58b074006d34cfe9f5a0d86f7972df9c4f6783adee333b2c9172d6f61011cea6",
+      "plain_checksum": "0xbc2e9631",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 316716
+        }
+      ]
+    },
+    "cp.img": {
+      "sha256": "2b223dfd407beda9a4139cb07e8621373d51950c5ecea242f018911cb97e9e0b",
+      "plain_checksum": "0xfec70f3c",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 451728
+        },
+        {
+          "id": "CP2",
+          "bytes": 56900
+        }
+      ]
+    }
+  },
+  "za530_lite": {
+    "ap.img": {
+      "sha256": "499e998e3620daefbdb1c959192eb1c5103f4ca58f117e70f4284d8ef96ba1d6",
+      "plain_checksum": "0xc529992d",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 316716
+        }
+      ]
+    },
+    "cp.img": {
+      "sha256": "a51b5095dea68ff9bb134d8a94a90c4e4a351e928c9dec9681082dfc05834f83",
+      "plain_checksum": "0x0eaee08c",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 451740
+        },
+        {
+          "id": "CP2",
+          "bytes": 56924
+        }
+      ]
+    }
+  },
+  "wm1695": {
+    "ap.img": {
+      "sha256": "10d395df5e0abeb1d48ef6f00fb8f848e3241cf60f4cda7caca69d060e5a9efd",
+      "plain_checksum": "0x18dff98b",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 308980
+        }
+      ]
+    },
+    "cp.img": {
+      "sha256": "8c77e6cf3b7eda02c4cfb5c90afb6bf6af042f1e4facf7fa4bb2363e9d415386",
+      "plain_checksum": "0x6569aa92",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 428008
+        },
+        {
+          "id": "CP2",
+          "bytes": 1684
+        }
+      ]
+    }
+  },
+  "wa520": {
+    "ap.img": {
+      "sha256": "385aea2e021629d46bdeb166c3f46ec3063b3503676e9e2a7f9085db78a0dbad",
+      "plain_checksum": "0x97e878ca",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 265164
+        }
+      ]
+    },
+    "cp.img": {
+      "sha256": "25af2c8a828a48b20520ce50d3db74166dc9c0f6cd2ac51752da87bf67a13235",
+      "plain_checksum": "0x0a0859af",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "bytes": 441720
+        }
+      ]
+    }
+  }
+}

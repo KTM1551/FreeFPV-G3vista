@@ -1,0 +1,1235 @@
+# Copyright (C) 2012 The Android Open Source Project
+#
+# IMPORTANT: Do not create world writable files or directories.
+# This is a common source of Android security bugs.
+#
+
+on early-init
+    chmod 666 /dev/binder
+    chmod 666 /dev/vndbinder
+    chmod 666 /dev/hwbinder
+    chmod 666 /dev/ashmem
+# set up the global environment
+on init
+    export ANDROID_BOOTLOGO 1
+    export ANDROID_ROOT /system
+    export ANDROID_ASSETS /system/app
+    export ANDROID_DATA /data
+    export ANDROID_STORAGE /storage
+    export EXTERNAL_STORAGE /sdcard
+    export ASEC_MOUNTPOINT /mnt/asec
+    export BOOTCLASSPATH 
+    export SYSTEMSERVERCLASSPATH 
+    
+    
+# Copyright (C) 2012 The Android Open Source Project
+#
+# IMPORTANT: Do not create world writable files or directories.
+# This is a common source of Android security bugs.
+#
+
+import /init.environ.rc
+
+on early-init
+    # Enable omc
+    write /sys/bus/platform/drivers/omc-v1/f8046000.omc/start 1
+    write /sys/bus/platform/drivers/omc-v1/f8046000.omc/time_interval 100
+    write /dev/kmsg "<3>enable omc"
+
+    # Set init and its forked children's oom_adj.
+    write /proc/1/oom_score_adj -1000
+
+    # Mount cgroup mount point for cpu accounting
+    mount cgroup none /acct nodev noexec nosuid cpuacct
+    mkdir /acct/uid
+
+    # Allow up to 32K FDs per process
+    setrlimit nofile 32768 32768
+
+    # set coredump size to unlimited
+    setrlimit 4 -1 -1
+
+    # root memory control cgroup, used by lmkd
+    mkdir /dev/memcg 0700 root system
+    mount cgroup none /dev/memcg nodev noexec nosuid memory
+    # app mem cgroups, used by activity manager, lmkd and zygote
+    mkdir /dev/memcg/apps/ 0755 system system
+    # cgroup for system_server and surfaceflinger
+    mkdir /dev/memcg/system 0550 system system
+    # create softlink before any camera service
+    symlink /sys/devices/platform/soc/soc:cam_clk_domain/camfreq /dev/camfreq
+
+    # Wait for some partitions(data blackbox) to mount first
+    wait /dev/.pre_mount_early_done
+    restorecon_recursive /blackbox
+    restorecon_recursive /data
+    mkdir /tmp
+    mount tmpfs tmpfs /tmp size=32M
+
+    # start logd
+    write /proc/sys/net/unix/max_dgram_qlen 600
+    start logd
+
+on early-init-normal
+    trigger early-init-boot
+
+on init
+    sysclktz 0
+
+    # Backward compatibility.
+    symlink /sys/kernel/debug /d
+
+    restorecon_recursive /mnt
+
+    mount configfs none /config nodev noexec nosuid
+
+    mkdir /mnt/media_rw 0750 root media_rw
+
+    # Storage views to support runtime permissions
+    mkdir /mnt/runtime 0700 root root
+    mkdir /mnt/runtime/default 0755 root root
+    mkdir /mnt/runtime/default/self 0755 root root
+    mkdir /mnt/runtime/read 0755 root root
+    mkdir /mnt/runtime/read/self 0755 root root
+    mkdir /mnt/runtime/write 0755 root root
+    mkdir /mnt/runtime/write/self 0755 root root
+
+    mkdir /blackbox
+    mkdir /cache
+    mkdir /factory_data
+    mkdir /cali
+
+    write /proc/sys/kernel/panic_on_oops 1
+    write /proc/cpu/alignment 4
+
+    # scheduler tunables
+    # Disable auto-scaling of scheduler tunables with hotplug. The tunables
+    # will vary across devices in unpredictable ways if allowed to scale with
+    # cpu cores.
+    write /proc/sys/kernel/sched_tunable_scaling 0
+    write /proc/sys/kernel/sched_latency_ns 10000000
+    write /proc/sys/kernel/sched_wakeup_granularity_ns 2000000
+
+    write /proc/sys/kernel/randomize_va_space 2
+    write /proc/sys/vm/mmap_min_addr 32768
+    write /proc/sys/net/ipv4/ping_group_range "0 2147483647"
+    write /proc/sys/net/unix/max_dgram_qlen 600
+    write /proc/sys/kernel/sched_rt_runtime_us 950000
+    write /proc/sys/kernel/sched_rt_period_us 1000000
+
+    # Assign reasonable ceiling values for socket rcv/snd buffers.
+    # These should almost always be overridden by the target per the
+    # the corresponding technology maximums.
+    write /proc/sys/net/core/rmem_max  262144
+    write /proc/sys/net/core/wmem_max  262144
+
+    # reflect fwmark from incoming packets onto generated replies
+    write /proc/sys/net/ipv4/fwmark_reflect 1
+
+    # set fwmark on accepted sockets
+    write /proc/sys/net/ipv4/tcp_fwmark_accept 1
+
+    # disable icmp redirects
+    write /proc/sys/net/ipv4/conf/all/accept_redirects 0
+
+    # /proc/net/fib_trie leaks interface IP addresses
+    chmod 0400 /proc/net/fib_trie
+
+    # Create cgroup mount points for process groups
+    mkdir /dev/cpuctl
+    mount cgroup none /dev/cpuctl nodev noexec nosuid cpu
+    chown system system /dev/cpuctl
+    chown system system /dev/cpuctl/tasks
+    chmod 0666 /dev/cpuctl/tasks
+    write /dev/cpuctl/cpu.rt_period_us 1000000
+    write /dev/cpuctl/cpu.rt_runtime_us 950000
+
+    # sets up initial cpusets for ActivityManager
+    mkdir /dev/cpuset
+    mount cpuset none /dev/cpuset nodev noexec nosuid
+
+    # this ensures that the cpusets are present and usable, but the device's
+    # init.rc must actually set the correct cpus
+    mkdir /dev/cpuset/foreground
+    copy /dev/cpuset/cpus /dev/cpuset/foreground/cpus
+    copy /dev/cpuset/mems /dev/cpuset/foreground/mems
+    mkdir /dev/cpuset/background
+    copy /dev/cpuset/cpus /dev/cpuset/background/cpus
+    copy /dev/cpuset/mems /dev/cpuset/background/mems
+
+    # system-background is for system tasks that should only run on
+    # little cores, not on bigs
+    # to be used only by init, so don't change system-bg permissions
+    mkdir /dev/cpuset/system-background
+    copy /dev/cpuset/cpus /dev/cpuset/system-background/cpus
+    copy /dev/cpuset/mems /dev/cpuset/system-background/mems
+
+    # restricted is for system tasks that are being throttled
+    # due to screen off.
+    mkdir /dev/cpuset/restricted
+    copy /dev/cpuset/cpus /dev/cpuset/restricted/cpus
+    copy /dev/cpuset/mems /dev/cpuset/restricted/mems
+
+    mkdir /dev/cpuset/top-app
+    copy /dev/cpuset/cpus /dev/cpuset/top-app/cpus
+    copy /dev/cpuset/mems /dev/cpuset/top-app/mems
+
+    # change permissions for all cpusets we'll touch at runtime
+    chown system system /dev/cpuset
+    chown system system /dev/cpuset/foreground
+    chown system system /dev/cpuset/background
+    chown system system /dev/cpuset/system-background
+    chown system system /dev/cpuset/top-app
+    chown system system /dev/cpuset/restricted
+    chown system system /dev/cpuset/tasks
+    chown system system /dev/cpuset/foreground/tasks
+    chown system system /dev/cpuset/background/tasks
+    chown system system /dev/cpuset/system-background/tasks
+    chown system system /dev/cpuset/top-app/tasks
+    chown system system /dev/cpuset/restricted/tasks
+
+    # set system-background to 0775 so SurfaceFlinger can touch it
+    chmod 0775 /dev/cpuset/system-background
+
+    chmod 0664 /dev/cpuset/foreground/tasks
+    chmod 0664 /dev/cpuset/background/tasks
+    chmod 0664 /dev/cpuset/system-background/tasks
+    chmod 0664 /dev/cpuset/top-app/tasks
+    chmod 0664 /dev/cpuset/restricted/tasks
+    chmod 0664 /dev/cpuset/tasks
+
+    mkdir /dev/cg2_bpf
+    mount cgroup2 cg2_bpf /dev/cg2_bpf nodev noexec nosuid
+    chown root root /dev/cg2_bpf
+    chmod 0600 /dev/cg2_bpf
+
+    # Create location for fs_mgr to store abbreviated output from filesystem
+    # checker programs.
+    mkdir /dev/fscklogs 0770 root system
+
+    # pstore/ramoops previous console log
+    mount pstore pstore /sys/fs/pstore nodev noexec nosuid
+    chown system log /sys/fs/pstore/console-ramoops
+    chmod 0440 /sys/fs/pstore/console-ramoops
+    chown system log /sys/fs/pstore/console-ramoops-0
+    chmod 0440 /sys/fs/pstore/console-ramoops-0
+    chown system log /sys/fs/pstore/pmsg-ramoops-0
+    chmod 0440 /sys/fs/pstore/pmsg-ramoops-0
+
+    # Linux's execveat() syscall may construct paths containing /dev/fd
+    # expecting it to point to /proc/self/fd
+    symlink /proc/self/fd /dev/fd
+
+    export DOWNLOAD_CACHE /data/cache
+
+    # set RLIMIT_NICE to allow priorities from 19 to -20
+    setrlimit nice 40 40
+
+# Healthd can trigger a full boot from charger mode by signaling this
+# property when the power button is held.
+on property:sys.boot_from_charger_mode=1
+    class_stop charger
+    trigger late-init
+
+on load_persist_props_action
+    load_persist_props
+    start logd
+    start logd-reinit
+
+# Indicate to fw loaders that the relevant mounts are up.
+on firmware_mounts_complete
+    rm /dev/.booting
+
+# Mount filesystems and start core system services.
+on late-init
+    trigger early-fs
+
+    # Mount fstab in init.{$device}.rc by mount_all command. Optional parameter
+    # '--early' can be specified to skip entries with 'latemount'.
+    # /system and /vendor must be mounted by the end of the fs stage,
+    # while /data is optional.
+    trigger fs
+    trigger post-fs
+
+    # Mount fstab in init.{$device}.rc by mount_all with '--late' parameter
+    # to only mount entries with 'latemount'. This is needed if '--early' is
+    # specified in the previous mount_all command on the fs stage.
+    # With /system mounted and properties form /system + /factory available,
+    # some services can be started.
+    trigger late-fs
+
+    # Now we can mount /data. File encryption requires keymaster to decrypt
+    # /data, which in turn can only be loaded when system properties are present.
+    trigger post-fs-data
+
+    # Load persist properties and override properties (if enabled) from /data.
+    trigger load_persist_props_action
+
+    # Remove a file to wake up anything waiting for firmware.
+    trigger firmware_mounts_complete
+
+    trigger early-boot
+    trigger boot
+
+on post-fs
+    # Load properties from
+    #     /system/build.prop,
+    #     /odm/build.prop,
+    #     /vendor/build.prop and
+    #     /factory/factory.prop
+    load_system_props
+
+    # Link /vendor to /system/vendor for devices without a vendor partition.
+    symlink /system/vendor /vendor
+    symlink /system/bin /bin
+    symlink /system/etc /etc
+    symlink /system/xbin/busybox /sbin/busybox
+    symlink /system/bin/unrd /sbin/unrd
+    symlink /system/xbin/mmc_utils /sbin/mmc_utils
+    symlink /system/xbin/dji_update_engine /sbin/dji_update_engine
+
+    # start essential services
+    start logd
+    start servicemanager
+
+    # Once everything is setup, no need to modify /.
+    # The bind+ro combination avoids modifying any other mount flags.
+    mount rootfs rootfs / remount bind ro
+    # Mount shared so changes propagate into child namespaces
+    mount rootfs rootfs / shared rec
+    # Mount default storage into root namespace
+
+    # Make sure /sys/kernel/debug (if present) is labeled properly
+    # Note that tracefs may be mounted under debug, so we need to cross filesystems
+    restorecon --recursive --cross-filesystems /sys/kernel/debug
+
+    # We chown/chmod /cache again so because mount is run as root + defaults
+    chown system cache /cache
+    chmod 0770 /cache
+
+    # We restorecon /cache in case the cache partition has been reset.
+    restorecon_recursive /cache
+
+    #change permissions on vmallocinfo so we can grab it from bugreports
+    chown root log /proc/vmallocinfo
+    chmod 0440 /proc/vmallocinfo
+
+    chown root log /proc/slabinfo
+    chmod 0440 /proc/slabinfo
+
+    #change permissions on kmsg & sysrq-trigger so bugreports can grab kthread stacks
+    chown root system /proc/kmsg
+    chmod 0440 /proc/kmsg
+    chown root system /proc/sysrq-trigger
+    chmod 0220 /proc/sysrq-trigger
+
+    # make the selinux kernel policy world-readable
+    chmod 0444 /sys/fs/selinux/policy
+
+on late-fs
+    # Ensure that tracefs has the correct permissions.
+    # This does not work correctly if it is called in post-fs.
+    chmod 0755 /sys/kernel/debug/tracing
+
+on post-fs-data
+    # We chown/chmod /data again so because mount is run as root + defaults
+    chown system system /data
+    chmod 0771 /data
+    # We restorecon /data in case the userdata partition has been reset.
+    restorecon /data
+
+    # Make sure we have the device encryption key.
+    start vold
+    installkey /data
+
+    # create basic filesystem structure
+    mkdir /data/misc 01771 system misc
+
+    mkdir /data/tombstones 0771 system system
+
+    ## create the A/B OTA directory, so as to enforce our permissions
+    mkdir /data/ota 0771 root root
+    mkdir /data/anr 0775 system system
+    # Set SELinux security contexts on upgrade or policy update.
+    restorecon --recursive --skip-ce /data
+
+    ## UMW2652 GNSS support
+    mkdir /data/vendor/ 0777 system system
+    mkdir /data/vendor/gnss/ 0777 system system
+    mkdir /data/vendor/gnss/bin/ 0777 system system
+    mkdir /data/vendor/gnss/supl/ 0777 system system
+    mkdir /data/vendor/gnss/config/ 0777 system system
+    mkdir /data/vendor/gnss/lte/ 0777 system system
+    chown system system /data/vendor/gnss/bin/gnssmodem.bin
+    chown system system /data/vendor/gnss/config/config.xml
+    chown system system /data/vendor/gnss/supl/supl.xml
+    chown system system /data/vendor/gnss/supl/spirentroot.cer
+    chown system system /data/vendor/gnss/lte/ext.eph
+    chown system system /data/vendor/gnss/lte/jpleph.405
+    chown system system /data/vendor/gnss/lte/raw.obs
+    chown system system /data/vendor/gnss/gnss.log
+    chown system system /data/vendor/gnss/nmea.log
+    chown system system /mnt/vendor/tsx.dat
+    chown system system /mnt/vendor/txdata.txt
+    chown system system /data/vendor/gnss/FlashCfg.cg
+    chmod 666 /data/vendor/gnss/bin/gnssmodem.bin
+    chmod 666 /data/vendor/gnss/config/config.xml
+    chmod 660 /data/vendor/gnss/supl/supl.xml
+    chmod 660 /data/vendor/gnss/supl/spirentroot.cer
+    chmod 666 /data/vendor/gnss/lte/ext.eph
+    chmod 666 /data/vendor/gnss/lte/jpleph.405
+    chmod 660 /data/vendor/gnss/lte/raw.obs
+    chmod 666 /data/vendor/gnss/gnss.log
+    chmod 666 /data/vendor/gnss/nmea.log
+    chown system system /mnt/vendor/tsx.dat
+    chown system system /mnt/vendor/txdata.txt
+    chmod 666 /data/vendor/gnss/FlashCfg.cg
+    rm /data/vendor/gnss/config/config.xml
+    rm /data/vendor/gnss/gnss.log
+    ## UMW2652 GNSS-WIFI debug files clear
+    rm -r /blackbox/system/files_monitor
+
+    start console
+
+on boot
+    ## UMW2652 GNSS support
+    chown system system /sys/class/misc/gnss_common_ctl/gnss_power_enable
+    chown system system /sys/class/misc/gnss_common_ctl/gnss_dump
+    chown system system /sys/class/misc/gnss_common_ctl/gnss_subsys
+    chown system system /dev/gnss_pmnotify_ctl
+    chmod  220 /sys/class/misc/gnss_common_ctl/gnss_power_enable
+    chmod 660 /sys/class/misc/gnss_common_ctl/gnss_dump
+    chmod 660 /sys/class/misc/gnss_common_ctl/gnss_subsys
+    chmod 660  /dev/gnss_pmnotify_ctl
+
+    # basic network init
+    ifup lo
+    hostname localhost
+    domainname localdomain
+
+    # IPsec SA default expiration length
+    write /proc/sys/net/core/xfrm_acq_expires 3600
+
+    # Memory management.  Basic kernel parameters, and allow the high
+    # level system server to be able to adjust the kernel OOM driver
+    # parameters to match how it is managing things.
+    write /proc/sys/vm/overcommit_memory 1
+    chown root system /sys/module/lowmemorykiller/parameters/adj
+    chmod 0664 /sys/module/lowmemorykiller/parameters/adj
+    chown root system /sys/module/lowmemorykiller/parameters/minfree
+    chmod 0664 /sys/module/lowmemorykiller/parameters/minfree
+
+    # Tweak background writeout
+    write /proc/sys/vm/dirty_expire_centisecs 500
+    write /proc/sys/vm/dirty_writeback_centisecs 500
+    write /proc/sys/vm/dirty_background_ratio 5
+
+    # Permissions for System Server and daemons.
+    chown system system /sys/power/autosleep
+    chown system system /sys/power/state
+    chown system system /sys/power/wakeup_count
+    chown radio wakelock /sys/power/wake_lock
+    chown radio wakelock /sys/power/wake_unlock
+    chmod 0660 /sys/power/state
+    chmod 0660 /sys/power/wake_lock
+    chmod 0660 /sys/power/wake_unlock
+
+    # Start standard binderized HAL daemons
+    class_start hal
+
+    class_start core
+
+    trigger init_usb1
+    trigger init_usb2
+
+    start netd
+    start start_dji_system
+
+on nonencrypted
+    class_start main
+    class_start late_start
+
+on property:sys.init_log_level=*
+    loglevel ${sys.init_log_level}
+
+on charger
+    class_start charger
+
+on property:vold.decrypt=trigger_reset_main
+    class_reset main
+
+on property:vold.decrypt=trigger_load_persist_props
+    load_persist_props
+    start logd
+    start logd-reinit
+
+on property:vold.decrypt=trigger_post_fs_data
+    trigger post-fs-data
+    trigger zygote-start
+
+on property:vold.decrypt=trigger_restart_min_framework
+    # A/B update verifier that marks a successful boot.
+    exec_start update_verifier
+    class_start main
+
+on property:vold.decrypt=trigger_shutdown_framework
+    class_reset late_start
+    class_reset main
+
+on property:sys.sysctl.extra_free_kbytes=*
+    write /proc/sys/vm/extra_free_kbytes ${sys.sysctl.extra_free_kbytes}
+
+# "tcp_default_init_rwnd" Is too long!
+on property:sys.sysctl.tcp_def_init_rwnd=*
+    write /proc/sys/net/ipv4/tcp_default_init_rwnd ${sys.sysctl.tcp_def_init_rwnd}
+
+on property:security.perf_harden=0
+    write /proc/sys/kernel/perf_event_paranoid 1
+
+on mountprop
+    mount_all /vendor/etc/fstab.${ro.hardware} --late
+    setprop mount.factory_data 1
+    setprop mount.cali 1
+    setprop mount.cache 1
+    setprop mount.blackbox 1
+
+on property:dji.dsp_service=1
+    start dji_dsp
+
+on property:dji.dsp_service=0
+    stop dji_dsp
+
+on property:dji.nn_service=1
+    start dji_nn_server
+on property:dji.nn_service=0
+    stop dji_nn_server
+
+on property:dji.wlm_service=1
+    start dji_wlm
+
+on property:dji.wlm_service=0
+    stop dji_wlm
+
+on property:dji.lte_service=1
+    start dji_lte
+
+on property:dji.lte_service=0
+    stop  dji_lte
+
+on property:dji.gfsk_agent_service=1
+    start dji_gfsk_agent
+
+on property:dji.gfsk_agent_service=0
+    stop dji_gfsk_agent
+
+service dji_network /system/bin/dji_network
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+on property:dji.network_service=1
+    start dji_network
+
+on property:dji.network_service=0
+    stop dji_network
+
+service dji_sw_uav /system/bin/dji_sw_uav
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+on property:dji.sw_uav_service=1
+    start dji_sw_uav
+
+on property:dji.sw_uav_service=0
+    stop dji_sw_uav
+
+## Daemon processes to be run by init.
+##
+service netd /system/bin/netd
+    user root
+    socket netd stream 0660 root system
+    socket dnsproxyd stream 0660 root inet
+    socket mdns stream 0660 root system
+    socket fwmarkd stream 0660 root system
+
+service console /system/bin/sh
+    class core
+    console
+    disabled
+    user root
+    group root log readproc
+    seclabel u:r:shell:s0
+    setenv HOSTNAME e3t_zv902
+
+service dji_dsp /system/bin/ss_dsp_manager
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+service dji_nn_server /system/bin/dji_nn_server
+    disabled
+    user root
+
+service dji_wlm /system/bin/dji_wlm
+    disabled
+    user root
+
+service dji_lte /system/bin/dji_lte
+    disabled
+    user root
+
+service dji_gfsk_agent /system/bin/dji_gfsk_agent
+    disabled
+    user root
+
+# Support saving coredump files for historical flights
+service coredump_monitor /system/bin/coredump_monitor \
+    -p /blackbox/system/coredump -i 10 -n 10 -s 50
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+on property:coredump_monitor.enable=1
+    start coredump_monitor
+
+on property:coredump_monitor.enable=0
+    stop coredump_monitor
+    write /proc/sys/kernel/core_pattern  ""
+
+service dji_fcdump /system/bin/dji_fcdump
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+on property:dji.fcdump_service=1
+    start dji_fcdump
+
+on property:dji.fcdump_service=0
+    stop  dji_fcdump
+
+service dji_config_store /system/bin/dji_config_store
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+service interconnect_service /system/bin/interconnect_service
+    disabled
+    user root
+
+on property:dji.config_store=1
+    start dji_config_store
+
+on property:dji.config_store=0
+    stop dji_config_store
+
+service dji_sdrs_agent /system/bin/dji_sdrs_agent
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+on property:dji.sdrs_agent_service=1
+    start dji_sdrs_agent
+
+on property:dji.sdrs_agent_service=0
+    stop  dji_sdrs_agent
+
+on property:dji.interconnect_service=1
+    start interconnect_service
+
+on property:dji.interconnect_service=0
+    stop interconnect_serviceservice vendor.configstore-hal /system/bin/hw/android.hardware.configstore@1.1-service
+    class hal animation
+    user system
+    group system
+service cam_logcat /system/bin/cam_log_dump.sh
+    disabled
+    user root
+
+on property:dji.camera_log_service=1
+    start cam_logcat
+
+on property:dji.camera_log_service=0
+    stop cam_logcat
+service dbus /system/bin/dbus-daemon --system --nofork
+    class core
+    socket dbus stream 0660 root root
+    user root
+    group root
+
+on property:hbl.dbus_service=1
+    start   dbus
+
+on property:hbl.dbus_service=0
+    stop    dbus
+service dji_agent /system/bin/dji_agent
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.agent_service=1
+    start dji_agent
+
+on property:dji.agent_service=0
+    stop dji_agent
+service dji_amt /system/bin/dji_amt
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.amt_service=1
+    start dji_amt
+
+on property:dji.amt_service=0
+    stop dji_amt
+service dji_arhome /system/bin/dji_arhome
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.arhome_service=1
+    start dji_arhome
+
+on property:dji.arhome_service=0
+    stop  dji_arhome
+service dji_audio /system/bin/dji_audio
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.audio_service=1
+    start dji_audio
+
+on property:dji.audio_service=0
+    stop dji_audio
+service dji_blackbox /system/bin/dji_blackbox
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.blackbox_service=1
+    start dji_blackbox
+
+on property:dji.blackbox_service=0
+    stop dji_blackbox
+
+service dji_blackbox_v2 /system/bin/dji_blackbox -v 2
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.blackbox_service_v2=1
+    start dji_blackbox_v2
+
+on property:dji.blackbox_service_v2=0
+    stop dji_blackbox_v2
+service dji_camera3 /system/bin/start_dji_camera.sh
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.camera_service=1
+    start dji_camera3
+
+on property:dji.camera_service=0
+    stop dji_camera3
+
+service dji_camera3_factory /system/bin/start_dji_camera_factory.sh
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.camera_factory_service=1
+    start dji_camera3_factory
+
+on property:dji.camera_factory_service=0
+    stop dji_camera3_factory
+service dji_charger /system/bin/dji_charger
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.charger_service=1
+    start dji_charger
+
+on property:dji.charger_service=0
+    stop dji_charger
+service dji_ftpd /system/bin/dji_ftpd
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.ftpd_service=1
+    start dji_ftpd
+
+on property:dji.ftpd_service=0
+    stop dji_ftpdservice dji_glasses /system/bin/dji_glasses -g -f
+    disabled
+    user root
+
+on property:dji.glasses_service=1
+    start dji_glasses
+
+on property:dji.glasses_service=0
+    stop  dji_glasses
+service dji_hms /system/bin/dji_hms
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.hms_service=1
+    start dji_hms
+
+on property:dji.hms_service=0
+    stop dji_hms
+service dji_media_player /system/bin/dji_media_player
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.media_player=1
+    start dji_media_player
+
+on property:dji.media_player=0
+    stop dji_media_player
+service dji_media_server /system/bin/dji_media_server
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.media_server=1
+    start dji_media_server
+
+on property:dji.media_server=0
+    stop dji_media_serverservice dji_sec /system/bin/dji_sec
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.sec_service=1
+    start dji_sec
+
+on property:dji.sec_service=0
+    stop dji_sec
+service dji_sys /system/bin/dji_sys
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.system_service=1
+    start dji_sys
+
+on property:dji.system_service=0
+    stop dji_sys
+service dji_upgrade /system/bin/dji_upgrade -j /system/etc/upgrade.json -l DUSS63
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.upgrade_service=1
+    start dji_upgrade
+
+on property:dji.upgrade_service=0
+    stop dji_upgrade
+service dji_config_store /system/bin/dji_config_store
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.configstore=1
+    start dji_config_store
+
+on property:dji.configstore=0
+    stop dji_config_store
+# This file is used to start core services to ensure that the system can work as quickly as possible
+on early-init-boot
+    # start dji_sdrs_agent
+    write /dev/kmsg "<3>start dji_sdrs_agent."
+    start dji_sdrs_agent
+on init
+    # mount debugfs
+    mount debugfs /sys/kernel/debug /sys/kernel/debug mode=755
+
+    symlink /system/xbin/busybox /sbin/top
+
+    start watchdogd
+
+on early-fs
+    start init_part
+
+on fs
+    trigger mountprop
+    mount_all /vendor/etc/fstab.${ro.hardware} --early
+    setprop ro.crypto.fuse_sdcard false
+
+    # after setting as below, watermarks are:
+    #       min      3072
+    #       low      8551
+    #       high     9319
+    write /proc/sys/vm/extra_free_kbytes 61440
+    write /proc/sys/vm/min_free_kbytes 12288
+
+on post-fs
+    chmod 0666 /dev/ion
+
+on post-fs-data
+    mkdir /data/media 0770 media_rw media_rw
+    mkdir /data/property 0700 root root
+    mkdir /blackbox/system 0773 root log
+    mkdir /blackbox/system/storage_auto_analysis
+    copy /system/etc/auto_analysis_desc.json /blackbox/system/storage_auto_analysis/auto_analysis_desc.json
+    copy /system/bin/auto_analysis.py /blackbox/system/storage_auto_analysis/auto_analysis.py
+    copy /system/bin/storage_analysis_tool_usage_example.bat /blackbox/system/storage_auto_analysis/storage_analysis_tool_usage_example.bat
+
+# Set watchdog timer to 8 seconds and pet it every 2 seconds to get a 6 second margin
+service watchdogd /sbin/watchdogd 2 6
+    class core
+    oneshot
+    seclabel u:r:watchdogd:s0
+
+service start_dji_system /system/bin/start_dji_system.sh
+    class main
+    oneshot
+
+service kernel_log /system/bin/dji_kmsg -l 10M -d /blackbox/system/ -n 16 -f
+    disabled
+    user root
+
+service system_log /system/bin/logcat -f /blackbox/system/fatal.log -v threadtime -r32768 -n 4 -b system -b main *:E
+    disabled
+    user root
+
+service sys_perf_log /system/bin/sys_perf_monitor
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+service init_part /sbin/init_part 0
+    disabled
+    oneshot
+    user root
+    seclabel u:r:shell:s0
+service adbd /system/bin/adbd --root_seclabel=u:r:su:s0
+    class core
+    #socket adbd stream 660 system system
+    disabled
+    seclabel u:r:adbd:s0
+
+service usb_bulk_raw /system/bin/usb_bulk_raw
+    class core
+    disabled
+    seclabel u:r:dji_services:s0
+
+service usb_bulk_raw_04 /system/bin/usb_bulk_raw 4
+    class core
+    disabled
+    seclabel u:r:dji_services:s0
+
+ service usb_bulk_raw_05 /system/bin/usb_bulk_raw 5
+    class core
+    disabled
+    seclabel u:r:dji_services:s0
+
+service usb_bulk_raw_06 /system/bin/usb_bulk_raw 6
+    class core
+    disabled
+    seclabel u:r:dji_services:s0
+
+service usb_bulk_raw_01 /system/bin/usb_bulk_raw 1
+    class core
+    disabled
+    seclabel u:r:dji_services:s0
+
+service setup_usb /system/bin/setup_usb.sh 1
+    disabled
+    oneshot
+    seclabel u:r:dji_services:s0
+
+on init_usb1
+    mkdir /dev/usb-ffs/
+    mkdir /dev/usb-ffs/adb
+    mkdir /dev/usb-ffs/bulk
+    mkdir /dev/usb-ffs/bulk4
+    mkdir /dev/usb-ffs/bulk5
+    mkdir /dev/usb-ffs/bulk6
+    mkdir /dev/usb-ffs/bulk1
+    mount configfs none /sys/kernel/config
+    mkdir /sys/kernel/config/usb_gadget/g1
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/rndis.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.adb
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/acm.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/header/h
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/header/h /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/class/fs/h
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/header/h /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/class/hs/h
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/header/h /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/control/class/ss/h
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/
+    write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/bFormatIndex "2"
+	mkdir /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/bFrameIndex "1"
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/bmCapabilities "0"
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/dwFrameInterval "166667"
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/wWidth "1920"
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/wHeight "1080"
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/dwMinBitRate "58982400"
+	write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m/mjp.1080p/dwMaxBitRate "58982400"
+    write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming_maxpacket "3072"
+    write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming_maxburst "14"
+    write /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming_interval "2"
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/header/h
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/mjpeg/m /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/header/h/m
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/header/h /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/class/fs/h
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/header/h /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/class/hs/h
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/header/h /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0/streaming/class/ss/h
+    write /sys/kernel/config/usb_gadget/g1/idVendor "0x2ca3"
+    write /sys/kernel/config/usb_gadget/g1/idProduct "0x0020"
+    mkdir /sys/kernel/config/usb_gadget/g1/strings/0x409
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/serialnumber "987654321ABCDEF"
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/manufacturer "DJI"
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/product "Goggles3"
+    mkdir /sys/kernel/config/usb_gadget/g1/configs/c.1
+    mkdir /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm,adb"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5 /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6 /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1 /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f8
+    mount functionfs adb /dev/usb-ffs/adb mode=0777,uid=2000,gid=2000
+    mount functionfs bulk /dev/usb-ffs/bulk mode=0777,uid=2000,gid=2000
+    mount functionfs bulk4 /dev/usb-ffs/bulk4 mode=0777,uid=2000,gid=2000
+    mount functionfs bulk5 /dev/usb-ffs/bulk5 mode=0777,uid=2000,gid=2000
+    mount functionfs bulk6 /dev/usb-ffs/bulk6 mode=0777,uid=2000,gid=2000
+    mount functionfs bulk1 /dev/usb-ffs/bulk1 mode=0777,uid=2000,gid=2000
+
+on init_usb2
+    setprop service.adb.tcp.port 5555
+    start usb_bulk_raw
+    start usb_bulk_raw_04
+    start usb_bulk_raw_05
+    start usb_bulk_raw_06
+    start usb_bulk_raw_01
+    exec /system/bin/toybox sleep 1
+    start setup_usb
+
+#Used to disable USB when switching states
+on property:sys.usb.config=none
+    write /sys/kernel/config/usb_gadget/g1/UDC ""
+    stop adbd
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f8
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,mass_storage,bulk,acm,adb for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm,adb
+    start adbd
+    wait /dev/usb-ffs/adb/ep2 5
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm,adb"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5 /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6 /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1 /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f8
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,mass_storage,bulk for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5 /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6 /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1 /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#acm,adb for DJI wifi test
+on property:sys.usb.config=acm,adb
+    start adbd
+    wait /dev/usb-ffs/adb/ep2 5
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "acm,adb"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/acm.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#acm for DJI wifi test
+on property:sys.usb.config=acm
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "acm"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/acm.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#uvc,adb for DJI USB
+on property:sys.usb.config=uvc,adb
+    start adbd
+    wait /dev/usb-ffs/adb/ep2 5
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "uvc,adb"
+    write /sys/kernel/config/usb_gadget/g1/idProduct "0x0021"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#uvc for DJI USB
+on property:sys.usb.config=uvc
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "uvc"
+    write /sys/kernel/config/usb_gadget/g1/idProduct "0x0021"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/uvc.usb0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+service kernel_log /system/bin/dji_kmsg -l 10M -d /blackbox/system/ -n 8
+    disabled
+    user root
+    override
+
+service upgrade_log /system/bin/logcat -v threadtime -f /blackbox/system/upgrade.log -r4096 -n7 DUSS63:I FTP:V *:S
+    disabled
+    user root
+
+service system_log /system/bin/logcat -v threadtime -f /blackbox/system/system.log -r32768 -n5 DUSS85*:I OMX*:I DjiPlayer*:I OmxPlayer*:I DUSS75*:I DUSS7F:I DUSS12*:I DUSS11*:I DUSS5D*:I DUSS52*:I SysMode*:I DUSS5A*:I DUSS70*:I DUSS4A*:I DLNA*:I vold*:I VoldClt:D *:E DUSS73:I DUSS80:I wpa_supplicant*:I DUSS53*:I DUSS5C*:I hostapd*:I ENGPC*:I lbluez_app*:I
+    disabled
+    user root
+    override
+
+service irisdbgd /system/bin/irisdbgd ${ro.vendor.irisdbgd.type:-1} ${ro.vendor.irisdbgd.dev:-/dev/i2c-1} ${ro.vendor.irisdbgd.addr:-0x26}
+    class late_start
+    user root
+    group root inet
+
+on property:debug.irisdbgd=1
+    start irisdbgd
+
+on property:debug.irisdbgd=0
+    stop irisdbgd
+# service lmkd /system/bin/lmkd
+#    class core
+#    group root readproc
+#    critical
+#    socket lmkd seqpacket 0660 system system
+#    writepid /dev/cpuset/system-background/tasks
+service logd /system/bin/logd
+    socket logd stream 0666 logd logd
+    socket logdr seqpacket 0666 logd logd
+    socket logdw dgram+passcred 0222 logd logd
+    file /proc/kmsg r
+    file /dev/kmsg w
+    user logd
+    group logd system package_info readproc
+    writepid /dev/cpuset/system-background/tasks
+
+service logd-reinit /system/bin/logd --reinit
+    oneshot
+    disabled
+    user logd
+    group logd
+    writepid /dev/cpuset/system-background/tasks
+
+on fs
+    write /dev/event-log-tags "# content owned by logd
+"
+    chown logd logd /dev/event-log-tags
+    chmod 0644 /dev/event-log-tags
+#
+# logtagd event log tag service (debug only)
+#
+on post-fs-data
+    mkdir /data/misc/logd 0700 logd log
+    write /data/misc/logd/event-log-tags ""
+    chown logd log /data/misc/logd/event-log-tags
+    chmod 0600 /data/misc/logd/event-log-tags
+    restorecon /data/misc/logd/event-log-tags
+service netd /system/bin/netd
+    class main
+    socket netd stream 0660 root system
+    socket dnsproxyd stream 0660 root inet
+    socket mdns stream 0660 root system
+    socket fwmarkd stream 0660 root inet
+    onrestart restart zygote
+    onrestart restart zygote_secondary
+service servicemanager /system/bin/servicemanager
+    class core animation
+    user system
+    group system readproc
+    critical
+    onrestart restart healthd
+    onrestart restart zygote
+    onrestart restart audioserver
+    onrestart restart media
+    onrestart restart surfaceflinger
+    onrestart restart inputflinger
+    onrestart restart drm
+    onrestart restart cameraserver
+    onrestart restart keystore
+    onrestart restart gatekeeperd
+    writepid /dev/cpuset/system-background/tasks
+    shutdown critical
+service tombstoned /system/bin/tombstoned
+    user tombstoned
+    group system
+
+    # Don't start tombstoned until after the real /data is mounted.
+    class late_start
+
+    socket tombstoned_crash seqpacket 0666 system system
+    socket tombstoned_intercept seqpacket 0666 system system
+    socket tombstoned_java_trace seqpacket 0666 system system
+    writepid /dev/cpuset/system-background/tasks
+service upgrade_test /system/bin/start_upgrade_test.sh -e dji.upgrade_test_param
+    disabled
+    oneshot
+    class core
+    user root
+    group root
+service vold /system/bin/vold \
+        --blkid_context=u:r:blkid:s0 --blkid_untrusted_context=u:r:blkid_untrusted:s0 \
+        --fsck_context=u:r:fsck:s0 --fsck_untrusted_context=u:r:fsck_untrusted:s0
+    class core
+    socket vold stream 0660 root mount
+    ioprio be 2
+    writepid /dev/cpuset/foreground/tasks
+    shutdown critical
+    group reserved_disk
+service wait_for_keymaster /system/bin/wait_for_keymaster
+    user root
+    group root system
+    priority -20
+    ioprio rt 0

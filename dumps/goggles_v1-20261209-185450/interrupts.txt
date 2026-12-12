@@ -1,0 +1,58 @@
+           CPU0       
+ 16:          0     GIC-0  29 Level     arch_timer
+ 17:      31380     GIC-0  30 Level     arch_timer
+ 18:       1354     GIC-0  53 Edge      dwc3
+ 19:       9477     GIC-0  58 Edge      mmc0
+ 20:          0     GIC-0  56 Edge      mmc1
+ 22:          0     GIC-0 135 Level     icc interrtupt
+ 24:          0     GIC-0  35 Level     dw_axi_dmac_chan0
+ 25:          0     GIC-0  36 Level     dw_axi_dmac_chan1
+ 26:          0     GIC-0  37 Level     dw_axi_dmac_chan2
+ 27:          0     GIC-0  38 Level     dw_axi_dmac_chan3
+ 28:          0     GIC-0  39 Level     dw_axi_dmac_chan4
+ 29:          0     GIC-0  40 Level     dw_axi_dmac_chan5
+ 30:          0     GIC-0  41 Level     dw_axi_dmac_chan6
+ 31:          0     GIC-0  42 Level     dw_axi_dmac_chan7
+ 32:          0     GIC-0 183 Level     f0450000.axi_pm
+ 33:        817     GIC-0  96 Level     f0a0b000.spi0
+ 34:          0     GIC-0  97 Level     f0a0c000.spi1
+ 35:         56     GIC-0 105 Level     f0a10000.i2c0
+ 36:          2     GIC-0 106 Level     f0a11000.i2c1
+ 37:          2     GIC-0 107 Level     f0a12000.i2c2
+ 38:          0     GIC-0 108 Level     f0a13000.i2c3
+ 39:        100     GIC-0 109 Level     f0a14000.i2c4
+ 40:         24     GIC-0 110 Level     f0a15000.i2c5
+ 44:          2     GIC-0  69 Level     serial
+ 45:          0     GIC-0  64 Level     serial
+ 48:       2655     GIC-0 162 Level     f0a71000.omc
+ 49:          0     GIC-0   0 Edge      icc sgi
+ 50:          0     GIC-0   1 Edge      icc sgi
+ 51:          0     GIC-0   2 Edge      icc sgi
+ 52:          0     GIC-0   3 Edge      icc sgi
+ 54:          0     GIC-0   5 Edge      icc sgi
+ 56:          0     GIC-0   7 Edge      icc sgi
+ 57:       3138     GIC-0   8 Edge      icc sgi
+ 66:          0  gpio-dwapb   0 Level     gpio0_uio
+ 68:          0         -   2 Edge      key_a
+ 69:          0         -   3 Edge      key_b
+ 71:          0  gpio-dwapb   5 Level     inv_irq
+ 73:          0         -   7 Edge      tca9535
+ 81:          0         -  15 Edge      cancel_key
+ 82:          0         -  16 Edge      func_key
+ 83:          0         -  17 Edge      freq_match_key
+ 86:          0         -  20 Edge      key_cen
+ 87:          0         -  21 Edge      key_c
+ 92:          0         -  26 Edge      key_d
+ 94:          0         -  28 Edge      f0404000.dwsd cd
+ 95:          0         -  29 Edge      key_4
+114:          0  gpio-dwapb  15 Level     gpio1_uio
+115:          5         -  16 Edge      vbus
+145:          0         -  13 Edge      key_5
+IPI0:          0  CPU wakeup interrupts
+IPI1:          0  Timer broadcast interrupts
+IPI2:          0  Rescheduling interrupts
+IPI3:          0  Function call interrupts
+IPI4:          0  CPU stop interrupts
+IPI5:          0  IRQ work interrupts
+IPI6:          0  completion interrupts
+Err:          0

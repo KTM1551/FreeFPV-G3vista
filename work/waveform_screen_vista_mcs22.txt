@@ -1,0 +1,19 @@
+capture captures/vista_mcs22/s_01.iq: rows=63 rail=0.0635% rails/FFT=2.60
+capture captures/vista_mcs22/s_02.iq: rows=63 rail=0.0461% rails/FFT=1.89
+capture captures/vista_mcs22/s_03.iq: rows=63 rail=0.2002% rails/FFT=8.20
+capture captures/vista_mcs22/s_04.iq: rows=63 rail=0.0385% rails/FFT=1.57
+capture captures/vista_mcs22/s_05.iq: rows=63 rail=0.0308% rails/FFT=1.26
+capture captures/vista_mcs22/s_06.iq: rows=63 rail=0.0403% rails/FFT=1.65
+capture captures/vista_mcs22/s_07.iq: rows=63 rail=0.0549% rails/FFT=2.25
+capture captures/vista_mcs22/s_08.iq: rows=63 rail=0.0443% rails/FFT=1.81
+capture captures/vista_mcs22/s_09.iq: rows=63 rail=0.0122% rails/FFT=0.50
+capture captures/vista_mcs22/s_10.iq: rows=63 rail=0.0967% rails/FFT=3.96
+capture captures/vista_mcs22/s_11.iq: rows=63 rail=0.2811% rails/FFT=11.51
+capture captures/vista_mcs22/s_12.iq: rows=63 rail=0.0339% rails/FFT=1.39
+metric: lower observed inverse-DFT envelope kurtosis than the clipping-matched random-phase null
+M=1068 offset=  +0 observed=1.822144 null50/p05=1.928664/1.922676 effect=+0.106520 empirical_p=0.015385
+M=1092 offset=  +0 observed=1.812681 null50/p05=1.928237/1.921388 effect=+0.115556 empirical_p=0.015385
+M=1200 offset=  +0 observed=1.748762 null50/p05=1.920529/1.914875 effect=+0.171767 empirical_p=0.015385
+M=1356 offset=  +0 observed=1.676183 null50/p05=1.912897/1.905489 effect=+0.236714 empirical_p=0.015385
+M=1440 offset=  +0 observed=1.671337 null50/p05=1.911430/1.905320 effect=+0.240093 empirical_p=0.015385
+interpretation: separation supports cross-subcarrier phase structure only; it does not establish SC-FDMA, QAM, exact allocation, or LLRs

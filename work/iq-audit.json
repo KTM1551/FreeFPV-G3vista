@@ -1,0 +1,373 @@
+[
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/01_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/02_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/03_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/04_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/05_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/06_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/07_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/08_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/09_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/10_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/11_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/12_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/13_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/14_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/15_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-active-20261210T235947Z/16_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-final01-accepted-20261211T000249Z/pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-final01-accepted-20261211T000249Z/rx0.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-final08-accepted-20261211T000227Z/pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-final08-accepted-20261211T000227Z/rx0.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-four-chain-20261210T234832Z/ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-four-chain-20261210T234832Z/ant3.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-four-chain-20261210T234832Z/pair01.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-four-chain-20261210T234832Z/rx0.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-four-chain-20261210T234832Z/rx1.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-gain-ladder-20261210T234804Z/12_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-gain-ladder-20261210T234804Z/16_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-gain-ladder-20261210T234804Z/20_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-gain-ladder-20261210T234804Z/stock_ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-held01-accepted-20261211T000617Z/pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/01_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/04_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/06_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/07_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/08_pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live12-accepted-20261211T000157Z/ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live12-accepted-20261211T000157Z/ant3.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live12-accepted-20261211T000157Z/pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live12-accepted-20261211T000157Z/rx0.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live12-accepted-20261211T000157Z/rx1.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live16-accepted-20261211T000132Z/ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live16-accepted-20261211T000132Z/ant3.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live16-accepted-20261211T000132Z/pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live16-accepted-20261211T000132Z/rx0.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live16-accepted-20261211T000132Z/rx1.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live18-rejected-20261211T000050Z/ant2.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live18-rejected-20261211T000050Z/ant3.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live18-rejected-20261211T000050Z/pair05.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live18-rejected-20261211T000050Z/rx0.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-vista-live18-rejected-20261211T000050Z/rx1.iq",
+    "size": 1310720,
+    "sha256_matches": true,
+    "size_matches": true,
+    "status": "OK"
+  }
+]

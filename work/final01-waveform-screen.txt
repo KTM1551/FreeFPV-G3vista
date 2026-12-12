@@ -1,0 +1,20 @@
+capture work/g3-vista-final01-accepted-20261211T000249Z/rx0.iq: rows=64 rail=0.0000% rails/FFT=0.00
+capture work/g3-vista-final01-accepted-20261211T000249Z/pair05.iq: rows=63 rail=0.0000% rails/FFT=0.00
+metric: lower observed inverse-DFT envelope kurtosis than the clipping-matched random-phase null
+M=1092 offset=  +8 observed=1.981977 null50/p05=1.978887/1.964720 effect=-0.003090 empirical_p=0.646154
+M=1092 offset= +12 observed=1.977301 null50/p05=1.977527/1.964407 effect=+0.000226 empirical_p=0.461538
+M=1092 offset= +16 observed=1.978525 null50/p05=1.976878/1.966885 effect=-0.001648 empirical_p=0.600000
+M=1092 offset= +48 observed=1.979071 null50/p05=1.979744/1.969908 effect=+0.000672 empirical_p=0.461538
+M=1096 offset=  +8 observed=1.980991 null50/p05=1.976608/1.966213 effect=-0.004383 empirical_p=0.800000
+M=1096 offset= +12 observed=1.988313 null50/p05=1.979180/1.968037 effect=-0.009133 empirical_p=0.923077
+M=1096 offset= +16 observed=1.985232 null50/p05=1.979742/1.966927 effect=-0.005491 empirical_p=0.815385
+M=1096 offset= +48 observed=1.974547 null50/p05=1.978384/1.967425 effect=+0.003838 empirical_p=0.292308
+M=1200 offset=  +8 observed=1.970408 null50/p05=1.977649/1.968484 effect=+0.007241 empirical_p=0.123077
+M=1200 offset= +12 observed=1.973859 null50/p05=1.979851/1.967909 effect=+0.005992 empirical_p=0.246154
+M=1200 offset= +16 observed=1.969787 null50/p05=1.978585/1.971094 effect=+0.008798 empirical_p=0.046154
+M=1200 offset= +48 observed=1.967286 null50/p05=1.976706/1.966024 effect=+0.009420 empirical_p=0.092308
+M=1440 offset=  +8 observed=1.965181 null50/p05=1.980146/1.969331 effect=+0.014965 empirical_p=0.030769
+M=1440 offset= +12 observed=1.966610 null50/p05=1.981315/1.968746 effect=+0.014704 empirical_p=0.046154
+M=1440 offset= +16 observed=1.963791 null50/p05=1.979113/1.969937 effect=+0.015322 empirical_p=0.015385
+M=1440 offset= +48 observed=1.969204 null50/p05=1.981120/1.969762 effect=+0.011917 empirical_p=0.061538
+interpretation: separation supports cross-subcarrier phase structure only; it does not establish SC-FDMA, QAM, exact allocation, or LLRs

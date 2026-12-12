@@ -1,0 +1,61 @@
+{
+  "product": "e3t_zv902",
+  "build": "38460",
+  "source": "generated in process; one 1 ms block repeated, no Vista grants",
+  "timed": "consumer_poll only after queue fill, lane 0, second pilot; first pair excluded from medians",
+  "binary_sha256": "e5bed73032b8634b48164f5b2f4c63701d86e87cd9ef60fee523edd39a44d5f7",
+  "median_ns_by_source_ms": {
+    "5": 89959114,
+    "32": 693535938
+  },
+  "runs": [
+    {
+      "run": 0,
+      "source_ms": 5,
+      "poll_ns": 90426042,
+      "grants": 0
+    },
+    {
+      "run": 0,
+      "source_ms": 32,
+      "poll_ns": 675369792,
+      "grants": 0
+    },
+    {
+      "run": 1,
+      "source_ms": 5,
+      "poll_ns": 91872396,
+      "grants": 0
+    },
+    {
+      "run": 1,
+      "source_ms": 32,
+      "poll_ns": 661620573,
+      "grants": 0
+    },
+    {
+      "run": 2,
+      "source_ms": 5,
+      "poll_ns": 86339323,
+      "grants": 0
+    },
+    {
+      "run": 2,
+      "source_ms": 32,
+      "poll_ns": 730470834,
+      "grants": 0
+    },
+    {
+      "run": 3,
+      "source_ms": 5,
+      "poll_ns": 89959114,
+      "grants": 0
+    },
+    {
+      "run": 3,
+      "source_ms": 32,
+      "poll_ns": 693535938,
+      "grants": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "product": "e3t_zv902",
+  "build": "10.00.67.17",
+  "files": {
+    "/system/bin/dji_media_server": {
+      "bytes": 203696,
+      "device_and_host_sha256": "11772b2de713755926e0caf468ae5beba3578386dcf1bd5de205b47fce084b3c"
+    },
+    "/system/lib64/libOmxWlVdecSource.so": {
+      "bytes": 135424,
+      "device_and_host_sha256": "f5e8649e3677db7b2e8955487389d6bc5fc708ca6dd482bfe24c0295b5bee82b"
+    }
+  }
+}

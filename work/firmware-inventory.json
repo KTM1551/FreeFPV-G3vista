@@ -1,0 +1,74 @@
+[
+  {
+    "path": "work/fw/cp_RTOS.bin",
+    "bytes": 1809668,
+    "sha256": "500084bc3e4ab7e86d9ada084bfabd9a6eb3d55369bb23205dd798e004f3dd97",
+    "status": "OK"
+  },
+  {
+    "path": "work/fw/cp_X164.bin",
+    "bytes": 717216,
+    "sha256": "183a1e0df22d05f0f6f76edcb8e0b7a40f74d09cb4413ff2bd37dde95eb58b73",
+    "status": "OK"
+  },
+  {
+    "path": "work/fw/cp_X450.bin",
+    "bytes": 546656,
+    "sha256": "a8a0749c82ecd981a3a527e0c18bf9cd88988d21ac8e69a2cf8902ba9264c62f",
+    "status": "OK"
+  },
+  {
+    "path": "work/fw/cp_X451.bin",
+    "bytes": 488608,
+    "sha256": "b02b18a9be2865cc47e1533fab5cecafdbadadf8d3a4d503d6b6c25393acf958",
+    "status": "OK"
+  },
+  {
+    "path": "work/fw/dsp_X164.bin",
+    "bytes": 706784,
+    "sha256": "500be0a6890a44253eb581fb5683506f4bdfed9a235ebd0b6a458eb869114a71",
+    "status": "OK"
+  },
+  {
+    "path": "work/fw/dsp_X450.bin",
+    "bytes": 548544,
+    "sha256": "d57e077f62615062dce15bec82c270505ebfd531f5abf2a19e6a4c595bee2f79",
+    "status": "OK"
+  },
+  {
+    "path": "work/fw/dsp_X451.bin",
+    "bytes": 494528,
+    "sha256": "2417757e0fd553d86cb567157119b997582d1fe62c1c0b1dc8635e8e61b1544c",
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-sparrow2-plaintext-20261210T200248Z/dsp_BLLK.bin",
+    "bytes": 255040,
+    "sha256": "7d2e69901d2ea85a7e6bfcfff617315cd75fb29d950b46d2159a30ed77adef61",
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-sparrow2-plaintext-20261210T200248Z/l1c_BLLK.bin",
+    "bytes": 313984,
+    "sha256": "2d3026e0a155d77c2f21f885cb73b010c5bd620f3280d38bcae26a58d9d2edc7",
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-sparrow2-plaintext-20261210T200248Z/l1c_L1C2.bin",
+    "bytes": 330104,
+    "sha256": "d2430b1f330adc756efaad908660cfe3eda8893c98df3698fa37a5425a82d33e",
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-sparrow2-cp-plaintext-20261210T233406Z/cp_BLLK.bin",
+    "bytes": 451728,
+    "sha256": "9ce64693bebd63d59e0294cb87279cbe533d6702c543c78302559974f3fd2e9e",
+    "status": "OK"
+  },
+  {
+    "path": "work/g3-sparrow2-cp-plaintext-20261210T233406Z/cp_CP2.bin",
+    "bytes": 56900,
+    "sha256": "e764140c6c0c40a01c7dbbffc7798c22d4b488ecf34d90e037fbc7c5307c8b8c",
+    "status": "OK"
+  }
+]

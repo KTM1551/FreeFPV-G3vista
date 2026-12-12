@@ -1,0 +1,74 @@
+{
+  "source": "synthetic clear channel-1 record",
+  "frames_encoded": 60,
+  "chunk_count": 27,
+  "h264_sha256": "74304ae8e8d70e001606ac401cd8ca11deabb7ff5d1cc06bcbc668705bab8f47",
+  "h264_bytes": 30254,
+  "crc24b_passed": 42,
+  "crc24a_passed": 7,
+  "samples": [
+    0,
+    30720,
+    61440,
+    92160,
+    122880,
+    153600,
+    184320
+  ],
+  "display": {
+    "client_exit": 0,
+    "events": [
+      "setDataSource error!, err = ErrorInsufficientResources!"
+    ],
+    "before": {
+      "unused": true,
+      "owner_pid": null,
+      "enabled": false,
+      "dsi_on": true,
+      "frame_count": null,
+      "frame": null
+    },
+    "samples": [
+      {
+        "t": 0.0,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.282,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.6,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      }
+    ],
+    "after": {
+      "unused": true,
+      "owner_pid": null,
+      "enabled": false,
+      "dsi_on": true,
+      "frame_count": null,
+      "frame": null
+    },
+    "player_pid": 951,
+    "playback_complete": false,
+    "lcd_plane_advanced": false,
+    "lcd_plane_released": true,
+    "optical_confirmation": false
+  }
+}

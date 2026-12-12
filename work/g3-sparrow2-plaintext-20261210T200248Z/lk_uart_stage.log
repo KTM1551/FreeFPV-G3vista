@@ -1,0 +1,30 @@
+I:fastboot: download:00020000
+
+I:fastboot: flash:modem-pub_key
+
+I:SE_PRODUCT_LCS
+
+I:fastboot: download:0009d680
+
+I:fastboot: flash:modem-sparrow-l1c
+
+I:lcs should be production
+
+I:verify secure image ...
+
+I:Begin verify image:l1c
+
+I:kick off l1c...
+
+I:Verify success.
+
+I:fastboot: download:0003e6a0
+
+I:fastboot: flash:modem-sparrow-dsp
+
+I:verify secure image ...
+
+I:Begin verify image:dsp
+
+I:Verify success.
+

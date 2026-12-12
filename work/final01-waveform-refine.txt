@@ -1,0 +1,39 @@
+capture work/g3-vista-final01-accepted-20261211T000249Z/rx0.iq: rows=64 rail=0.0000% rails/FFT=0.00
+capture work/g3-vista-final01-accepted-20261211T000249Z/pair05.iq: rows=63 rail=0.0000% rails/FFT=0.00
+metric: lower observed inverse-DFT envelope kurtosis than the clipping-matched random-phase null
+M=1320 offset= -16 observed=1.961630 null50/p05=1.980165/1.969508 effect=+0.018535 empirical_p=0.030769
+M=1320 offset=  +0 observed=1.971053 null50/p05=1.980120/1.967920 effect=+0.009067 empirical_p=0.092308
+M=1320 offset= +16 observed=1.973140 null50/p05=1.978466/1.966738 effect=+0.005326 empirical_p=0.276923
+M=1320 offset= +32 observed=1.972088 null50/p05=1.980083/1.967546 effect=+0.007995 empirical_p=0.107692
+M=1320 offset= +48 observed=1.976732 null50/p05=1.977683/1.966200 effect=+0.000951 empirical_p=0.400000
+M=1356 offset= -16 observed=1.957580 null50/p05=1.979141/1.970733 effect=+0.021561 empirical_p=0.015385
+M=1356 offset=  +0 observed=1.969681 null50/p05=1.983143/1.967647 effect=+0.013462 empirical_p=0.092308
+M=1356 offset= +16 observed=1.963573 null50/p05=1.979326/1.964423 effect=+0.015753 empirical_p=0.046154
+M=1356 offset= +32 observed=1.974723 null50/p05=1.979767/1.969597 effect=+0.005044 empirical_p=0.215385
+M=1356 offset= +48 observed=1.971204 null50/p05=1.979921/1.967485 effect=+0.008717 empirical_p=0.169231
+M=1392 offset= -16 observed=1.972413 null50/p05=1.980378/1.970647 effect=+0.007965 empirical_p=0.138462
+M=1392 offset=  +0 observed=1.974744 null50/p05=1.982575/1.974054 effect=+0.007831 empirical_p=0.076923
+M=1392 offset= +16 observed=1.974398 null50/p05=1.980237/1.970884 effect=+0.005838 empirical_p=0.184615
+M=1392 offset= +32 observed=1.974613 null50/p05=1.980713/1.969869 effect=+0.006100 empirical_p=0.184615
+M=1392 offset= +48 observed=1.974431 null50/p05=1.980171/1.969515 effect=+0.005740 empirical_p=0.261538
+M=1428 offset= -16 observed=1.971427 null50/p05=1.980144/1.968135 effect=+0.008718 empirical_p=0.184615
+M=1428 offset=  +0 observed=1.986628 null50/p05=1.982509/1.973858 effect=-0.004119 empirical_p=0.676923
+M=1428 offset= +16 observed=1.969379 null50/p05=1.978820/1.967545 effect=+0.009441 empirical_p=0.076923
+M=1428 offset= +32 observed=1.978189 null50/p05=1.980033/1.969504 effect=+0.001844 empirical_p=0.384615
+M=1428 offset= +48 observed=1.970280 null50/p05=1.981557/1.969059 effect=+0.011277 empirical_p=0.076923
+M=1440 offset= -16 observed=1.967900 null50/p05=1.979567/1.970712 effect=+0.011667 empirical_p=0.015385
+M=1440 offset=  +0 observed=1.969244 null50/p05=1.983067/1.972762 effect=+0.013823 empirical_p=0.030769
+M=1440 offset= +16 observed=1.963791 null50/p05=1.980270/1.966355 effect=+0.016479 empirical_p=0.046154
+M=1440 offset= +32 observed=1.967432 null50/p05=1.979083/1.970386 effect=+0.011651 empirical_p=0.015385
+M=1440 offset= +48 observed=1.969204 null50/p05=1.979552/1.970006 effect=+0.010348 empirical_p=0.061538
+M=1452 offset= -16 observed=1.969578 null50/p05=1.978810/1.970492 effect=+0.009232 empirical_p=0.061538
+M=1452 offset=  +0 observed=1.980570 null50/p05=1.982691/1.970090 effect=+0.002121 empirical_p=0.384615
+M=1452 offset= +16 observed=1.966307 null50/p05=1.979706/1.967807 effect=+0.013399 empirical_p=0.046154
+M=1452 offset= +32 observed=1.972504 null50/p05=1.981226/1.968575 effect=+0.008722 empirical_p=0.153846
+M=1452 offset= +48 observed=1.971017 null50/p05=1.980506/1.968700 effect=+0.009488 empirical_p=0.138462
+M=1488 offset= -16 observed=1.973333 null50/p05=1.981450/1.972004 effect=+0.008117 empirical_p=0.107692
+M=1488 offset=  +0 observed=1.974299 null50/p05=1.983138/1.971583 effect=+0.008840 empirical_p=0.123077
+M=1488 offset= +16 observed=1.972220 null50/p05=1.980322/1.971491 effect=+0.008103 empirical_p=0.107692
+M=1488 offset= +32 observed=1.970261 null50/p05=1.979092/1.969287 effect=+0.008831 empirical_p=0.092308
+M=1488 offset= +48 observed=1.972876 null50/p05=1.979817/1.970028 effect=+0.006941 empirical_p=0.123077
+interpretation: separation supports cross-subcarrier phase structure only; it does not establish SC-FDMA, QAM, exact allocation, or LLRs

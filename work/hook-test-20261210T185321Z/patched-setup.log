@@ -1,0 +1,10 @@
+6b160b65e8a97f409cec738ceabd83c734ccea0a8816049c00751182f9d6f64d  /data/local/tmp/odji/s2_ap_hook_g3.bin
+[rf-switch] === SETUP volatile Analog RF image ===
+[rf-switch] profile=Goggles 3 (e3t_zv902) hook=/data/local/tmp/odji/s2_ap_hook_g3.bin (16188B -> 0x4000)
+[rf-switch] BootROM at /dev/bus/usb/001/004
+[rf-switch] LK fastboot at /dev/bus/usb/001/005
+[rf-switch] all 12 stock images staged
+[rf-switch] L1C2 continuous 5.8 GHz RX lock applied (rx_state=2 100%)
+[rf-switch] L1C Band 4 expanded to 5470.5-5969.5 MHz
+[rf-switch] hooked AP enumerated 2ca3:1020 at /dev/bus/usb/002/003
+[rf-switch] SETUP OK: Sparrow2 volatile Analog RX online!

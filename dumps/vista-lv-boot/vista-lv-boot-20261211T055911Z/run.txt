@@ -1,0 +1,12 @@
+run_id=vista-lv-boot-20261211T055911Z
+dump_dir_preexisted=1
+blackbox_free_kib=458520
+space_gate=524288
+space_deviation=proceed_448MiB_stop_window
+v1_usb=left_attached_select_by_product
+prior_empty_dumps=uav_liveview_dump_1.h264,uav_liveview_dump_3.h264
+result=negative-or-inconclusive
+stable_stock_video=unobserved
+boot_uptime_at_stop_s=49
+note=current-boot file uav_liveview_dump_1.h264 opened and stayed 0 bytes; branch had dmi_liveview_store and the file open before marker removal
+cleanup_verified_host_utc=2026-12-11T06:00:48Z

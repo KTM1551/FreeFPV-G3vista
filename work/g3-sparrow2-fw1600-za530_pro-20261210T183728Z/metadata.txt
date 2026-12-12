@@ -1,0 +1,8 @@
+product=e3t_zv902
+firmware=01.00.1600
+dji_build=10.00.67.17
+android_build=PD1A.180720.031
+profile=za530_pro
+source=/vendor/modem_firmware/sparrow2
+pulled_utc=2026-12-10T18:37:28Z
+calibration_or_nvram_included=false

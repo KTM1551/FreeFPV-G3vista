@@ -1,0 +1,13 @@
+{
+  "source": "work/g3-upper8-k5565lmp/02.iq",
+  "source_sha256": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+  "records": 38,
+  "device": "e3t_zv902",
+  "seq": 44774,
+  "device_record_sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a",
+  "record_bytes": 2530,
+  "host_file_replay": true,
+  "source_duration_ms": 5,
+  "on_device_receiver_elapsed_seconds": 1.26,
+  "timing_clock": "/proc/uptime (10 ms resolution)"
+}

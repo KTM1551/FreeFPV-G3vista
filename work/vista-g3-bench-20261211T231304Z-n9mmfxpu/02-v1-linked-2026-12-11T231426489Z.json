@@ -1,0 +1,44 @@
+{
+  "stage": "vista_on_v1_linked",
+  "operator_v1_video": "visible",
+  "operator_g3_display": null,
+  "raw_g3_iq_recorded": false,
+  "v1_transport_id": 4,
+  "v1_product": "pigeon_wm150_gls",
+  "host_start_utc": "2026-12-11T23:14:26.489Z",
+  "samples": [
+    {
+      "observed_utc": "2026-12-11T23:14:27.126Z",
+      "sync": 1,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 36.420292,
+      "dschNum": 1827,
+      "dschErr": 0,
+      "ssfn": 730466
+    },
+    {
+      "observed_utc": "2026-12-11T23:14:27.742Z",
+      "sync": 1,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 36.420292,
+      "dschNum": 1827,
+      "dschErr": 0,
+      "ssfn": 731126
+    },
+    {
+      "observed_utc": "2026-12-11T23:14:28.438Z",
+      "sync": 1,
+      "DlFreq": 2584,
+      "DlBw": 5,
+      "DlMCS": 22,
+      "DlTpt": 35.894974,
+      "dschNum": 1834,
+      "dschErr": 0,
+      "ssfn": 786972
+    }
+  ]
+}

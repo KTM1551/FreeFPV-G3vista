@@ -1,0 +1,111 @@
+'duss_srv_videoIn_rbuff_sema_start' string=0x2a7fe4 runtime=0x102c7fe4
+ refs: 0xc9ffc/ldr/lit=0xca30c
+  ref=0xc9ffc runtime=0x100e9ffc function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100e9fec: mov     r6, r1
+   0x100e9ff0: mov     r5, #0
+   0x100e9ff4: mov     r4, #0
+   0x100e9ff8: mov     r2, #0x84
+>> 0x100e9ffc: ldr     r1, [pc, #0x308]
+   0x100ea000: add     r0, sp, #0xd8
+   0x100ea004: bl      #0x1026c974
+   0x100ea008: mov     r2, #0x84
+   0x100ea00c: ldr     r1, [pc, #0x2fc]
+   0x100ea010: add     r0, sp, #0x54
+   0x100ea014: bl      #0x1026c974
+   0x100ea018: mvn     r0, #0
+   0x100ea01c: str     r0, [sp, #0x50]
+   0x100ea020: mov     r1, #0x4c
+'duss_srv_videoIn_rbuff_sema_end' string=0x2a8068 runtime=0x102c8068
+ refs: 0xca00c/ldr/lit=0xca310
+  ref=0xca00c runtime=0x100ea00c function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100e9ffc: ldr     r1, [pc, #0x308]
+   0x100ea000: add     r0, sp, #0xd8
+   0x100ea004: bl      #0x1026c974
+   0x100ea008: mov     r2, #0x84
+>> 0x100ea00c: ldr     r1, [pc, #0x2fc]
+   0x100ea010: add     r0, sp, #0x54
+   0x100ea014: bl      #0x1026c974
+   0x100ea018: mvn     r0, #0
+   0x100ea01c: str     r0, [sp, #0x50]
+   0x100ea020: mov     r1, #0x4c
+   0x100ea024: add     r0, sp, #4
+   0x100ea028: bl      #0x1026cac4
+   0x100ea02c: cmp     r7, #0
+   0x100ea030: beq     #0x100ea03c
+'../../../../custom/P1/duml/service/videoIn/p1_srv_videoIn.c' string=0xca318 runtime=0x100ea318
+ refs: 0xca078/adr, 0xca164/adr, 0xca1b4/adr, 0xca1f8/adr, 0xca274/adr
+  ref=0xca078 runtime=0x100ea078 function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100ea068: nop     
+   0x100ea06c: cmp     r4, #0
+   0x100ea070: bne     #0x100ea098
+   0x100ea074: mov     r0, #0x2b
+>> 0x100ea078: add     r3, pc, #0x298
+   0x100ea07c: add     r2, pc, #0x2d0
+   0x100ea080: add     r1, pc, #0x2d8
+   0x100ea084: str     r0, [sp]
+   0x100ea088: ldr     r0, [pc, #0x2f8]
+   0x100ea08c: bl      #0x1026bd9c
+   0x100ea090: mov     r0, #0
+   0x100ea094: bl      #0x10020dbc
+   0x100ea098: nop     
+   0x100ea09c: cmp     r4, #0
+  ref=0xca164 runtime=0x100ea164 function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100ea154: nop     
+   0x100ea158: cmp     r5, #0
+   0x100ea15c: beq     #0x100ea184
+   0x100ea160: mov     r0, #0x47
+>> 0x100ea164: add     r3, pc, #0x1ac
+   0x100ea168: add     r2, pc, #0x220
+   0x100ea16c: add     r1, pc, #0x1ec
+   0x100ea170: str     r0, [sp]
+   0x100ea174: ldr     r0, [pc, #0x20c]
+   0x100ea178: bl      #0x1026bd9c
+   0x100ea17c: mov     r0, #0
+   0x100ea180: bl      #0x10020dbc
+   0x100ea184: nop     
+   0x100ea188: add     r0, sp, #0x50
+  ref=0xca1b4 runtime=0x100ea1b4 function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100ea1a4: ldr     r1, [sp, #0x50]
+   0x100ea1a8: cmp     r0, r1
+   0x100ea1ac: blo     #0x100ea1d4
+   0x100ea1b0: mov     r0, #0x49
+>> 0x100ea1b4: add     r3, pc, #0x15c
+   0x100ea1b8: add     r2, pc, #0x1e4
+   0x100ea1bc: add     r1, pc, #0x19c
+   0x100ea1c0: str     r0, [sp]
+   0x100ea1c4: ldr     r0, [pc, #0x1bc]
+   0x100ea1c8: bl      #0x1026bd9c
+   0x100ea1cc: mov     r0, #0
+   0x100ea1d0: bl      #0x10020dbc
+   0x100ea1d4: nop     
+   0x100ea1d8: add     r1, sp, #4
+  ref=0xca1f8 runtime=0x100ea1f8 function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100ea1e8: nop     
+   0x100ea1ec: cmp     r5, #0
+   0x100ea1f0: beq     #0x100ea218
+   0x100ea1f4: mov     r0, #0x4b
+>> 0x100ea1f8: add     r3, pc, #0x118
+   0x100ea1fc: add     r2, pc, #0x18c
+   0x100ea200: add     r1, pc, #0x158
+   0x100ea204: str     r0, [sp]
+   0x100ea208: ldr     r0, [pc, #0x178]
+   0x100ea20c: bl      #0x1026bd9c
+   0x100ea210: mov     r0, #0
+   0x100ea214: bl      #0x10020dbc
+   0x100ea218: nop     
+   0x100ea21c: ldr     r0, [r4]
+  ref=0xca274 runtime=0x100ea274 function~=0xc9fe0 runtime~=0x100e9fe0
+   0x100ea264: nop     
+   0x100ea268: cmp     r5, #0
+   0x100ea26c: beq     #0x100ea294
+   0x100ea270: mov     r0, #0x54
+>> 0x100ea274: add     r3, pc, #0x9c
+   0x100ea278: add     r2, pc, #0x110
+   0x100ea27c: add     r1, pc, #0xdc
+   0x100ea280: str     r0, [sp]
+   0x100ea284: ldr     r0, [pc, #0xfc]
+   0x100ea288: bl      #0x1026bd9c
+   0x100ea28c: mov     r0, #0
+   0x100ea290: bl      #0x10020dbc
+   0x100ea294: nop     
+   0x100ea298: ldr     r0, [r4, #0x1c]

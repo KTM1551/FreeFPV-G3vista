@@ -1,0 +1,21 @@
+{
+  "pre": {
+    "sync": 1,
+    "DlFreq": 2584,
+    "DlBw": 5,
+    "DlMCS": 22,
+    "DlTpt": 37.613201,
+    "dschNum": 1818,
+    "dschErr": 0,
+    "ssfn": 1246549,
+    "Noise0": -14956,
+    "Noise1": -14968,
+    "RSSI0": -14944,
+    "RSSI1": 8,
+    "RSRP0": -14944,
+    "RSRP1": -14944
+  },
+  "stock": "SET_RX_GAIN status=0x00000000 r21=0x0000007c r25=0x00000016 tpls=4160 rb21=0x00001616",
+  "11": "SET_RX_GAIN status=0x00000000 r21=0x0000007c r25=0x00000014 tpls=4160 rb21=0x00001414",
+  "restore": "SET_RX_GAIN status=0x00000000 r21=0x0000007c r25=0x00000016 tpls=4160 rb21=0x00001616"
+}

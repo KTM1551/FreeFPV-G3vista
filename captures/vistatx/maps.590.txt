@@ -1,0 +1,206 @@
+7f5c0000-7f5f1000 r-xp 00000000 07:00 67         /system/bin/dji_shuttle
+7f5f2000-7f5f3000 r--p 00031000 07:00 67         /system/bin/dji_shuttle
+7f5f3000-7f5f5000 rw-p 00032000 07:00 67         /system/bin/dji_shuttle
+b5281000-b5282000 ---p 00000000 00:00 0 
+b5282000-b5284000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b5284000-b5285000 ---p 00000000 00:00 0 
+b5285000-b5287000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b5287000-b5288000 rw-s fffc1000 00:0f 8053       /dev/mem
+b5288000-b5289000 rw-s fffc1000 00:0f 8053       /dev/mem
+b5289000-b528a000 ---p 00000000 00:00 0 
+b528a000-b5388000 rw-p 00000000 00:00 0 
+b5388000-b5389000 ---p 00000000 00:00 0 
+b5389000-b5487000 rw-p 00000000 00:00 0 
+b5487000-b5488000 ---p 00000000 00:00 0 
+b5488000-b548a000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b548a000-b548b000 ---p 00000000 00:00 0 
+b548b000-b5589000 rw-p 00000000 00:00 0 
+b558c000-b558d000 ---p 00000000 00:00 0 
+b558d000-b568b000 rw-p 00000000 00:00 0 
+b568b000-b568c000 ---p 00000000 00:00 0 
+b568c000-b578a000 rw-p 00000000 00:00 0 
+b578a000-b578b000 ---p 00000000 00:00 0 
+b578b000-b5889000 rw-p 00000000 00:00 0 
+b5889000-b588a000 ---p 00000000 00:00 0 
+b588a000-b5988000 rw-p 00000000 00:00 0 
+b5988000-b5989000 ---p 00000000 00:00 0 
+b5989000-b5a87000 rw-p 00000000 00:00 0 
+b5a87000-b5a88000 ---p 00000000 00:00 0 
+b5a88000-b5b86000 rw-p 00000000 00:00 0 
+b5b86000-b5b87000 ---p 00000000 00:00 0 
+b5b87000-b5c85000 rw-p 00000000 00:00 0 
+b5c85000-b5c86000 ---p 00000000 00:00 0 
+b5c86000-b5d84000 rw-p 00000000 00:00 0 
+b5d84000-b5d85000 ---p 00000000 00:00 0 
+b5d85000-b5e83000 rw-p 00000000 00:00 0 
+b5e83000-b5e84000 ---p 00000000 00:00 0 
+b5e84000-b5f82000 rw-p 00000000 00:00 0 
+b5f82000-b5f83000 ---p 00000000 00:00 0 
+b5f83000-b6081000 rw-p 00000000 00:00 0 
+b6081000-b6082000 ---p 00000000 00:00 0 
+b6082000-b6180000 rw-p 00000000 00:00 0 
+b6180000-b6480000 rw-p 00000000 00:00 0          [anon:libc_malloc]
+b6480000-b6481000 ---p 00000000 00:00 0 
+b6481000-b6483000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6483000-b6484000 ---p 00000000 00:00 0 
+b6484000-b6486000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6486000-b6487000 ---p 00000000 00:00 0 
+b6487000-b6489000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6489000-b648a000 ---p 00000000 00:00 0 
+b648a000-b648c000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b648c000-b648d000 ---p 00000000 00:00 0 
+b648d000-b648f000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b648f000-b6490000 rw-s 0b52a000 00:0f 8509       /dev/modem
+b6490000-b6491000 ---p 00000000 00:00 0 
+b6491000-b6493000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6493000-b6494000 ---p 00000000 00:00 0 
+b6494000-b6496000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6496000-b6497000 ---p 00000000 00:00 0 
+b6497000-b6499000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6499000-b649a000 ---p 00000000 00:00 0 
+b649a000-b649c000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b649c000-b649d000 ---p 00000000 00:00 0 
+b649d000-b649f000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b649f000-b64a0000 ---p 00000000 00:00 0 
+b64a0000-b64a2000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b64a2000-b64c2000 r--s 00000000 00:0f 7895       /dev/__properties__
+b64c2000-b64c4000 rw-p 00000000 00:00 0          [anon:linker_alloc_vector]
+b64c4000-b64c5000 rw-p 00000000 00:00 0 
+b64c5000-b64c6000 rw-p 00000000 00:00 0          [anon:linker_alloc_vector]
+b64c6000-b64ff000 r-xp 00000000 07:00 365        /system/lib/libstlport.so
+b64ff000-b6502000 r--p 00038000 07:00 365        /system/lib/libstlport.so
+b6502000-b6503000 rw-p 0003b000 07:00 365        /system/lib/libstlport.so
+b6503000-b6611000 r-xp 00000000 07:00 335        /system/lib/libicuuc.so
+b6611000-b661c000 r--p 0010d000 07:00 335        /system/lib/libicuuc.so
+b661c000-b661d000 rw-p 00118000 07:00 335        /system/lib/libicuuc.so
+b661d000-b6621000 rw-p 00000000 00:00 0 
+b6621000-b6631000 r-xp 00000000 07:00 372        /system/lib/libunwind.so
+b6631000-b6632000 r--p 0000f000 07:00 372        /system/lib/libunwind.so
+b6632000-b6633000 rw-p 00010000 07:00 372        /system/lib/libunwind.so
+b6633000-b6679000 rw-p 00000000 00:00 0 
+b6679000-b667a000 r--p 00000000 00:00 0          [anon:linker_alloc]
+b667a000-b6683000 r-xp 00000000 07:00 299        /system/lib/libbase.so
+b6683000-b6684000 r--p 00008000 07:00 299        /system/lib/libbase.so
+b6684000-b6685000 rw-p 00009000 07:00 299        /system/lib/libbase.so
+b6685000-b66d7000 r-xp 00000000 07:00 353        /system/lib/libplist.so
+b66d7000-b66d8000 ---p 00000000 00:00 0 
+b66d8000-b66dc000 r--p 00052000 07:00 353        /system/lib/libplist.so
+b66dc000-b66dd000 rw-p 00056000 07:00 353        /system/lib/libplist.so
+b66dd000-b66de000 rw-p 00000000 00:00 0 
+b66de000-b66e7000 r-xp 00000000 07:00 297        /system/lib/libbacktrace.so
+b66e7000-b66e8000 r--p 00008000 07:00 297        /system/lib/libbacktrace.so
+b66e8000-b66e9000 rw-p 00009000 07:00 297        /system/lib/libbacktrace.so
+b66e9000-b6703000 r-xp 00000000 07:00 377        /system/lib/libz.so
+b6703000-b6704000 r--p 00019000 07:00 377        /system/lib/libz.so
+b6704000-b6705000 rw-p 0001a000 07:00 377        /system/lib/libz.so
+b6705000-b67b3000 r-xp 00000000 07:00 328        /system/lib/libfdk-aac.so
+b67b3000-b67b4000 ---p 00000000 00:00 0 
+b67b4000-b67b5000 r--p 000ae000 07:00 328        /system/lib/libfdk-aac.so
+b67b5000-b67b6000 rw-p 000af000 07:00 328        /system/lib/libfdk-aac.so
+b67b6000-b67b7000 rw-p 00000000 00:00 0 
+b67b7000-b67be000 r-xp 00000000 07:00 374        /system/lib/libusbmuxd.so
+b67be000-b67bf000 r--p 00006000 07:00 374        /system/lib/libusbmuxd.so
+b67bf000-b67c0000 rw-p 00007000 07:00 374        /system/lib/libusbmuxd.so
+b67c0000-b67ca000 r-xp 00000000 07:00 373        /system/lib/libusb.so
+b67ca000-b67cb000 r--p 00009000 07:00 373        /system/lib/libusb.so
+b67cb000-b67cc000 rw-p 0000a000 07:00 373        /system/lib/libusb.so
+b67cc000-b67d0000 r-xp 00000000 07:00 343        /system/lib/liblog.event.so
+b67d0000-b67d1000 r--p 00003000 07:00 343        /system/lib/liblog.event.so
+b67d1000-b67d2000 rw-p 00004000 07:00 343        /system/lib/liblog.event.so
+b67d2000-b67d5000 r-xp 00000000 07:00 336        /system/lib/libion.so
+b67d5000-b67d6000 r--p 00002000 07:00 336        /system/lib/libion.so
+b67d6000-b67d7000 rw-p 00003000 07:00 336        /system/lib/libion.so
+b67d7000-b67d8000 r--p 00000000 00:00 0          [anon:linker_alloc]
+b67d8000-b67f0000 r-xp 00000000 07:00 375        /system/lib/libutils.so
+b67f0000-b67f1000 ---p 00000000 00:00 0 
+b67f1000-b67f2000 r--p 00018000 07:00 375        /system/lib/libutils.so
+b67f2000-b67f3000 rw-p 00019000 07:00 375        /system/lib/libutils.so
+b67f3000-b6812000 r-xp 00000000 07:00 346        /system/lib/libm.so
+b6812000-b6813000 ---p 00000000 00:00 0 
+b6813000-b6814000 r--p 0001f000 07:00 346        /system/lib/libm.so
+b6814000-b6815000 rw-p 00020000 07:00 346        /system/lib/libm.so
+b6815000-b6886000 r-xp 00000000 07:00 302        /system/lib/libc.so
+b6886000-b688a000 r--p 00070000 07:00 302        /system/lib/libc.so
+b688a000-b688d000 rw-p 00074000 07:00 302        /system/lib/libc.so
+b688d000-b6897000 rw-p 00000000 00:00 0 
+b6897000-b691f000 r-xp 00000000 07:00 301        /system/lib/libc++.so
+b691f000-b6920000 ---p 00000000 00:00 0 
+b6920000-b6924000 r--p 00088000 07:00 301        /system/lib/libc++.so
+b6924000-b6925000 rw-p 0008c000 07:00 301        /system/lib/libc++.so
+b6925000-b6926000 rw-p 00000000 00:00 0 
+b6926000-b6933000 r-xp 00000000 07:00 315        /system/lib/libduml_media.so
+b6933000-b6934000 r--p 0000c000 07:00 315        /system/lib/libduml_media.so
+b6934000-b6935000 rw-p 0000d000 07:00 315        /system/lib/libduml_media.so
+b6935000-b693e000 r-xp 00000000 07:00 312        /system/lib/libduml_ffremux.so
+b693e000-b693f000 ---p 00000000 00:00 0 
+b693f000-b6940000 r--p 00009000 07:00 312        /system/lib/libduml_ffremux.so
+b6940000-b6941000 rw-p 0000a000 07:00 312        /system/lib/libduml_ffremux.so
+b6941000-b694f000 r-xp 00000000 07:00 306        /system/lib/libcutils.so
+b694f000-b6950000 ---p 00000000 00:00 0 
+b6950000-b6951000 r--p 0000e000 07:00 306        /system/lib/libcutils.so
+b6951000-b6952000 rw-p 0000f000 07:00 306        /system/lib/libcutils.so
+b6952000-b695a000 r-xp 00000000 07:00 344        /system/lib/liblog.so
+b695a000-b695b000 r--p 00007000 07:00 344        /system/lib/liblog.so
+b695b000-b695c000 rw-p 00008000 07:00 344        /system/lib/liblog.so
+b695c000-b6964000 r-xp 00000000 07:00 370        /system/lib/libtinyalsa.so
+b6964000-b6965000 r--p 00007000 07:00 370        /system/lib/libtinyalsa.so
+b6965000-b6966000 rw-p 00008000 07:00 370        /system/lib/libtinyalsa.so
+b6966000-b6967000 r--p 00000000 00:00 0          [anon:linker_alloc]
+b6967000-b69d7000 r-xp 00000000 07:00 295        /system/lib/libavformat.so
+b69d7000-b69d8000 ---p 00000000 00:00 0 
+b69d8000-b69dc000 r--p 00070000 07:00 295        /system/lib/libavformat.so
+b69dc000-b69dd000 rw-p 00074000 07:00 295        /system/lib/libavformat.so
+b69dd000-b6a23000 r-xp 00000000 07:00 367        /system/lib/libswscale.so
+b6a23000-b6a24000 ---p 00000000 00:00 0 
+b6a24000-b6a25000 r--p 00046000 07:00 367        /system/lib/libswscale.so
+b6a25000-b6a26000 rw-p 00047000 07:00 367        /system/lib/libswscale.so
+b6a26000-b6a2e000 rw-p 00000000 00:00 0 
+b6a2e000-b6c3c000 r-xp 00000000 07:00 293        /system/lib/libavcodec.so
+b6c3c000-b6c3d000 ---p 00000000 00:00 0 
+b6c3d000-b6c46000 r--p 0020e000 07:00 293        /system/lib/libavcodec.so
+b6c46000-b6c47000 rw-p 00217000 07:00 293        /system/lib/libavcodec.so
+b6c47000-b6d41000 rw-p 00000000 00:00 0 
+b6d41000-b6d51000 r-xp 00000000 07:00 366        /system/lib/libswresample.so
+b6d51000-b6d53000 r--p 0000f000 07:00 366        /system/lib/libswresample.so
+b6d53000-b6d54000 rw-p 00011000 07:00 366        /system/lib/libswresample.so
+b6d54000-b6d9c000 r-xp 00000000 07:00 296        /system/lib/libavutil.so
+b6d9c000-b6d9d000 ---p 00000000 00:00 0 
+b6d9d000-b6da0000 r--p 00048000 07:00 296        /system/lib/libavutil.so
+b6da0000-b6da1000 rw-p 0004b000 07:00 296        /system/lib/libavutil.so
+b6da1000-b6db0000 rw-p 00000000 00:00 0 
+b6db0000-b6e31000 r-xp 00000000 07:00 313        /system/lib/libduml_frwk.so
+b6e31000-b6e32000 ---p 00000000 00:00 0 
+b6e32000-b6e34000 r--p 00081000 07:00 313        /system/lib/libduml_frwk.so
+b6e34000-b6e38000 rw-p 00083000 07:00 313        /system/lib/libduml_frwk.so
+b6e38000-b6e8c000 rw-p 00000000 00:00 0 
+b6e8c000-b6e9e000 r-xp 00000000 07:00 314        /system/lib/libduml_hal.so
+b6e9e000-b6e9f000 ---p 00000000 00:00 0 
+b6e9f000-b6ea0000 r--p 00012000 07:00 314        /system/lib/libduml_hal.so
+b6ea0000-b6ea1000 rw-p 00013000 07:00 314        /system/lib/libduml_hal.so
+b6ea1000-b6eac000 r-xp 00000000 07:00 317        /system/lib/libduml_util.so
+b6eac000-b6ead000 r--p 0000a000 07:00 317        /system/lib/libduml_util.so
+b6ead000-b6eae000 rw-p 0000b000 07:00 317        /system/lib/libduml_util.so
+b6eae000-b6eb5000 r-xp 00000000 07:00 316        /system/lib/libduml_osal.so
+b6eb5000-b6eb6000 r--p 00006000 07:00 316        /system/lib/libduml_osal.so
+b6eb6000-b6eb7000 rw-p 00007000 07:00 316        /system/lib/libduml_osal.so
+b6eb7000-b6eb8000 r--p 00000000 00:00 0 
+b6eb8000-b6eb9000 r--p 00000000 00:00 0          [anon:linker_alloc]
+b6eb9000-b6eba000 rw-p 00000000 00:00 0          [anon:linker_alloc]
+b6eba000-b6ebb000 rw-p 00000000 00:00 0          [anon:linker_alloc_vector]
+b6ebb000-b6ebc000 rw-p 00000000 00:00 0          [anon:linker_alloc_16]
+b6ebc000-b6ebd000 rw-p 00000000 00:00 0          [anon:linker_alloc_vector]
+b6ebd000-b6ebe000 rw-p 00000000 00:00 0          [anon:linker_alloc_32]
+b6ebe000-b6ebf000 r--p 00000000 00:00 0          [anon:linker_alloc]
+b6ebf000-b6edf000 r--s 00000000 00:0f 7895       /dev/__properties__
+b6edf000-b6ee0000 r--p 00000000 00:00 0 
+b6ee0000-b6ee1000 ---p 00000000 00:00 0 
+b6ee1000-b6ee3000 rw-p 00000000 00:00 0          [anon:thread signal stack]
+b6ee3000-b6f00000 r-xp 00000000 07:00 115        /system/bin/linker
+b6f00000-b6f01000 r--p 0001c000 07:00 115        /system/bin/linker
+b6f01000-b6f03000 rw-p 0001d000 07:00 115        /system/bin/linker
+b6f03000-b6f05000 rw-p 00000000 00:00 0 
+bebf0000-bec11000 rw-p 00000000 00:00 0          [stack]
+beee5000-beee6000 r-xp 00000000 00:00 0          [sigpage]
+beee6000-beee7000 r--p 00000000 00:00 0          [vvar]
+beee7000-beee8000 r-xp 00000000 00:00 0          [vdso]
+ffff0000-ffff1000 r-xp 00000000 00:00 0          [vectors]

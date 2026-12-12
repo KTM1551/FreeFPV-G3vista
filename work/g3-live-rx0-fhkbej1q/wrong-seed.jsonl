@@ -1,0 +1,15 @@
+{"path": "work/g3-live-rx0-fhkbej1q/01.iq", "seed": "0x30000a19", "pilot_samples": [], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/02.iq", "seed": "0x30000a19", "pilot_samples": [3599, 18959, 34319, 49679], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/03.iq", "seed": "0x30000a19", "pilot_samples": [3550, 18910, 34270, 49630], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/04.iq", "seed": "0x30000a19", "pilot_samples": [3498, 18858, 34218, 49578], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/05.iq", "seed": "0x30000a19", "pilot_samples": [3452, 18812, 34172, 49532], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/06.iq", "seed": "0x30000a19", "pilot_samples": [3404, 18764, 34124, 49484], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/07.iq", "seed": "0x30000a19", "pilot_samples": [], "grants": []}
+{"path": "work/g3-live-rx0-fhkbej1q/08.iq", "seed": "0x30000a19", "pilot_samples": [3306, 18666, 34026, 49386], "grants": []}
+{"path": "work/g3-live-rx1-ug8u1tg5/01.iq", "seed": "0x30000a19", "pilot_samples": [1988, 17348], "grants": []}
+{"path": "work/g3-live-rx1-ug8u1tg5/02.iq", "seed": "0x30000a19", "pilot_samples": [1940, 17300, 32660, 48020], "grants": []}
+{"path": "work/g3-live-rx1-ug8u1tg5/03.iq", "seed": "0x30000a19", "pilot_samples": [32610, 47970], "grants": []}
+{"path": "work/g3-live-rx0-qdpsdck9/01.iq", "seed": "0x30000a19", "pilot_samples": [1755, 17115, 32475, 47835, 78555, 93915, 109275], "grants": []}
+{"path": "work/g3-live-rx0-gain-ab-1l3apjcr/01.iq", "seed": "0x30000a19", "pilot_samples": [29679, 45039, 60399, 75759, 91119, 106479], "grants": []}
+{"path": "work/g3-rx-finite-control-y6ausms0/rx0-background.iq", "seed": "0x30000a19", "pilot_samples": [], "grants": []}
+{"path": "captures/vista_mcs22/s_01.iq", "seed": "0x30000a19", "pilot_samples": [5264, 20624, 46224, 61584, 76944, 92304, 107664, 123024, 153744], "grants": []}

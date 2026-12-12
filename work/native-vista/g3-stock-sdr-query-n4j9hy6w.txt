@@ -1,0 +1,21 @@
+/dev/video1 flycam-vdev  caps=04202000
+/dev/video10 flycam-vdev  caps=04201000
+/dev/video11 flycam-vdev  caps=04201000
+/dev/video12 flycam-vdev  caps=04201000
+/dev/video13 flycam-vdev  caps=04201000
+/dev/video14 flycam-vdev  caps=04201000
+/dev/video15 flycam-vdev  caps=04201000
+/dev/video16 flycam-vdev  caps=04201000
+/dev/video17 flycam-vdev  caps=04201000
+/dev/video18 flycam-vdev  caps=04201000
+/dev/video19 flycam-vdev  caps=04201000
+/dev/video2 flycam-vdev  caps=04202000
+/dev/video20 flycam-vdev  caps=04201000
+/dev/video3 flycam-vdev  caps=04201000
+/dev/video4 flycam-vdev  caps=04201000
+/dev/video5 flycam-vdev  caps=04201000
+/dev/video6 flycam-vdev  caps=04201000
+/dev/video7 flycam-vdev  caps=04201000
+/dev/video8 flycam-vdev  caps=04201000
+/dev/video9 flycam-vdev  caps=04201000
+nodes=20 queried=20 open_failed=0 SDR_CAPTURE=0

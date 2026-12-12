@@ -1,0 +1,22 @@
+{
+  "role": "G3 acquisition liveness; Vista/V1 off per operator",
+  "paired_with": "acquisition.json",
+  "antenna_mask": 12,
+  "sf_count": 2,
+  "requested_bytes": 1310720,
+  "post_filter_cfg": "0x00103100",
+  "retuned": false,
+  "start": "2026-12-12T03:04:21.976Z",
+  "producer_continuity_verified": false,
+  "pre_ping": "PONG tick=562176 dump_id=0xc4670000 dump_cfg=0x00103100 dump_dst=0x73278000 rxdfetop=0xc4680000 rfc_id=0xc4680000 txpool=1342308352x0",
+  "end": "2026-12-12T03:04:22.784Z",
+  "status": "IQ_CAPTURE st=0x00000000 cfg=0x00103100 len=0 -> /data/local/tmp/vista-pair-control-4db0d24c15d64beb9bd9e39be4c761d9.iq in 501.9 ms (0.00 MB/s)\nFirst 8 words:",
+  "device_bytes": 0,
+  "host_bytes": 0,
+  "device_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nonempty_transfer": false,
+  "file": "pair-rejected.iq",
+  "temporary_device_file_removed": true,
+  "post_ping": "PONG tick=563096 dump_id=0xc4670000 dump_cfg=0x00103100 dump_dst=0x73278000 rxdfetop=0xc4680000 rfc_id=0xc4680000 txpool=1342308352x0"
+}

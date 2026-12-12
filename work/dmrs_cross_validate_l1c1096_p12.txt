@@ -1,0 +1,54 @@
+class captures/rosetta1/s_01.iq: phase=0 offset=13059 rows=7 coherence=0.364
+class captures/rosetta1/s_02.iq: phase=5 offset=13054 rows=7 coherence=0.282
+class captures/rosetta1/s_03.iq: phase=5 offset=13049 rows=7 coherence=0.341
+class captures/rosetta1/s_04.iq: phase=5 offset=13046 rows=7 coherence=0.294
+class captures/rosetta1/s_05.iq: phase=0 offset=13038 rows=7 coherence=0.367
+class captures/rosetta1/s_06.iq: phase=0 offset=13032 rows=6 coherence=0.342
+class captures/rosetta1/s_07.iq: phase=0 offset=13028 rows=6 coherence=0.295
+class captures/rosetta1/s_08.iq: phase=0 offset=13022 rows=6 coherence=0.375
+class captures/rosetta1/s_09.iq: phase=5 offset=13020 rows=7 coherence=0.338
+class captures/rosetta1/s_10.iq: phase=0 offset=13011 rows=7 coherence=0.303
+class captures/vista_mcs22/s_01.iq: phase=0 offset=8777 rows=7 coherence=0.508
+class captures/vista_mcs22/s_02.iq: phase=0 offset=8770 rows=7 coherence=0.494
+class captures/vista_mcs22/s_03.iq: phase=3 offset=8772 rows=4 coherence=0.267
+class captures/vista_mcs22/s_04.iq: phase=0 offset=8760 rows=7 coherence=0.523
+class captures/vista_mcs22/s_05.iq: phase=0 offset=8755 rows=6 coherence=0.492
+class captures/vista_mcs22/s_06.iq: phase=0 offset=8748 rows=6 coherence=0.466
+class captures/vista_mcs22/s_07.iq: phase=0 offset=8743 rows=4 coherence=0.460
+class captures/vista_mcs22/s_08.iq: phase=0 offset=8739 rows=6 coherence=0.517
+class captures/vista_mcs22/s_09.iq: phase=0 offset=8734 rows=4 coherence=0.538
+class captures/vista_mcs22/s_10.iq: phase=0 offset=8727 rows=4 coherence=0.342
+class captures/vista_mcs22/s_11.iq: phase=0 offset=8723 rows=7 coherence=0.280
+class captures/vista_mcs22/s_12.iq: phase=0 offset=8716 rows=6 coherence=0.505
+search: train=10 held-out=12 M=1096..1096 step 2 offset=12..12 step 1
+
+model frequency:
+  train-selected M=1096 offset=+12 u=4 v=0 q=176 conjugate
+  train median=0.1122; frozen held-out median=0.1119; held-out rank=1/1
+  train per-capture=0.1158,0.1155,0.1130,0.1078,0.1109,0.1138,0.1113,0.1114,0.1183,0.1112
+  held-out per-capture=0.1127,0.1114,0.1031,0.1129,0.1118,0.1119,0.1097,0.1122,0.1131,0.1056,0.1076,0.1120
+  held-out refit M=1096 offset=+12 u=4 v=0 q=176 conjugate median=0.1119
+  allocation stability: delta_M=+0 delta_offset=+0; within one grid step=True
+  null median/p95=0.0990/0.1002; empirical p=0.0039
+
+model extra-dft:
+  train-selected M=1096 offset=+12 u=8 v=0 q=317 direct
+  train median=0.1204; frozen held-out median=0.1248; held-out rank=1/1
+  train per-capture=0.1271,0.1169,0.1242,0.1143,0.1184,0.1251,0.1156,0.1217,0.1192,0.1217
+  held-out per-capture=0.1215,0.1224,0.1144,0.1251,0.1228,0.1253,0.1245,0.1268,0.1308,0.1258,0.1157,0.1304
+  held-out refit M=1096 offset=+12 u=8 v=0 q=317 direct median=0.1248
+  allocation stability: delta_M=+0 delta_offset=+0; within one grid step=True
+  null median/p95=0.0987/0.0999; empirical p=0.0039
+
+model extra-idft:
+  train-selected M=1096 offset=+12 u=21 v=0 q=776 conjugate
+  train median=0.1205; frozen held-out median=0.1251; held-out rank=1/1
+  train per-capture=0.1260,0.1167,0.1257,0.1124,0.1178,0.1261,0.1177,0.1217,0.1211,0.1199
+  held-out per-capture=0.1225,0.1220,0.1146,0.1261,0.1226,0.1258,0.1244,0.1279,0.1321,0.1260,0.1132,0.1337
+  held-out refit M=1096 offset=+12 u=16 v=1 q=600 direct median=0.1290
+  allocation stability: delta_M=+0 delta_offset=+0; within one grid step=True
+  null median/p95=0.0988/0.1000; empirical p=0.0039
+
+model comparison:
+  frequency minus extra-idft paired median=-0.0135 bootstrap95=[-0.0173,-0.0107]
+  verdict: extra-idft candidate is better on held-out captures

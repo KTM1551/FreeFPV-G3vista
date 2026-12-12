@@ -1,0 +1,665 @@
+# set up the global environment
+on init
+    export PATH /sbin:/system/sbin:/system/bin:/system/xbin
+    export LD_LIBRARY_PATH /system/lib
+    export ANDROID_BOOTLOGO 1
+    export ANDROID_ROOT /system
+    export ANDROID_ASSETS /system/app
+    export ANDROID_DATA /data
+    export ANDROID_STORAGE /storage
+    export ASEC_MOUNTPOINT /mnt/asec
+    export LOOP_MOUNTPOINT /mnt/obb
+    export BOOTCLASSPATH %BOOTCLASSPATH%
+    export DJI_JSON /system/etc/dji.json
+    export HAL_LIB /system/lib/libduml_hal.so
+    export DJI_BLACKBOX /blackbox
+# Used to disable USB when switching states
+on property:sys.usb.config=none
+    write /sys/kernel/config/usb_gadget/g1/UDC ""
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,mass_storage,bulk,acm,adb for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm,adb
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm,adb"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/acm.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    write /sys/kernel/config/usb_gadget/g1/UDC "f0100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,mass_storage,bulk for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/acm.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    write /sys/kernel/config/usb_gadget/g1/UDC "f0100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+import /init.environ.rc
+import /init.pigeon.usb.configfs.rc
+#import /init.trace.rc
+
+on early-init
+    start ueventd
+
+
+on init
+    export PATH /sbin:/system/sbin:/bin:/system/bin:/system/xbin
+    export ANDROID_ROOT /system
+    export ANDROID_DATA /data
+    export EXTERNAL_STORAGE /sdcard
+    export DEVICE_TYPE GLASS
+
+    # Load persistent dm-verity state
+    verity_load_state
+
+    symlink /system/etc /etc
+
+    mkdir /factory_data
+    mkdir /storage
+    mkdir /amt
+    mkdir /system
+    mkdir /data
+    mkdir /blackbox
+    mkdir /cache
+    mkdir /vendor
+    mkdir /tmp
+    mount tmpfs tmpfs /tmp size=32M
+    mkdir /var
+    mount tmpfs tmpfs /var size=2M
+    mkdir /var/run
+    chmod 0755  /startup.sh
+    mkdir /ftp
+
+# Create directory for vold automatic mount
+    mkdir /mnt/ 0700 media_rw media_rw
+    mkdir /mnt/media_rw 0700 media_rw media_rw
+    mkdir /mnt/runtime 0700 media_rw media_rw
+    mkdir /mnt/runtime/default 0700 media_rw media_rw
+    mkdir /mnt/runtime/read 0700 media_rw media_rw
+    mkdir /mnt/runtime/write 0700 media_rw media_rw
+
+    wait /dev/block/mmcblk0
+
+    start init_part
+
+    wait /tmp/init_part_done
+
+    mount debugfs none /sys/kernel/debug
+    mkdir /dev/usb-ffs/
+    mkdir /dev/usb-ffs/adb
+    mkdir /dev/usb-ffs/bulk
+    mount configfs none /sys/kernel/config
+    mkdir /sys/kernel/config/usb_gadget/g1
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/rndis.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0/lun.1
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/acm.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.adb
+    write /sys/kernel/config/usb_gadget/g1/idVendor "0x2ca3"
+    write /sys/kernel/config/usb_gadget/g1/idProduct "0x001f"
+    mkdir /sys/kernel/config/usb_gadget/g1/strings/0x409
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/serialnumber "987654321ABCDEF"
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/manufacturer "DJI"
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/product "DJI FPV GOGGLES"
+    mkdir /sys/kernel/config/usb_gadget/g1/configs/c.1
+    mkdir /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm,adb"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/acm.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    mount functionfs adb /dev/usb-ffs/adb mode=0777,uid=2000,gid=2000
+    mount functionfs bulk /dev/usb-ffs/bulk mode=0777,uid=2000,gid=2000
+
+# Mount filesystems and start core system services.
+on late-init
+    trigger early-fs
+    trigger fs
+    trigger post-fs
+
+    # Load properties from /system/ + /factory after fs mount. Place
+    # this in another action so that the load will be scheduled after the prior
+    # issued fs triggers have completed.
+    trigger load_system_props_action
+
+    # Now we can mount /data. File encryption requires keymaster to decrypt
+    # /data, which in turn can only be loaded when system properties are present
+    trigger post-fs-data
+    trigger load_persist_props_action
+
+    trigger early-boot
+    trigger boot
+
+on post-fs-data
+    mkdir /data/misc 01771 system misc
+    mkdir /data/misc/wifi 0770 wifi wifi
+    chmod 0660 /data/misc/wifi/wpa_supplicant.conf
+    mkdir /data/misc/wifi/sockets 0770 wifi wifi
+    mkdir /data/misc/dhcp 0770 dhcp dhcp
+    mkdir /data/property 0755 root root
+
+    write /proc/sys/vm/extra_free_kbytes 30720
+
+on early-fs
+
+on fs
+    mount_all /fstab.pigeon
+
+    # Update dm-verity state and set partition.*.verified properties
+    verity_update_state
+
+on post-fs
+    start data_fsck
+    wait /tmp/data_fsck_done
+    mount ext4 /dev/block/platform/soc/f0000000.ahb/f0400000.dwmmc0/by-name/userdata /data rw noatime nosuid nodev wait discard,barrier=1,data=ordered,noauto_da_alloc
+    symlink /system/xbin/busybox /sbin/busybox
+    symlink /system/bin/unrd /sbin/unrd
+    symlink /system/bin/mmc_utils /sbin/mmc_utils
+
+on early-boot
+    start adbd
+    start bulk
+
+on boot
+    ifup lo
+    hostname localhost
+    domainname localdomain
+
+    setrlimit 4 -1 -1
+    mkdir /data/coredump 0777 system system
+    write /proc/sys/kernel/core_pattern  /data/coredump/core.%e.%p.%t
+
+#    write /sys/block/mmcblk0boot0/force_ro 0
+
+    # Permissions for System Server and daemons.
+    chmod 0777 /system/bin/sensord
+    chmod 0777 /system/bin/ubloxtest
+    chown gps system /system/bin/ubloxtest
+    chown system system /sys/class/input/input1/enable
+    chown system system /sys/class/input/input1/poll
+    chown system system /sys/class/i2c-adapter/i2c-1/1-0019/enable
+
+    chown system system /sys/class/misc/light/ps_calibration
+
+    chown system system /sys/class/input/input2/enable
+    chown system system /sys/class/input/input2/poll
+    chown system system /sys/class/input/input2/min
+    chown system system /sys/class/input/input2/max
+
+    setprop logd.klogd false
+
+    # set a large queue length to avoid log drop of logcat
+    write /proc/sys/net/unix/max_dgram_qlen 200
+
+    class_start core
+    class_start main
+    class_start default
+
+    setprop sys.usb.adbdstarting 0
+
+    restorecon_recursive /blackbox
+    restorecon_recursive /factory_data
+    start start_dji_system
+    start setup_usb
+    start dji_console
+
+on load_system_props_action
+    load_system_props
+
+on load_persist_props_action
+    load_persist_props
+
+service write_udc /system/bin/write_udc
+    disabled
+    oneshot
+
+#service usbmuxd /system/bin/usbmuxd -v
+#    disabled
+#    user root
+
+service dji_monitor /system/bin/dji_monitor -m
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service dji_sys /system/bin/dji_sys
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service sdrs_log /system/bin/sdrs_log
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service dji_hdvt_gnd /system/bin/dji_hdvt_gnd -d -g
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service dji_glasses /system/bin/dji_glasses -g -f
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service dji_blackbox /system/bin/dji_blackbox
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service dji_amt /system/bin/dji_amt
+    disabled
+    user root
+    oneshot
+    seclabel u:r:dji_service:s0
+
+service dji_sec /system/bin/dji_sec
+    disabled
+    user root
+    seclabel u:r:dji_service:s0
+
+service data_fsck /system/bin/data_fsck.sh 8
+    disabled
+    oneshot
+    seclabel u:r:dji_service:s0
+
+service start_dji_system /system/bin/start_dji_system.sh
+    disabled
+    oneshot
+    seclabel u:r:dji_service:s0
+
+service setup_usb_serial /system/bin/setup_usb_serial.sh
+    disabled
+    oneshot
+    seclabel u:r:dji_service:s0
+
+service dji_console /system/bin/dji_setup_uart.sh
+    disabled
+    oneshot
+    seclabel u:r:dji_service:s0
+
+service setup_usb /system/bin/setup_usb.sh
+    disabled
+    oneshot
+    seclabel u:r:dji_service:s0
+
+on property:service.adb.root=1
+    start write_udc
+
+on property:dji.usbmuxd=1
+#    start usbmuxd
+
+on property:dji.monitor_service=1
+    start dji_monitor
+
+on property:dji.monitor_service=0
+    stop  dji_monitor
+
+on property:dji.system_service=1
+    start dji_sys
+
+on property:dji.system_service=0
+    stop  dji_sys
+
+on property:dji.blackbox_service=1
+    start dji_blackbox
+
+on property:dji.blackbox_service=0
+    stop dji_blackbox
+
+on property:dji.amt_service=1
+    start dji_amt
+
+on property:dji.amt_service=0
+    stop dji_amt
+
+on property:dji.sdrs_log_service=1
+    start sdrs_log
+
+on property:dji.sdrs_log_service=0
+    stop  sdrs_log
+
+on property:dji.hdvt_gnd_service=1
+    start dji_hdvt_gnd
+
+on property:dji.hdvt_gnd_service=0
+    stop  dji_hdvt_gnd
+
+on property:dji.glasses_service=1
+    start dji_glasses
+
+on property:dji.glasses_service=0
+    stop  dji_glasses
+
+
+on property:dji.factory_out=0
+#    start dji_encoding
+
+on property:dji.factory_out=1
+#    stop  dji_encoding
+
+on property:sys.powerctl=*
+    powerctl ${sys.powerctl}
+
+on property:dji.usb_serial=*
+    start setup_usb_serial
+
+on property:dji.sec_service=1
+    start dji_sec
+
+on property:dji.sec_service=0
+    stop dji_sec
+
+on property:dji.vold_service=1
+    start vold
+
+service ueventd /sbin/ueventd
+    critical
+    seclabel u:r:ueventd:s0
+
+service console /system/bin/sh
+    class main
+    console
+    user root
+    group root log
+#    disabled
+
+service adbd /sbin/adbd
+#    disabled
+    seclabel u:r:adbd:s0
+
+service bulk /system/bin/bulk
+
+service init_part /sbin/init_part 0
+    disabled
+    oneshot
+    user root
+    seclabel u:r:init_part:s0
+
+service logd /system/bin/logd
+    class core
+    socket logd stream 0666 logd logd
+    socket logdr seqpacket 0666 logd logd
+    socket logdw dgram 0222 logd logd
+    group root system
+
+service debuggerd /system/bin/debuggerd
+    class main
+
+service vold /system/bin/vold \
+        --blkid_context=u:r:blkid:s0 --blkid_untrusted_context=u:r:blkid_untrusted:s0 \
+        --fsck_context=u:r:fsck:s0 --fsck_untrusted_context=u:r:fsck_untrusted:s0
+    disabled
+    class core
+    socket vold stream 0660 root mount
+    socket cryptd stream 0660 root mount
+    ioprio be 2
+
+#service sensord /system/bin/sensord
+#    class main
+#    user root
+#    oneshot
+#    console
+
+#service akmd8963 /system/bin/akmd8963 -o 1
+#    class main
+#    user system
+#    group system
+#    oneshot
+#    console
+
+#mmc3416x daemon
+#service memsicd /system/bin/memsicd
+#    class main
+#    user root
+#    group system input
+#    oneshot
+
+#akmd09911 daemon
+#service akmd09911 /system/bin/akmd09911
+#    class main
+#    user root
+#    group system misc input
+#    oneshot
+## Permissions to allow system-wide tracing to the kernel trace buffer.
+##
+on boot
+
+# Allow writing to the kernel trace log.
+    chmod 0222 /sys/kernel/debug/tracing/trace_marker
+
+# Allow the shell group to enable (some) kernel tracing.
+    chown root shell /sys/kernel/debug/tracing/trace_clock
+    chown root shell /sys/kernel/debug/tracing/buffer_size_kb
+    chown root shell /sys/kernel/debug/tracing/options/overwrite
+    chown root shell /sys/kernel/debug/tracing/options/print-tgid
+    chown root shell /sys/kernel/debug/tracing/events/sched/sched_switch/enable
+    chown root shell /sys/kernel/debug/tracing/events/sched/sched_wakeup/enable
+    chown root shell /sys/kernel/debug/tracing/events/power/cpu_frequency/enable
+    chown root shell /sys/kernel/debug/tracing/events/power/cpu_idle/enable
+    chown root shell /sys/kernel/debug/tracing/events/power/clock_set_rate/enable
+    chown root shell /sys/kernel/debug/tracing/events/cpufreq_interactive/enable
+    chown root shell /sys/kernel/debug/tracing/tracing_on
+
+    chmod 0664 /sys/kernel/debug/tracing/trace_clock
+    chmod 0664 /sys/kernel/debug/tracing/buffer_size_kb
+    chmod 0664 /sys/kernel/debug/tracing/options/overwrite
+    chmod 0664 /sys/kernel/debug/tracing/options/print-tgid
+    chmod 0664 /sys/kernel/debug/tracing/events/sched/sched_switch/enable
+    chmod 0664 /sys/kernel/debug/tracing/events/sched/sched_wakeup/enable
+    chmod 0664 /sys/kernel/debug/tracing/events/power/cpu_frequency/enable
+    chmod 0664 /sys/kernel/debug/tracing/events/power/cpu_idle/enable
+    chmod 0664 /sys/kernel/debug/tracing/events/power/clock_set_rate/enable
+    chmod 0664 /sys/kernel/debug/tracing/events/cpufreq_interactive/enable
+    chmod 0664 /sys/kernel/debug/tracing/tracing_on
+
+# Allow only the shell group to read and truncate the kernel trace.
+    chown root shell /sys/kernel/debug/tracing/trace
+    chmod 0660 /sys/kernel/debug/tracing/trace
+# Used to disable USB when switching states
+on property:sys.usb.config=none
+    stop adbd
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/bDeviceClass 0
+    setprop sys.usb.state $sys.usb.config
+
+#mtp,mass_storage,adb
+on property:sys.usb.config=mtp,mass_storage,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181C
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state $sys.usb.config
+
+#rndis,mass_storage,bulk,acm,adb for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 2ca3
+    write /sys/class/android_usb/android0/idProduct 1f
+    write /sys/class/android_usb/android0/f_acm/instances 1
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state $sys.usb.config
+
+#rndis,mass_storage,bulk for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 2ca3
+    write /sys/class/android_usb/android0/idProduct 1f
+    write /sys/class/android_usb/android0/f_acm/instances 1
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+
+#mtp,mass_storage
+on property:sys.usb.config=mtp,mass_storage
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181C
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+
+#ptp,mass_storage,adb
+on property:sys.usb.config=ptp,mass_storage,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181D
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state $sys.usb.config
+
+#ptp,mass_storage
+on property:sys.usb.config=ptp,mass_storage
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181D
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+
+#rndis,adb,serial
+on property:sys.usb.config=rndis,adb,serial
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181F
+    write /sys/class/android_usb/android0/functions rndis,serial,adb
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/f_serial/serial_port_num 4
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state rndis,serial,adb
+
+# USB and bulk configuration, with adb
+on property:sys.usb.config=adb,bulk
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18d1
+    write /sys/class/android_usb/android0/idProduct d008
+    write /sys/class/android_usb/android0/functions ${sys.usb.config}
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state ${sys.usb.config}
+
+# USB and bulk configuration
+on property:sys.usb.config=bulk
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 2ca3
+    write /sys/class/android_usb/android0/idProduct d009
+    write /sys/class/android_usb/android0/functions ${sys.usb.config}
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,serial,adb
+on property:sys.usb.config=rndis,serial,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181F
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/f_serial/serial_port_num 4
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state $sys.usb.config
+
+#rndis,serial
+on property:sys.usb.config=rndis,serial
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181F
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/f_serial/serial_port_num 4
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+
+#rndis,adb
+on property:sys.usb.config=rndis,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181E
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state $sys.usb.config
+
+#rndis
+on property:sys.usb.config=rndis
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181E
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_rndis/wceis 1
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+
+#mass_storage,serial,adb
+on property:sys.usb.config=mass_storage,serial,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181B
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/f_serial/serial_port_num 5
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    #write /sys/class/android_usb/android0/f_mass_storage/lun/file /dev/block/platform/comip-mmc.1/by-name/blackbox
+    setprop sys.usb.state $sys.usb.config
+
+
+#accessory,adb
+on property:sys.usb.config=accessory,adb
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 2D00
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    setprop sys.usb.state $sys.usb.config
+
+#accessory
+on property:sys.usb.config=accessory
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 2D01
+    write /sys/class/android_usb/android0/functions $sys.usb.config
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+
+#USB Charging Only configuration
+#for android_usb device should not been none,so set a default function in this mode
+on property:sys.usb.config=charging
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct 181C
+    write /sys/class/android_usb/android0/functions mtp,mass_storage,adb
+    write /sys/class/android_usb/android0/enable 1
+    setprop sys.usb.state $sys.usb.config
+    setprop sys.usb.charging yes
+
+on property:sys.usb.charging=yes
+    write /sys/devices/platform/comip-u2d/charge_mode 1
+
+on property:sys.usb.charging=no
+    write /sys/devices/platform/comip-u2d/charge_mode 0
+
+# Used to set USB configuration at boot and to switch the configuration
+# when changing the default configuration
+on property:persist.sys.usb.config=*
+    setprop sys.usb.config $persist.sys.usb.config

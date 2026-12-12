@@ -1,0 +1,92 @@
+{
+    "Name": "Media service",
+    "modules":{
+        "event_client": {
+            "loadable": true
+        },
+        "duss_dds": {
+            "loadable": false
+        },
+        "media_binder": {
+            "loadable": true
+        },
+        "media_player": {
+            "loadable": true
+        },
+        "media_file": {
+            "loadable": true
+        },
+        "media_editor": {
+            "loadable": false
+        },
+        "storage_manager": {
+            "loadable": true
+        },
+        "media_recorder": {
+            "loadable": true
+        },
+        "mdc_server": {
+            "loadable": false
+        },
+        "aux_service_mode_controller": {
+            "supportable": true,
+            "host_id": ["0x0e00"]
+        },
+        "sysmode": {
+            "supportable": true,
+            "host_id": "0x1c07"
+        }
+    },
+    "modes":{
+        "liveview": {
+            "supportable": true,
+            "workmode_config": {
+                "max_display_fps": 100,
+                "app_liveview": {
+                    "supportable": true,
+                    "implement_in_rec_module": false
+                },
+                "wifi_share": {
+                    "supportable": true
+                },
+                "vst": {
+                    "supportable": true
+                },
+                "virtual_liveview": {
+                    "supportable": true
+                }
+            }
+        },
+        "hdmi_dp_in": {
+            "supportable": false
+        },
+        "wifi_cast": {
+            "supportable": false
+        },
+        "wifi_sink": {
+            "supportable": false
+        },
+        "wifi_liveview": {
+            "supportable": false
+        },
+        "dp_sink": {
+            "supportable": false
+        },
+        "uvc_only": {
+            "supportable": false
+        },
+        "local_playback": {
+            "supportable": true
+        },
+        "remote_playback": {
+            "supportable": true
+        },
+        "simulator": {
+            "supportable": false
+        },
+        "dmp": {
+            "supportable": true
+        },
+        "default_workmode": "liveview"
+    }
+}

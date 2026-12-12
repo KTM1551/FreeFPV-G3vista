@@ -1,0 +1,3 @@
+pre: sync=1 DlFreq=2584 DlBw=5 DlMCS=22 dschErr=0
+post: sync=1 DlFreq=2584 DlBw=5 DlMCS=22 dschErr=1
+classification: rejected because dschErr increased

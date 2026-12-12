@@ -1,0 +1,4 @@
+mkdir -p "../../work/native-vista"
+"/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android23-clang" -O2 -Wall -Wextra -std=c11 vista_iq_replay.c vista_turbo.c -lm -o "../../work/native-vista/vista_iq_replay_g3"
+{"device": "e3t_zv902", "capture": "g3-vista-live16-accepted-20261211T000132Z/rx1.iq", "sample": 58658, "mcs": 0, "bytes": 91, "sha256": "1fa6f1d1d1aa826a8cba483c51048e8c3a96d896535cfd686a5d7bee5a1ccd8e"}
+{"device": "e3t_zv902", "capture": "g3-vista-heldbatch01-accepted-20261211T000638Z/01_pair05.iq", "sample": 50979, "mcs": 4, "bytes": 501, "sha256": "72a32d4e880e331ffbc36acf992c46d2b403d29a4b66fcc327f69adaed96b92a"}

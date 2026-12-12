@@ -1,0 +1,156 @@
+{
+  "cp_sha256": "500084bc3e4ab7e86d9ada084bfabd9a6eb3d55369bb23205dd798e004f3dd97",
+  "downlink_tb_descriptor": {
+    "caller": 269001804,
+    "descriptor_stride": 104,
+    "first_descriptor_offset": 28,
+    "function": 268993152,
+    "nested_count_max": 8,
+    "nested_count_offset": 4,
+    "nested_record_offset": 8,
+    "nested_record_stride": 12,
+    "nested_tbs_lookup_mcs_byte": 2,
+    "tb_count_offset": 24,
+    "tb_count_range": [
+      1,
+      4
+    ],
+    "unresolved": [
+      "rate-recovery fields",
+      "RV",
+      "N_cb",
+      "HARQ combining",
+      "CRC placement"
+    ]
+  },
+  "gold_hopping": {
+    "consumer": 268665864,
+    "consumer_bit_count": 40,
+    "example_seed_0_first_40": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "function": 268665524,
+    "input": "31-bit c_init",
+    "nc": 1600,
+    "output": "one u16 containing bit 0 or 1 per generated bit",
+    "role": "frequency/resource hopping, not payload descrambling",
+    "seed_context_offset": 112,
+    "selection": {
+      "bandwidth_schedule_u8_offset": 328,
+      "bit_0": {
+        "bandwidth_u8_offset": 160,
+        "frequency_u16_offset": 156
+      },
+      "bit_1": {
+        "bandwidth_u8_offset": 162,
+        "frequency_u16_offset": 158
+      },
+      "frequency_schedule_u16_offset": 168
+    }
+  },
+  "mac_records": {
+    "channel_offset": 5,
+    "compact_length_bias": 10000,
+    "compact_marker": 15420,
+    "final_bit": 7,
+    "fragment_index_offset": 4,
+    "frame_tail": {
+      "byte_sum_bits": 32,
+      "bytes": 8,
+      "end_marker": 0,
+      "frame_length_bits": 24
+    },
+    "length_bits": 14,
+    "media_block_bytes": 16,
+    "media_counter_bits": 24,
+    "normal_header_bytes": 6,
+    "sequence_offset": 2,
+    "video_header_bytes": 8,
+    "video_tags": [
+      "P",
+      "G",
+      "I",
+      "O"
+    ]
+  },
+  "media_transform": {
+    "descriptor_cipher_mode": 2,
+    "descriptor_format": "Arm CryptoCell-compatible",
+    "hardware_cipher_output_verified": false,
+    "initial_counter_block_bytes": 16,
+    "key_bytes": 32,
+    "media_setup_selector": 1,
+    "record_counter_in_state": {
+      "byte_order": "little",
+      "bytes": 3,
+      "offset": 9
+    },
+    "requested_cipher": "AES-256-CTR",
+    "software_ctr_next_block": "increment bytes 0..7 as a big-endian integer",
+    "state_loaded_per_processed_record": true
+  },
+  "resource_envelope": {
+    "allocated_bytes": 60,
+    "fields": {
+      "+0x18": "mode/count from context +0x9a",
+      "+0x1a": "frequency A from context +0x9c",
+      "+0x1c": "frequency B from context +0x9e",
+      "+0x1e": "mapped bandwidth A",
+      "+0x20": "mapped bandwidth B"
+    },
+    "function": 268766336,
+    "message_id": 89,
+    "schedule_inline": false
+  },
+  "tb_submission": {
+    "buffer_index_fields": {
+      "quotient_by_8": 36,
+      "remainder_mod_8": 28
+    },
+    "length_bits_offset": 40,
+    "mcs_offset": 34,
+    "message_id": 7,
+    "modulation_class_offset": 32,
+    "note": "internal buffer selection, not on-air symbol or bit indices",
+    "payload_pointer_offset": 44
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "images": {
+    "l1c": {
+      "plaintext_checksum": "0x4e891ef0",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "address": "0x71000000",
+          "size": 313984,
+          "sha256": "2d3026e0a155d77c2f21f885cb73b010c5bd620f3280d38bcae26a58d9d2edc7"
+        },
+        {
+          "id": "L1C2",
+          "address": "0x73018000",
+          "size": 330104,
+          "sha256": "d2430b1f330adc756efaad908660cfe3eda8893c98df3698fa37a5425a82d33e"
+        }
+      ]
+    },
+    "dsp": {
+      "plaintext_checksum": "0x5d266451",
+      "chunks": [
+        {
+          "id": "BLLK",
+          "address": "0x73200000",
+          "size": 255040,
+          "sha256": "7d2e69901d2ea85a7e6bfcfff617315cd75fb29d950b46d2159a30ed77adef61"
+        }
+      ]
+    }
+  },
+  "target": "e3t_zv902 fw1600 10.00.67.17",
+  "public_dumper_sha256": "77dc165c35c7fdc7d09a6d236319b0f122c7ff4f5e2d866728fcd429960205cb",
+  "die_probe_sha256": "2efb79d150ca12f70d96a2aa5f2d5a2662a1956017b5363c2432295593066b4e",
+  "scope": "volatile L1C and DSP plaintext RAM extraction only"
+}

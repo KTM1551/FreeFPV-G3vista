@@ -1,0 +1,4 @@
+pre: sync=1 DlFreq=2584 DlBw=5 DlMCS=22 DlTpt=39.246437 dschNum=1804 dschErr=0 ssfn=595123
+post: sync=1 DlFreq=2584 DlBw=5 DlMCS=22 DlTpt=38.961143 dschNum=1804 dschErr=0 ssfn=727747
+capture: gain_db=16 slow_dc=0 hold=on nf=0x0a18 cfg=0x00103100 length=0x140000 masks=01,02,04,08,05
+classification: accepted telemetry bracket

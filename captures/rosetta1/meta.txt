@@ -1,0 +1,8 @@
+label=rosetta1
+mhz=5770.5
+nf=0xa18
+bw=5
+ant=0x04
+fs=30.72e6
+fmt=s2
+date=2026-12-10T01:55:07Z

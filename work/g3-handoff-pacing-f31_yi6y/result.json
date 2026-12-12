@@ -1,0 +1,41 @@
+{
+  "product": "e3t_zv902",
+  "build": "38460",
+  "binary_sha256": "1db5c03c40d823101a07c6fe3269271fcef30ae6e27ed69fee813305f5244b7b",
+  "input": "non-video memory fixtures generated on G3; nominal 1000 blocks/sec; no receiver peripheral; consumer copies only",
+  "results": [
+    {
+      "source": "paced on-device fixture",
+      "offered_blocks": 1000,
+      "delivered_blocks": 1000,
+      "block_bytes": 245760,
+      "queue_drop_blocks": 0,
+      "queue_drop_samples": 0,
+      "elapsed_ns": 999416146,
+      "producer_wakes_at_least_1ms_late": 8,
+      "max_wake_lateness_ns": 2532292
+    },
+    {
+      "source": "paced on-device fixture",
+      "offered_blocks": 1000,
+      "delivered_blocks": 1000,
+      "block_bytes": 245760,
+      "queue_drop_blocks": 0,
+      "queue_drop_samples": 0,
+      "elapsed_ns": 999508594,
+      "producer_wakes_at_least_1ms_late": 3,
+      "max_wake_lateness_ns": 1873698
+    },
+    {
+      "source": "paced on-device fixture",
+      "offered_blocks": 1000,
+      "delivered_blocks": 1000,
+      "block_bytes": 245760,
+      "queue_drop_blocks": 0,
+      "queue_drop_samples": 0,
+      "elapsed_ns": 999594792,
+      "producer_wakes_at_least_1ms_late": 4,
+      "max_wake_lateness_ns": 2717188
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+sync=1 DlFreq=2584 DlBw=5 DlMCS=22 DlTpt=39.460693 dschNum=1809 dschErr=0 ssfn=4204205 Noise0=-17683 Noise1=-17683 RSSI0=-17659 RSSI1=8 RSRP0=-17662 RSRP1=-17659
+07-30 22:36:46.522 F/DUSS57  (  249): V5 fSINR 2, DlMCS 22, DlTpt 39.460693, DlFreq 2584, DlBw 5, dschNum 1809, dschErr 0, Noise0 -17683, Noise1 -17683, RSSI0 -17659, RSSI1 8, RSRP0 -17662, RSRP1 -17659, sync 1, errRemain 0, dist 0, h 0, ssfn 4026ad

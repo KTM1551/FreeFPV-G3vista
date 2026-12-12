@@ -1,0 +1,10 @@
+{
+  "stage": "vista-cold-start-v1-off",
+  "logged_utc": "2026-12-11T23:38:02.291Z",
+  "operator_report": "Vista cold-started; V1 stayed off",
+  "raw_iq_recorded": false,
+  "g3_video_planes": {
+    "0": "disabled",
+    "1": "disabled"
+  }
+}

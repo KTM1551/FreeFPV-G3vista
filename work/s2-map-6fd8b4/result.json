@@ -1,0 +1,1790 @@
+{
+  "method": {
+    "reproduce": "sh work/s2-map-6fd8b4/reproduce.sh (from repository root; writes a new work directory)",
+    "layout": "s2 lane 0; no IQ concatenation; sample numbers relative to original file",
+    "discovery": "captures/vista_mcs22/s_01.iq",
+    "validation": "captures/vista_mcs22/s_02.iq through s_12.iq",
+    "transfer": "captures/rosetta1; same documented layout; control/timing only",
+    "control": "Matched pilot height .35, three integer offsets; slot CFO, pilot-qualified inverse_wide_channel; negative primary signs vote, branch 0 predicts 74 other branch bits; symbol 1 rolled by chips-per-row mod 111. Natural-primary keeps 8 of 10 tones; natural-all keeps every tone. All comparisons keep I,Q and original Gold seed.",
+    "passband": "sym1 signs predicted from sym0 alone, conditioned on sym0 nonzero message and zero branch errors; 12 consecutive 100-tone bands -600..-1, +1..600. Pilot correlations: 14 windows [-700,-600) through [600,700); odd comb sites predicted by interpolating even sites. Flat-rail test uses exact raw lane codes.",
+    "data": "Both early words identical, nonzero message, zero branch errors, no CRC or positive sign threshold used for map tests. 4 grant-slot late rows then 6 adjacent-slot nonpilot rows on same file. Small unsegmented packets use 4. Per-slot pilot and per-100-bin gain/noise from known control. Full-buffer RV0. Natural maps use each in-table grant MCS and both TBS selectors; side maps use their own MCS and selector 2.",
+    "equations": "counts[branch][all or strongest quartile][total, correct, reversed time order correct, shifted Gold correct]; 3 stride checks or extended short_checks (all constant-one GF(2) multipliers through degree 8, total weight <=10); checks share bits. No iid significance claims. Quartiles stratified by block, branch and tap set.",
+    "forecast": "Remove 10 of each 100 negative-side data tones (-700..-1) across all ten rows before decode. Require original full integrity checks, forward-encode payload excluding tails, and predict the withheld RF signs.",
+    "field_limits": "Offline archive transfer; historical files previously studied. No media inference solely from length. No phase/polarity/CRC parameter search. Receivable frequency extent is channel- and capture-dependent."
+  },
+  "control": {
+    "discovery": {
+      "files": 1,
+      "pilot_slots": 9,
+      "early_rows": 17,
+      "models": {
+        "existing": {
+          "zero_branch_errors": 7,
+          "mean_held_positive_on_existing_zero_branch_rows": 0.7831845238095239
+        },
+        "natural-primary": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": 0.49255952380952384
+        },
+        "natural-all": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": 0.4873809523809523
+        }
+      },
+      "existing_frozen_positive_gate_and_conv": 0,
+      "existing_crc_zero_among_zero_branch": 7,
+      "distinct_files_with_zero_branch": 1,
+      "held_symbol1_slots": 3,
+      "rails_fraction_range": [
+        0.000634765625,
+        0.000634765625
+      ],
+      "symbol1_prediction_on_1": [
+        {
+          "correct": 474,
+          "total": 480,
+          "fraction": 0.9875
+        },
+        {
+          "correct": 468,
+          "total": 480,
+          "fraction": 0.975
+        },
+        {
+          "correct": 465,
+          "total": 480,
+          "fraction": 0.96875
+        },
+        {
+          "correct": 466,
+          "total": 480,
+          "fraction": 0.9708333333333333
+        },
+        {
+          "correct": 455,
+          "total": 480,
+          "fraction": 0.9479166666666666
+        },
+        {
+          "correct": 438,
+          "total": 480,
+          "fraction": 0.9125
+        },
+        {
+          "correct": 425,
+          "total": 480,
+          "fraction": 0.8854166666666666
+        },
+        {
+          "correct": 417,
+          "total": 480,
+          "fraction": 0.86875
+        },
+        {
+          "correct": 409,
+          "total": 480,
+          "fraction": 0.8520833333333333
+        },
+        {
+          "correct": 380,
+          "total": 480,
+          "fraction": 0.7916666666666666
+        },
+        {
+          "correct": 349,
+          "total": 480,
+          "fraction": 0.7270833333333333
+        },
+        {
+          "correct": 235,
+          "total": 480,
+          "fraction": 0.4895833333333333
+        }
+      ],
+      "symbol1_prediction_on_2": [
+        {
+          "correct": 257,
+          "total": 480,
+          "fraction": 0.5354166666666667
+        },
+        {
+          "correct": 245,
+          "total": 480,
+          "fraction": 0.5104166666666666
+        },
+        {
+          "correct": 227,
+          "total": 480,
+          "fraction": 0.47291666666666665
+        },
+        {
+          "correct": 250,
+          "total": 480,
+          "fraction": 0.5208333333333334
+        },
+        {
+          "correct": 237,
+          "total": 480,
+          "fraction": 0.49375
+        },
+        {
+          "correct": 237,
+          "total": 480,
+          "fraction": 0.49375
+        },
+        {
+          "correct": 248,
+          "total": 480,
+          "fraction": 0.5166666666666667
+        },
+        {
+          "correct": 261,
+          "total": 480,
+          "fraction": 0.54375
+        },
+        {
+          "correct": 243,
+          "total": 480,
+          "fraction": 0.50625
+        },
+        {
+          "correct": 228,
+          "total": 480,
+          "fraction": 0.475
+        },
+        {
+          "correct": 221,
+          "total": 480,
+          "fraction": 0.46041666666666664
+        },
+        {
+          "correct": 232,
+          "total": 480,
+          "fraction": 0.48333333333333334
+        }
+      ],
+      "pilot_held_comb_median_by_100_bin": [
+        0.9649868792383126,
+        0.9722867989379239,
+        0.9421012686250264,
+        0.963974996896657,
+        0.9154212671550194,
+        0.9443660900033276,
+        0.9273807334468449,
+        0.9413086323318633,
+        0.9001522765875506,
+        0.7965160997143225,
+        0.8510635924755039,
+        0.6181119704569299,
+        0.15611516105896728,
+        0.23503569010499942
+      ],
+      "early_local_order_count": {
+        "64": 67,
+        "16": 5
+      },
+      "early_local_held_evm_le_point1": 0,
+      "no_rail_pilot_and_target": []
+    },
+    "validation": {
+      "files": 11,
+      "pilot_slots": 55,
+      "early_rows": 106,
+      "models": {
+        "existing": {
+          "zero_branch_errors": 40,
+          "mean_held_positive_on_existing_zero_branch_rows": 0.7902864583333333
+        },
+        "natural-primary": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": 0.4965104166666666
+        },
+        "natural-all": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": 0.5008958333333333
+        }
+      },
+      "existing_frozen_positive_gate_and_conv": 0,
+      "existing_crc_zero_among_zero_branch": 40,
+      "distinct_files_with_zero_branch": 8,
+      "held_symbol1_slots": 18,
+      "rails_fraction_range": [
+        0.0001220703125,
+        0.0028106689453125
+      ],
+      "symbol1_prediction_on_1": [
+        {
+          "correct": 2826,
+          "total": 2880,
+          "fraction": 0.98125
+        },
+        {
+          "correct": 2816,
+          "total": 2880,
+          "fraction": 0.9777777777777777
+        },
+        {
+          "correct": 2792,
+          "total": 2880,
+          "fraction": 0.9694444444444444
+        },
+        {
+          "correct": 2787,
+          "total": 2880,
+          "fraction": 0.9677083333333333
+        },
+        {
+          "correct": 2745,
+          "total": 2880,
+          "fraction": 0.953125
+        },
+        {
+          "correct": 2674,
+          "total": 2880,
+          "fraction": 0.9284722222222223
+        },
+        {
+          "correct": 2646,
+          "total": 2880,
+          "fraction": 0.91875
+        },
+        {
+          "correct": 2548,
+          "total": 2880,
+          "fraction": 0.8847222222222222
+        },
+        {
+          "correct": 2438,
+          "total": 2880,
+          "fraction": 0.8465277777777778
+        },
+        {
+          "correct": 2314,
+          "total": 2880,
+          "fraction": 0.8034722222222223
+        },
+        {
+          "correct": 2043,
+          "total": 2880,
+          "fraction": 0.709375
+        },
+        {
+          "correct": 1568,
+          "total": 2880,
+          "fraction": 0.5444444444444444
+        }
+      ],
+      "symbol1_prediction_on_2": [
+        {
+          "correct": 1441,
+          "total": 2880,
+          "fraction": 0.5003472222222223
+        },
+        {
+          "correct": 1436,
+          "total": 2880,
+          "fraction": 0.4986111111111111
+        },
+        {
+          "correct": 1425,
+          "total": 2880,
+          "fraction": 0.4947916666666667
+        },
+        {
+          "correct": 1415,
+          "total": 2880,
+          "fraction": 0.4913194444444444
+        },
+        {
+          "correct": 1442,
+          "total": 2880,
+          "fraction": 0.5006944444444444
+        },
+        {
+          "correct": 1443,
+          "total": 2880,
+          "fraction": 0.5010416666666667
+        },
+        {
+          "correct": 1406,
+          "total": 2880,
+          "fraction": 0.48819444444444443
+        },
+        {
+          "correct": 1398,
+          "total": 2880,
+          "fraction": 0.48541666666666666
+        },
+        {
+          "correct": 1396,
+          "total": 2880,
+          "fraction": 0.4847222222222222
+        },
+        {
+          "correct": 1510,
+          "total": 2880,
+          "fraction": 0.5243055555555556
+        },
+        {
+          "correct": 1437,
+          "total": 2880,
+          "fraction": 0.49895833333333334
+        },
+        {
+          "correct": 1428,
+          "total": 2880,
+          "fraction": 0.49583333333333335
+        }
+      ],
+      "pilot_held_comb_median_by_100_bin": [
+        0.9664129099527927,
+        0.9649697788763862,
+        0.9551042035477055,
+        0.9698123162516652,
+        0.9390592728915632,
+        0.9460711900807566,
+        0.9379968526554472,
+        0.9252079765610215,
+        0.9111432354742417,
+        0.8404842818854634,
+        0.8616449001870758,
+        0.6409045680151153,
+        0.18143678194057913,
+        0.28493678113815624
+      ],
+      "early_local_order_count": {
+        "64": 357,
+        "16": 73,
+        "4": 2
+      },
+      "early_local_held_evm_le_point1": 0,
+      "no_rail_pilot_and_target": [
+        {
+          "path": "captures/vista_mcs22/s_05.iq",
+          "start": 100906,
+          "negative": {
+            "correct": 932,
+            "total": 960,
+            "fraction": 0.9708333333333333
+          },
+          "positive": {
+            "correct": 762,
+            "total": 960,
+            "fraction": 0.79375
+          },
+          "positive_501_to_600": {
+            "correct": 85,
+            "total": 160,
+            "fraction": 0.53125
+          }
+        }
+      ]
+    },
+    "rosetta": {
+      "files": 10,
+      "pilot_slots": 1,
+      "early_rows": 2,
+      "models": {
+        "existing": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": null
+        },
+        "natural-primary": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": null
+        },
+        "natural-all": {
+          "zero_branch_errors": 0,
+          "mean_held_positive_on_existing_zero_branch_rows": null
+        }
+      },
+      "existing_frozen_positive_gate_and_conv": 0,
+      "existing_crc_zero_among_zero_branch": 0,
+      "distinct_files_with_zero_branch": 0,
+      "held_symbol1_slots": 0,
+      "rails_fraction_range": [
+        0.0014495849609375,
+        0.0020263671875
+      ],
+      "no_rail_pilot_and_target": []
+    }
+  },
+  "data": {
+    "discovery": {
+      "files": 1,
+      "pairs": 3,
+      "equations": [
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 6,
+          "n": 1,
+          "counts": [
+            [
+              [
+                21846,
+                11031,
+                11061,
+                11027
+              ],
+              [
+                5470,
+                2820,
+                2772,
+                2739
+              ]
+            ],
+            [
+              [
+                21846,
+                10906,
+                10981,
+                10860
+              ],
+              [
+                5467,
+                2714,
+                2744,
+                2649
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 22,
+          "n": 3,
+          "counts": [
+            [
+              [
+                39177,
+                19689,
+                19558,
+                19657
+              ],
+              [
+                9830,
+                4969,
+                4971,
+                4795
+              ]
+            ],
+            [
+              [
+                53940,
+                27186,
+                26761,
+                27080
+              ],
+              [
+                13506,
+                6811,
+                6715,
+                6772
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 6,
+          "n": 1,
+          "counts": [
+            [
+              [
+                19158,
+                9749,
+                9617,
+                9605
+              ],
+              [
+                4799,
+                2470,
+                2418,
+                2424
+              ]
+            ],
+            [
+              [
+                19158,
+                9625,
+                9566,
+                9562
+              ],
+              [
+                4798,
+                2424,
+                2431,
+                2421
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 22,
+          "n": 3,
+          "counts": [
+            [
+              [
+                58716,
+                29454,
+                29273,
+                29382
+              ],
+              [
+                14718,
+                7410,
+                7380,
+                7402
+              ]
+            ],
+            [
+              [
+                71784,
+                35889,
+                35978,
+                36136
+              ],
+              [
+                17972,
+                8964,
+                9016,
+                9086
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "negative",
+          "selector": 2,
+          "mcs": 6,
+          "n": 1,
+          "counts": [
+            [
+              [
+                376,
+                313,
+                189,
+                185
+              ],
+              [
+                94,
+                91,
+                49,
+                35
+              ]
+            ],
+            [
+              [
+                164,
+                120,
+                88,
+                81
+              ],
+              [
+                42,
+                38,
+                26,
+                25
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                768,
+                610,
+                378,
+                367
+              ],
+              [
+                196,
+                187,
+                98,
+                71
+              ]
+            ],
+            [
+              [
+                196,
+                146,
+                104,
+                99
+              ],
+              [
+                52,
+                48,
+                32,
+                29
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "negative",
+          "selector": 2,
+          "mcs": 22,
+          "n": 2,
+          "counts": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                2220,
+                1109,
+                1086,
+                1093
+              ],
+              [
+                560,
+                279,
+                283,
+                269
+              ]
+            ],
+            [
+              [
+                2220,
+                1089,
+                1088,
+                1121
+              ],
+              [
+                560,
+                275,
+                266,
+                270
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "positive",
+          "selector": 2,
+          "mcs": 22,
+          "n": 3,
+          "counts": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                1338,
+                646,
+                660,
+                635
+              ],
+              [
+                336,
+                180,
+                174,
+                157
+              ]
+            ],
+            [
+              [
+                2178,
+                1094,
+                1085,
+                1061
+              ],
+              [
+                546,
+                274,
+                290,
+                268
+              ]
+            ]
+          ]
+        }
+      ],
+      "complete": [
+        {
+          "path": "captures/vista_mcs22/s_01.iq",
+          "start": 100928,
+          "side": "negative",
+          "mcs": 6,
+          "tbs_bits": 6328,
+          "payload_bytes": 791,
+          "payload_file": "212df720e8f75e9b23bdbd306571a4bad726be8c71b497a2eacab5196bc1ee51.bin",
+          "sha256": "212df720e8f75e9b23bdbd306571a4bad726be8c71b497a2eacab5196bc1ee51",
+          "cb_passes": [
+            true,
+            true
+          ],
+          "tb_crc": true
+        }
+      ],
+      "large_trials": 5,
+      "large_mcs": {
+        "22": 5
+      },
+      "large_iterative_cb_pass": 0,
+      "large_erasure_cb_pass": 0,
+      "large_cb_total": 30,
+      "large_complete": 0
+    },
+    "validation": {
+      "files": 11,
+      "pairs": 18,
+      "equations": [
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 2,
+          "n": 3,
+          "counts": [
+            [
+              [
+                25281,
+                12546,
+                12543,
+                12568
+              ],
+              [
+                6337,
+                3191,
+                3109,
+                3160
+              ]
+            ],
+            [
+              [
+                25281,
+                12670,
+                12466,
+                12710
+              ],
+              [
+                6329,
+                3187,
+                3139,
+                3252
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 6,
+          "n": 2,
+          "counts": [
+            [
+              [
+                43692,
+                21835,
+                21754,
+                21941
+              ],
+              [
+                10935,
+                5461,
+                5418,
+                5515
+              ]
+            ],
+            [
+              [
+                43692,
+                21927,
+                21905,
+                21831
+              ],
+              [
+                10944,
+                5455,
+                5459,
+                5514
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 16,
+          "n": 2,
+          "counts": [
+            [
+              [
+                20690,
+                10283,
+                10431,
+                10407
+              ],
+              [
+                5186,
+                2531,
+                2640,
+                2606
+              ]
+            ],
+            [
+              [
+                23810,
+                11753,
+                11739,
+                11885
+              ],
+              [
+                5966,
+                2986,
+                2954,
+                2909
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 18,
+          "n": 1,
+          "counts": [
+            [
+              [
+                5740,
+                2814,
+                2934,
+                2853
+              ],
+              [
+                1440,
+                698,
+                722,
+                713
+              ]
+            ],
+            [
+              [
+                5745,
+                2890,
+                2859,
+                2820
+              ],
+              [
+                1440,
+                741,
+                745,
+                697
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 21,
+          "n": 1,
+          "counts": [
+            [
+              [
+                18672,
+                9325,
+                9325,
+                9315
+              ],
+              [
+                4679,
+                2307,
+                2336,
+                2314
+              ]
+            ],
+            [
+              [
+                23262,
+                11630,
+                11727,
+                11558
+              ],
+              [
+                5823,
+                2935,
+                2901,
+                2893
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 1,
+          "mcs": 22,
+          "n": 10,
+          "counts": [
+            [
+              [
+                130590,
+                65228,
+                65109,
+                65198
+              ],
+              [
+                32763,
+                16370,
+                16268,
+                16269
+              ]
+            ],
+            [
+              [
+                179800,
+                89815,
+                89896,
+                90369
+              ],
+              [
+                45035,
+                22449,
+                22432,
+                22663
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 2,
+          "n": 3,
+          "counts": [
+            [
+              [
+                22401,
+                11182,
+                11201,
+                11271
+              ],
+              [
+                5612,
+                2756,
+                2790,
+                2789
+              ]
+            ],
+            [
+              [
+                22401,
+                11212,
+                11180,
+                11286
+              ],
+              [
+                5611,
+                2834,
+                2793,
+                2796
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 6,
+          "n": 2,
+          "counts": [
+            [
+              [
+                38316,
+                19211,
+                19118,
+                19107
+              ],
+              [
+                9594,
+                4859,
+                4799,
+                4783
+              ]
+            ],
+            [
+              [
+                38316,
+                19270,
+                19104,
+                19208
+              ],
+              [
+                9599,
+                4815,
+                4785,
+                4802
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 16,
+          "n": 2,
+          "counts": [
+            [
+              [
+                26576,
+                13274,
+                13172,
+                13240
+              ],
+              [
+                6659,
+                3361,
+                3366,
+                3240
+              ]
+            ],
+            [
+              [
+                32256,
+                16298,
+                16098,
+                15970
+              ],
+              [
+                8076,
+                4115,
+                3991,
+                4059
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 18,
+          "n": 1,
+          "counts": [
+            [
+              [
+                7165,
+                3601,
+                3590,
+                3532
+              ],
+              [
+                1795,
+                907,
+                903,
+                891
+              ]
+            ],
+            [
+              [
+                7815,
+                3866,
+                3961,
+                3923
+              ],
+              [
+                1962,
+                987,
+                1000,
+                991
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 21,
+          "n": 1,
+          "counts": [
+            [
+              [
+                20646,
+                10390,
+                10329,
+                10276
+              ],
+              [
+                5177,
+                2624,
+                2542,
+                2560
+              ]
+            ],
+            [
+              [
+                24708,
+                12476,
+                12230,
+                12341
+              ],
+              [
+                6189,
+                3148,
+                3082,
+                3069
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "natural",
+          "selector": 2,
+          "mcs": 22,
+          "n": 10,
+          "counts": [
+            [
+              [
+                195720,
+                98432,
+                98304,
+                97698
+              ],
+              [
+                49057,
+                24638,
+                24576,
+                24400
+              ]
+            ],
+            [
+              [
+                239280,
+                119571,
+                119467,
+                119641
+              ],
+              [
+                59917,
+                30043,
+                29866,
+                30054
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "negative",
+          "selector": 2,
+          "mcs": 6,
+          "n": 2,
+          "counts": [
+            [
+              [
+                752,
+                486,
+                363,
+                400
+              ],
+              [
+                188,
+                139,
+                91,
+                100
+              ]
+            ],
+            [
+              [
+                328,
+                210,
+                164,
+                162
+              ],
+              [
+                84,
+                63,
+                45,
+                40
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                1536,
+                989,
+                768,
+                787
+              ],
+              [
+                392,
+                281,
+                195,
+                200
+              ]
+            ],
+            [
+              [
+                392,
+                254,
+                192,
+                198
+              ],
+              [
+                104,
+                77,
+                53,
+                50
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "negative",
+          "selector": 2,
+          "mcs": 21,
+          "n": 1,
+          "counts": [
+            [
+              [
+                24,
+                11,
+                14,
+                11
+              ],
+              [
+                6,
+                5,
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                184,
+                94,
+                96,
+                90
+              ],
+              [
+                46,
+                22,
+                24,
+                26
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                2316,
+                1146,
+                1158,
+                1188
+              ],
+              [
+                580,
+                302,
+                295,
+                301
+              ]
+            ],
+            [
+              [
+                1466,
+                740,
+                743,
+                709
+              ],
+              [
+                368,
+                200,
+                203,
+                181
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "negative",
+          "selector": 2,
+          "mcs": 22,
+          "n": 10,
+          "counts": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                11100,
+                5474,
+                5467,
+                5566
+              ],
+              [
+                2800,
+                1383,
+                1381,
+                1412
+              ]
+            ],
+            [
+              [
+                11100,
+                5585,
+                5627,
+                5591
+              ],
+              [
+                2800,
+                1426,
+                1439,
+                1424
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "positive",
+          "selector": 2,
+          "mcs": 2,
+          "n": 3,
+          "counts": [
+            [
+              [
+                63,
+                22,
+                29,
+                36
+              ],
+              [
+                18,
+                6,
+                9,
+                9
+              ]
+            ],
+            [
+              [
+                60,
+                32,
+                25,
+                29
+              ],
+              [
+                15,
+                7,
+                6,
+                7
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                2499,
+                1249,
+                1240,
+                1261
+              ],
+              [
+                648,
+                339,
+                325,
+                330
+              ]
+            ],
+            [
+              [
+                1950,
+                996,
+                980,
+                1024
+              ],
+              [
+                495,
+                273,
+                251,
+                246
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "positive",
+          "selector": 2,
+          "mcs": 16,
+          "n": 2,
+          "counts": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                520,
+                268,
+                268,
+                256
+              ],
+              [
+                132,
+                69,
+                62,
+                68
+              ]
+            ],
+            [
+              [
+                748,
+                384,
+                379,
+                366
+              ],
+              [
+                188,
+                103,
+                92,
+                96
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "positive",
+          "selector": 2,
+          "mcs": 18,
+          "n": 1,
+          "counts": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ]
+        },
+        {
+          "map": "positive",
+          "selector": 2,
+          "mcs": 22,
+          "n": 10,
+          "counts": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "short_checks": [
+            [
+              [
+                4460,
+                2252,
+                2222,
+                2224
+              ],
+              [
+                1120,
+                560,
+                535,
+                551
+              ]
+            ],
+            [
+              [
+                7260,
+                3615,
+                3643,
+                3531
+              ],
+              [
+                1820,
+                890,
+                887,
+                914
+              ]
+            ]
+          ]
+        }
+      ],
+      "complete": [
+        {
+          "path": "captures/vista_mcs22/s_06.iq",
+          "start": 70181,
+          "side": "negative",
+          "mcs": 6,
+          "tbs_bits": 6328,
+          "payload_bytes": 791,
+          "payload_file": "fab0fd6e3bafba845ad5ff29c7ea7698ddeddedb333d01d3f5e4a625f10034de.bin",
+          "sha256": "fab0fd6e3bafba845ad5ff29c7ea7698ddeddedb333d01d3f5e4a625f10034de",
+          "cb_passes": [
+            true,
+            true
+          ],
+          "tb_crc": true
+        }
+      ],
+      "large_trials": 22,
+      "large_mcs": {
+        "22": 20,
+        "21": 1,
+        "18": 1
+      },
+      "large_iterative_cb_pass": 0,
+      "large_erasure_cb_pass": 0,
+      "large_cb_total": 131,
+      "large_complete": 0
+    }
+  },
+  "forecast": [
+    {
+      "path": "captures/vista_mcs22/s_01.iq",
+      "start": 100928,
+      "decoded": true,
+      "cb_crc": [
+        true,
+        true
+      ],
+      "tb_crc": true,
+      "cb_ones": [
+        260,
+        190
+      ],
+      "sha256": "212df720e8f75e9b23bdbd306571a4bad726be8c71b497a2eacab5196bc1ee51",
+      "negative_minus600_to_minus1": {
+        "correct": 1145,
+        "total": 1198,
+        "fraction": 0.9557595993322203
+      },
+      "natural_minus600_to_minus1": {
+        "correct": 585,
+        "total": 1200,
+        "fraction": 0.4875
+      },
+      "negative_all_held": {
+        "correct": 1343,
+        "total": 1398,
+        "fraction": 0.9606580829756796
+      }
+    },
+    {
+      "path": "captures/vista_mcs22/s_06.iq",
+      "start": 70181,
+      "decoded": true,
+      "cb_crc": [
+        true,
+        true
+      ],
+      "tb_crc": true,
+      "cb_ones": [
+        286,
+        226
+      ],
+      "sha256": "fab0fd6e3bafba845ad5ff29c7ea7698ddeddedb333d01d3f5e4a625f10034de",
+      "negative_minus600_to_minus1": {
+        "correct": 1141,
+        "total": 1198,
+        "fraction": 0.9524207011686143
+      },
+      "natural_minus600_to_minus1": {
+        "correct": 593,
+        "total": 1200,
+        "fraction": 0.49416666666666664
+      },
+      "negative_all_held": {
+        "correct": 1337,
+        "total": 1398,
+        "fraction": 0.9563662374821174
+      }
+    },
+    {
+      "path": "captures/vista_mcs22/s_12.iq",
+      "start": 39429,
+      "decoded": false,
+      "cb_crc": [
+        false,
+        false
+      ],
+      "tb_crc": false,
+      "cb_ones": [
+        1590,
+        1305
+      ]
+    }
+  ]
+}

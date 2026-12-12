@@ -1,0 +1,253 @@
+{
+  "firmware": "work/g3-sparrow2-plaintext-20261210T200248Z/dsp_BLLK.bin",
+  "logical_type1_bytes": 179872,
+  "provisional_candidates": 62646,
+  "unique_32bit_masked_keys": 11859,
+  "kinds": {
+    "x1622-16-exact-label": 28235,
+    "x1622-32-zero-low8-hint": 27290,
+    "x1622-f4xx-fbxx-packet-control": 6263,
+    "x1622-3dxx-packet-control": 858
+  },
+  "top_families": [
+    [
+      "undef",
+      9295
+    ],
+    [
+      "x1622-f4xx-fbxx-packet-control",
+      6263
+    ],
+    [
+      "SQ.nop",
+      4584
+    ],
+    [
+      "SC.cmps{eq}",
+      3392
+    ],
+    [
+      "LS0.ld{b}",
+      2514
+    ],
+    [
+      "LS0.ld{b,u}",
+      1976
+    ],
+    [
+      "LS1.st{b}",
+      1963
+    ],
+    [
+      "SC.mov",
+      1887
+    ],
+    [
+      "LS0.modr",
+      1614
+    ],
+    [
+      "LS1.ld{b}",
+      1593
+    ],
+    [
+      "SQ.call{t}",
+      1527
+    ],
+    [
+      "SQ.brr{t}",
+      1489
+    ],
+    [
+      "LS1.ld{b,u}",
+      1105
+    ],
+    [
+      "A.S.add",
+      1098
+    ],
+    [
+      "x1622-3dxx-packet-control",
+      858
+    ],
+    [
+      "LS0.ld{dw}",
+      795
+    ],
+    [
+      "LS0.st{b}",
+      781
+    ],
+    [
+      "SC.cmps{neq}",
+      758
+    ],
+    [
+      "A.S.clr",
+      757
+    ],
+    [
+      "A.S.shift{dw,ar}",
+      606
+    ],
+    [
+      "M0.cmp{dw,eq}",
+      577
+    ],
+    [
+      "SC.cmps{gt}",
+      544
+    ],
+    [
+      "A.S.mov",
+      538
+    ],
+    [
+      "SC.cmps{lt}",
+      507
+    ],
+    [
+      "LS0.ld{w}",
+      499
+    ],
+    [
+      "A.L.copy",
+      483
+    ],
+    [
+      "LS0.ld{2w}",
+      469
+    ],
+    [
+      "LS0.st{dw}",
+      469
+    ],
+    [
+      "A.L.mov",
+      412
+    ],
+    [
+      "M0.cmp{dw,neq}",
+      404
+    ],
+    [
+      "A.S.sub",
+      368
+    ],
+    [
+      "SQ.bkrep",
+      353
+    ],
+    [
+      "A.L.tst{bit}",
+      351
+    ],
+    [
+      "SQ.brr",
+      330
+    ],
+    [
+      "A.L.clr",
+      309
+    ],
+    [
+      "SQ.ret",
+      296
+    ],
+    [
+      "LS0.st{2dw}",
+      280
+    ],
+    [
+      "LS0.ld{2dw}",
+      276
+    ],
+    [
+      "A.S.shift{dw,lg}",
+      274
+    ],
+    [
+      "LS0.st{w}",
+      267
+    ]
+  ],
+  "validated_brr_displacement_candidates": 1536,
+  "compatibility_warning": "The public corpus is X1622. X1643 labels are hypotheses; XC4500 results are compatibility statistics only. A brr candidate-relative address is not a recovered control-flow edge."
+}
+type1@0x000224c0 0883       x1622-16-exact-label: SC.ands r0,r3,r0
+type1@0x000224c2 5c90       x1622-16-exact-label: LS0.modr (r1)+#0x10
+type1@0x000224c4 0200       x1622-16-exact-label: SC.cmps{eq} r0,#0x4,prs0
+type1@0x000224c6 cfea 3d11  x1622-32-zero-low8-hint: A.L.mov{u} #0x0,a13 low8=0x11 UNKNOWN vliw_next=1
+type1@0x000224ca 3c1f       x1622-16-exact-label: SQ.ret
+type1@0x000224cc 5c10       x1622-16-exact-label: LS0.modr (r1)+#0x0
+type1@0x000224ce e01e 0fb1  x1622-32-zero-low8-hint: LS1.ld{b,u} (r0)+#-0x2,a3h,?prs0 low8=0xb1 UNKNOWN vliw_next=1
+type1@0x000224d2 300e       x1622-16-exact-label: SQ.brr 0x2,?prg2
+type1@0x000224d4 8dec 8606  x1622-32-zero-low8-hint: A.S.clr a6 low8=0x06 UNKNOWN
+type1@0x000224d8 a738 49e6  x1622-32-zero-low8-hint: LS1.ld{b} (r0)+#-0x1E,modu2h low8=0xe6 UNKNOWN
+type1@0x000224dc c73a 1610  x1622-32-zero-low8-hint: LS0.ld{b} (r0)+#-0x14,r5h low8=0x10 UNKNOWN vliw_next=1
+type1@0x000224e0 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224e2 204a       x1622-16-exact-label: A.L.copy a10,a4
+type1@0x000224e4 f390 2961  x1622-32-zero-low8-hint: LS1.ld{b} (r0)-,a10h,?prs3 low8=0x61 UNKNOWN vliw_next=1
+type1@0x000224e8 b3c8 0440  x1622-32-zero-low8-hint: LS1.st{b} a1h,(g0+r0),?prs3 low8=0x40 UNKNOWN
+type1@0x000224ec 5c84       x1622-16-exact-label: LS0.modr (r0)+#0x14
+type1@0x000224ee 3d08       x1622-3dxx-packet-control: x1622-3dxx-packet-control
+type1@0x000224f0 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224f2 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224f4 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224f6 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224f8 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224fa 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224fc 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x000224fe 5e63       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x00022500 4593       x1622-16-exact-label: LS0.ld{dw} (r1)+s0,a8l
+type1@0x00022502 8717 4a52  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x1C,b2l low8=0x52 UNKNOWN
+type1@0x00022506 5e23       x1622-16-exact-label: LS0.pushd{2dw} g0,g1
+type1@0x00022508 0489       x1622-16-exact-label: SC.cmps{eq} r1,#-0x7,prs1
+type1@0x0002250a d800 0726  x1622-32-zero-low8-hint: SQ.bkrep #0x0,0x1C low8=0x26 UNKNOWN vliw_next=1
+type1@0x0002250e 8719 4513  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#-0x1E,b1l low8=0x13 UNKNOWN
+type1@0x00022512 8715 c493  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x10,d1l low8=0x93 UNKNOWN
+type1@0x00022516 8714 4a52  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x14,b2h low8=0x52 UNKNOWN
+type1@0x0002251a 3810       x1622-16-exact-label: undef 0x3810
+type1@0x0002251c 4515       x1622-16-exact-label: LS0.ld{w} (r1)-,a9l
+type1@0x0002251e c733 db6b  x1622-32-zero-low8-hint: LS0.ld{b,u} (r0)+#0x0E, low8=0x6b UNKNOWN vliw_next=1
+type1@0x00022522 0001       x1622-16-exact-label: SC.cmps{eq} r1,#0x0,prs0
+type1@0x00022524 f800       x1622-f4xx-fbxx-packet-control: x1622-f4xx-fbxx-packet-control
+type1@0x00022526 3c1f       x1622-16-exact-label: SQ.ret
+type1@0x00022528 5c10       x1622-16-exact-label: LS0.modr (r1)+#0x0
+type1@0x0002252a e01e 8737  x1622-32-zero-low8-hint: LS1.ld{b,u} (r0)+#-0x2,c1h,?prs0 low8=0x37 UNKNOWN vliw_next=1
+type1@0x0002252e 5c04       x1622-16-exact-label: LS0.modr (r0)+#0x4
+type1@0x00022530 0aa6       x1622-16-exact-label: SC.mov #0x14,r6
+type1@0x00022532 c728 3d53  x1622-32-zero-low8-hint: undef 0x87283D00 low8=0x53 UNKNOWN vliw_next=1
+type1@0x00022536 3801       x1622-16-exact-label: undef 0x3801
+type1@0x00022538 79e6       x1622-16-exact-label: M0.cmp{dw,neq} a6,#-0x2,prg0
+type1@0x0002253a c73a 5c90  x1622-32-zero-low8-hint: LS0.ld{b} (r0)+#-0x18, low8=0x90 UNKNOWN vliw_next=1
+type1@0x0002253e 4dbf       x1622-16-exact-label: LS0.st{dw} a11,(r3)+s0
+type1@0x00022540 3d10       x1622-3dxx-packet-control: x1622-3dxx-packet-control
+type1@0x00022542 2092       x1622-16-exact-label: A.L.copy a2,a9
+type1@0x00022544 13a1       x1622-16-exact-label: A.S.add a1,#0x0A,a1
+type1@0x00022546 0642       x1622-16-exact-label: SC.cmps{gt} r2,#-0x4,prs0
+type1@0x00022548 0110       x1622-16-exact-label: SC.cmps{eq} r0,#0x2,prg0
+type1@0x0002254a c9d6 0000  x1622-32-zero-low8-hint: A.M0.cmp{dw,u,eq} a0,#0x0,pra0 low8=0x00 UNKNOWN vliw_next=1
+type1@0x0002254e cbd6 f800  x1622-32-zero-low8-hint: A.M1.cmp{dw,u,lt} a0,#0x30,pra0i2 low8=0x00 UNKNOWN vliw_next=1
+type1@0x00022552 20b6       x1622-16-exact-label: A.L.copy a6,a11
+type1@0x00022554 0ee2       x1622-16-exact-label: SC.mov r2,g6
+type1@0x00022556 1385       x1622-16-exact-label: A.S.add a5,#0x8,a5
+type1@0x00022558 3d10       x1622-3dxx-packet-control: x1622-3dxx-packet-control
+type1@0x0002255a 20e4       x1622-16-exact-label: A.L.copy a4,a14
+type1@0x0002255c 13d3       x1622-16-exact-label: A.S.add a3,#0x0D,a3
+type1@0x0002255e 0ea0       x1622-16-exact-label: SC.mov r0,g2
+type1@0x00022560 4b27       x1622-16-exact-label: LS0.st{dw} a5,(r2)-
+type1@0x00022562 de2b 8720  x1622-32-zero-low8-hint: undef 0x9E2B8700 low8=0x20 UNKNOWN vliw_next=1
+type1@0x00022566 0ed3       x1622-16-exact-label: SC.mov r3,g5
+type1@0x00022568 13c7       x1622-16-exact-label: A.S.add a7,#0x0C,a7
+type1@0x0002256a 1360       x1622-16-exact-label: A.S.add a0,#0x6,a0
+type1@0x0002256c 9a80 0000  x1622-32-zero-low8-hint: SQ.brr{nt} 0x0,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{nt}', 'displacement': 0, 'candidate_relative_target': 140652, 'relative': True, 'actual_encoding_low8': 0, 'complete_displacement_known': True, 'candidate_boundary_unproven': True, 'predicate_complete': False}
+type1@0x00022570 0004       x1622-16-exact-label: SC.cmps{eq} r4,#0x0,prs0
+type1@0x00022572 f800       x1622-f4xx-fbxx-packet-control: x1622-f4xx-fbxx-packet-control
+type1@0x00022574 0000       x1622-16-exact-label: SC.cmps{eq} r0,#0x0,prs0
+type1@0x00022576 f800       x1622-f4xx-fbxx-packet-control: x1622-f4xx-fbxx-packet-control
+type1@0x00022578 0f01       x1622-16-exact-label: SC.mov a1,r0
+type1@0x0002257a 9aa0 0000  x1622-32-zero-low8-hint: SQ.brr{t} 0x0,?pra0 low8=0x00 UNKNOWN
+  partial-branch={'family': 'SQ.brr{t}', 'displacement': 0, 'candidate_relative_target': 140666, 'relative': True, 'actual_encoding_low8': 0, 'complete_displacement_known': True, 'candidate_boundary_unproven': True, 'predicate_complete': False}
+type1@0x0002257e f800       x1622-f4xx-fbxx-packet-control: x1622-f4xx-fbxx-packet-control

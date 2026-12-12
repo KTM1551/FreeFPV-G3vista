@@ -1,0 +1,27 @@
+<mmsdialog>
+    <childwindow name = "racing_sdr_debug_win" dx="330px" dy="316px" w="405px" h="350px" alignment="top-left" show="false"
+        bgcolor="#000000e0">
+        <menu name = "racing_sdr_debug_menu" class="racing_label_sdr_debug_class" inputmode="MOVE" alignment="center">
+		<menuitem
+                    widget.menubutton.data="BandWidth"
+		    widget.title.text="BandWidth"
+		    widget.value.text="N/A"
+		/>
+		<menuitem
+                    widget.menubutton.data="Mcs"
+		    widget.title.text="Mcs"
+		    widget.value.text="N/A"
+		/>
+		<menuitem
+                    widget.menubutton.data="Harq"
+		    widget.title.text="Harq"
+		    widget.value.text="N/A"
+		/>
+		<menuitem
+                    widget.menubutton.data="Codec Rate"
+		    widget.title.text="Codec Rate"
+		    widget.value.text="N/A"
+		/>
+        </menu>
+    </childwindow>
+</mmsdialog>

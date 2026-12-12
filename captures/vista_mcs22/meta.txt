@@ -1,0 +1,9 @@
+label=vista_mcs22
+mhz=5770.5
+nf=0xa18
+bw=5
+ant=0x04
+fs=30.72e6
+fmt=s2
+date=2026-12-10T01:16:56Z
+link: DlMCS 22 DlFreq 2584 DlBw 5 dschNum 1593 dschErr 0 UlMcs 6, Vista ch2 25mW ~1-2m, V1 goggles linked

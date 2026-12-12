@@ -1,0 +1,16 @@
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/01_pair05.iq lane=0 no-rail-pileup rail=0.0009% near=0.0021% pileup=infx rails/FFT=0.04 rms=628.3 kurtosis=4.044 papr=8.26
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/01_pair05.iq lane=1 no-rail-pileup rail=0.0000% near=0.0012% pileup=0.0x rails/FFT=0.00 rms=618.7 kurtosis=4.020 papr=8.36
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq lane=0 no-rail-pileup rail=0.0000% near=0.0003% pileup=0.0x rails/FFT=0.00 rms=282.5 kurtosis=14.837 papr=33.23
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq lane=1 no-rail-pileup rail=0.0000% near=0.0000% pileup=0.0x rails/FFT=0.00 rms=277.2 kurtosis=16.062 papr=37.77
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq lane=0 no-rail-pileup rail=0.0003% near=0.0006% pileup=infx rails/FFT=0.01 rms=342.1 kurtosis=12.798 papr=23.14
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq lane=1 no-rail-pileup rail=0.0000% near=0.0000% pileup=0.0x rails/FFT=0.00 rms=337.9 kurtosis=13.469 papr=24.21
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/04_pair05.iq lane=0 CLIPPED rail=0.0180% near=0.0308% pileup=73.8x rails/FFT=0.74 rms=376.4 kurtosis=10.626 papr=23.54
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/04_pair05.iq lane=1 CLIPPED rail=0.0223% near=0.0351% pileup=109.5x rails/FFT=0.91 rms=372.1 kurtosis=11.119 papr=23.73
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq lane=0 no-rail-pileup rail=0.0000% near=0.0000% pileup=0.0x rails/FFT=0.00 rms=311.2 kurtosis=14.716 papr=27.18
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq lane=1 no-rail-pileup rail=0.0003% near=0.0006% pileup=infx rails/FFT=0.01 rms=306.4 kurtosis=15.665 papr=32.00
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/06_pair05.iq lane=0 no-rail-pileup rail=0.0003% near=0.0006% pileup=infx rails/FFT=0.01 rms=553.1 kurtosis=5.321 papr=10.29
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/06_pair05.iq lane=1 no-rail-pileup rail=0.0006% near=0.0006% pileup=infx rails/FFT=0.03 rms=543.6 kurtosis=5.300 papr=10.97
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/07_pair05.iq lane=0 no-rail-pileup rail=0.0024% near=0.0122% pileup=15.0x rails/FFT=0.10 rms=357.0 kurtosis=10.364 papr=25.82
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/07_pair05.iq lane=1 no-rail-pileup rail=0.0018% near=0.0119% pileup=12.9x rails/FFT=0.07 rms=352.9 kurtosis=10.843 papr=26.22
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/08_pair05.iq lane=0 no-rail-pileup rail=0.0000% near=0.0000% pileup=0.0x rails/FFT=0.00 rms=332.8 kurtosis=12.003 papr=24.98
+work/g3-vista-heldbatch01-accepted-20261211T000638Z/08_pair05.iq lane=1 no-rail-pileup rail=0.0000% near=0.0000% pileup=0.0x rails/FFT=0.00 rms=327.9 kurtosis=12.741 papr=26.96

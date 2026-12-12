@@ -1,0 +1,2 @@
+2024-07-30 22:25:55.311128 IP6 fe80::1757:ae1a:8cf0:504f > ff02::2: ICMP6, router solicitation, length 8
+

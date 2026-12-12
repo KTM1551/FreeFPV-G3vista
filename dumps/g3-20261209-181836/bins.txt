@@ -1,0 +1,770 @@
+/blackbox:
+total 240
+drwx------  3 root root 4096 1969-12-31 18:00 camera
+drw-------  2 root root 4096 1969-12-31 18:00 codec
+drw-------  2 root root 4096 1969-12-31 18:00 codec_debug_hub
+drwx------  2 root root 4096 2026-12-09 18:14 export_tmp
+drwx------  7 root root 4096 1969-12-31 18:00 flight0001
+drwx------  8 root root 4096 1969-12-31 18:00 flight0002
+drwx------  8 root root 4096 1969-12-31 18:00 flight0003
+drwx------  5 root root 4096 1969-12-31 18:00 flight0004
+drwx------  8 root root 4096 1969-12-31 18:00 flight0005
+drwx------  9 root root 4096 2025-07-06 14:48 flight0006
+drwx------  5 root root 4096 1969-12-31 18:00 flight0007
+drwx------  9 root root 4096 2025-07-06 16:10 flight0008
+drwx------  5 root root 4096 1969-12-31 18:00 flight0009
+drwx------  5 root root 4096 1969-12-31 18:00 flight0010
+drwx------  5 root root 4096 1969-12-31 18:00 flight0011
+drwx------  5 root root 4096 1969-12-31 18:00 flight0012
+drwx------  5 root root 4096 1969-12-31 18:00 flight0013
+drwx------  5 root root 4096 1969-12-31 18:00 flight0014
+drwx------  5 root root 4096 1969-12-31 18:00 flight0015
+drwx------  5 root root 4096 1969-12-31 18:00 flight0016
+drwx------  9 root root 4096 2025-07-06 18:33 flight0017
+drwx------  9 root root 4096 2025-07-06 18:54 flight0018
+drwx------  9 root root 4096 2025-07-08 17:25 flight0019
+drwx------  5 root root 4096 1969-12-31 18:00 flight0020
+drwx------  5 root root 4096 1969-12-31 18:00 flight0021
+drwx------  9 root root 4096 2025-07-12 14:42 flight0022
+drwx------  9 root root 4096 2025-07-12 15:32 flight0023
+drwx------  5 root root 4096 1969-12-31 18:00 flight0024
+drwx------  5 root root 4096 1969-12-31 18:00 flight0025
+drwx------  5 root root 4096 1969-12-31 18:00 flight0026
+drwx------  8 root root 4096 1969-12-31 18:00 flight0027
+drwx------  5 root root 4096 1969-12-31 18:00 flight0028
+drwx------  8 root root 4096 1969-12-31 18:00 flight0029
+drwx------  9 root root 4096 2026-12-06 13:04 flight0030
+drwx------  9 root root 4096 1969-12-31 18:00 flight0031
+drwx------  9 root root 4096 2026-12-06 13:10 flight0032
+drwx------  5 root root 4096 1969-12-31 18:00 flight0033
+drwx------  9 root root 4096 2026-12-06 13:12 flight0034
+drwx------  9 root root 4096 2026-12-06 13:14 flight0035
+drwx------  9 root root 4096 2026-12-06 13:23 flight0036
+drwx------  9 root root 4096 2026-12-06 13:27 flight0037
+drwx------  5 root root 4096 1969-12-31 18:00 flight0038
+drwx------  9 root root 4096 2026-12-06 13:42 flight0039
+drwx------  9 root root 4096 2026-12-06 13:46 flight0040
+drwx------  9 root root 4096 2026-12-06 19:22 flight0041
+drwx------  9 root root 4096 2026-12-06 21:02 flight0042
+drwx------  9 root root 4096 2026-12-07 16:46 flight0043
+drwx------  9 root root 4096 2026-12-09 18:14 flight0044
+drwx------  5 root root 4096 1969-12-31 18:00 flight0045
+drwx------  9 root root 4096 2026-12-09 18:15 flight0046
+-rw-------  1 root root    2 1969-12-31 18:00 flight_latest
+-rw-------  1 root root    1 1969-12-31 18:00 flight_oldest
+drwx------  2 root root 4096 2025-07-01 14:03 flight_record
+drwx------  2 root root 4096 1969-12-31 18:00 info
+drwx------  2 root root 4096 1969-12-31 18:00 lost+found
+drwxrwx-wx 15 root log  4096 2026-12-09 18:17 system
+drwx------  2 root root 4096 1969-12-31 18:00 tags
+drwxr-xr-x  7 root root 4096 2026-12-09 18:15 upgrade
+drw-------  2 root root 4096 1969-12-31 18:00 wl
+drwx------  2 root root 4096 1969-12-31 18:00 wlm_persistent
+
+/system/bin:
+total 94264
+-rwxr-xr-x 1 root shell  5212168 2008-12-31 10:00 Image_k2
+-rwxr-xr-x 1 root shell    68656 2008-12-31 10:00 TAppEncoder
+-rwxr-xr-x 1 root shell    68568 2008-12-31 10:00 aaa_perf_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 acpi -> toybox
+-rwxr-xr-x 1 root shell  1340456 2008-12-31 10:00 adb
+-rwxr-xr-x 1 root shell      626 2008-12-31 10:00 adb_log_compress.sh
+-rwxr-xr-x 1 root shell  1761880 2008-12-31 10:00 adbd
+-rwxr-xr-x 1 root shell    14036 2008-12-31 10:00 aging_test.sh
+-rwxr-xr-x 1 root shell     8365 2008-12-31 10:00 aging_test_configure.sh
+-rwxr-xr-x 1 root shell      528 2008-12-31 10:00 aging_test_lock.sh
+-rwxr-xr-x 1 root shell      691 2008-12-31 10:00 alps_val_adjust.sh
+-rwxr-xr-x 1 root shell     1427 2008-12-31 10:00 amt_data_trans.sh
+-rwxr-xr-x 1 root shell    68384 2008-12-31 10:00 amt_test_cmd
+-rwxr-xr-x 1 root shell    68344 2008-12-31 10:00 as7341_link_test
+-rwxr-xr-x 1 root shell    11089 2008-12-31 10:00 auto_analysis.py
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 base64 -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 basename -> toybox
+-rwxr-xr-x 1 root shell   270872 2008-12-31 10:00 binderDriverInterfaceTest
+-rwxr-xr-x 1 root shell   337112 2008-12-31 10:00 binderLibTest
+-rwxr-xr-x 1 root shell      870 2008-12-31 10:00 bionic_malloc_debug_test_dji_cst.sh
+-rwxr-xr-x 1 root shell    68528 2008-12-31 10:00 blkid
+-rwxr-xr-x 1 root shell   225312 2008-12-31 10:00 blkparse
+-rwxr-xr-x 1 root shell   277748 2008-12-31 10:00 blktrace
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 blockdev -> toybox
+-rwxr-xr-x 1 root shell   204024 2008-12-31 10:00 bluealsa
+-rwxr-xr-x 1 root shell  3560264 2008-12-31 10:00 bluetoothd-main
+-rwxr-xr-x 1 root shell     1489 2008-12-31 10:00 boe_bright_v2.sh
+-rwxr-xr-x 1 root shell   405360 2008-12-31 10:00 boot_control
+-rwxr-xr-x 1 root shell     2680 2008-12-31 10:00 boottime_test.sh
+-rwxr-xr-x 1 root shell    68584 2008-12-31 10:00 brload
+-rwxr-xr-x 1 root shell   136016 2008-12-31 10:00 bt_light_bluez_app
+-rwxr-xr-x 1 root shell   533792 2008-12-31 10:00 btmon
+-rwxr-xr-x 1 root shell   975261 2008-12-31 10:00 btt
+-rwxr-xr-x 1 root shell    86916 2008-12-31 10:00 bulk
+-rwxr-xr-x 1 root shell      242 2008-12-31 10:00 burn_otp_sparrow2_0.sh
+-rwxr-xr-x 1 root shell    69128 2008-12-31 10:00 c2d_ut
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cal -> toybox
+-rwxr-xr-x 1 root shell     1636 2008-12-31 10:00 cali_alps_high_val.sh
+-rwxr-xr-x 1 root shell     1453 2008-12-31 10:00 cali_alps_low_val.sh
+-rwxr-xr-x 1 root shell     1689 2008-12-31 10:00 cali_alps_true_low_val.sh
+-rwxr-xr-x 1 root shell     1879 2008-12-31 10:00 cali_diopter.sh
+-rwxr-xr-x 1 root shell     5036 2008-12-31 10:00 cali_diopter_check.sh
+-rwxr-xr-x 1 root shell    68640 2008-12-31 10:00 cam_dt_cmdline
+-rwxr-xr-x 1 root shell     1200 2008-12-31 10:00 cam_log_dump.sh
+-rwxr-xr-x 1 root shell       68 2008-12-31 10:00 cam_logcat
+-rwxr-xr-x 1 root shell     7045 2008-12-31 10:00 cam_test_vst.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cat -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 chcon -> toybox
+-rwxr-xr-x 1 root shell      729 2008-12-31 10:00 check_and_format.sh
+-rwxr-xr-x 1 root shell      340 2008-12-31 10:00 check_clear_result.sh
+-rwxr-xr-x 1 root shell      687 2008-12-31 10:00 check_ddr_density.sh
+-rwxr-xr-x 1 root shell      687 2008-12-31 10:00 check_ddr_vendor.sh
+-rwxr-xr-x 1 root shell      315 2008-12-31 10:00 check_emmc_brand.sh
+-rwxr-xr-x 1 root shell    68232 2008-12-31 10:00 check_secure_debug
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 chgrp -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 chmod -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 chown -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 chroot -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 chrt -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cksum -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 clear -> toybox
+-rwxr-xr-x 1 root shell     9821 2008-12-31 10:00 clear_log.sh
+-rwxr-xr-x 1 root shell     2484 2008-12-31 10:00 clr_factory_dat_zv902.sh
+-rwxr-xr-x 1 root shell    69208 2008-12-31 10:00 cmd
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cmp -> toybox
+-rwxr-xr-x 1 root shell    68552 2008-12-31 10:00 codec_yuv_generator
+-rwxr-xr-x 1 root shell     1985 2008-12-31 10:00 collect_log.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 comm -> toybox
+-rwxr-xr-x 1 root shell     5906 2008-12-31 10:00 common_ddr_bw.sh
+-rwxr-xr-x 1 root shell    68632 2008-12-31 10:00 coredump_monitor
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cp -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cpio -> toybox
+-rwxr-xr-x 1 root shell     7654 2008-12-31 10:00 cpu_dvfs.sh
+-rwxr-xr-x 1 root shell     1999 2008-12-31 10:00 cpu_hotplug.sh
+-rwxr-xr-x 1 root shell   136568 2008-12-31 10:00 crash_dump64
+-rwxr-xr-x 1 root shell     5187 2008-12-31 10:00 create_partition.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 cut -> toybox
+-rwxr-xr-x 1 root shell     1030 2008-12-31 10:00 data_fsck.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 date -> toybox
+-rwxr-xr-x 1 root shell  1345672 2008-12-31 10:00 dbus-daemon
+lrwxr-xr-x 1 root shell        7 2008-12-31 10:00 dd -> toolbox
+-rwxr-xr-x 1 root shell     5406 2008-12-31 10:00 ddr_dfs.sh
+-rwxr-xr-x 1 root shell   270664 2008-12-31 10:00 dds_loading_test
+-rwxr-xr-x 1 root shell   270656 2008-12-31 10:00 dds_memleak_test
+-rwxr-xr-x 1 root shell   469032 2008-12-31 10:00 dds_top5test
+-rwxr-xr-x 1 root shell   202984 2008-12-31 10:00 dds_toptest_matching_reboot
+-rwxr-xr-x 1 root shell       67 2008-12-31 10:00 debug_script_1.sh
+-rwxr-xr-x 1 root shell       67 2008-12-31 10:00 debug_script_2.sh
+-rwxr-xr-x 1 root shell       67 2008-12-31 10:00 debug_script_3.sh
+-rwxr-xr-x 1 root shell       67 2008-12-31 10:00 debug_script_4.sh
+-rwxr-xr-x 1 root shell       67 2008-12-31 10:00 debug_script_5.sh
+-rwxr-xr-x 1 root shell    68520 2008-12-31 10:00 debuggerd
+-rwxr-xr-x 1 root shell     1820 2008-12-31 10:00 default.script
+-rwxr-xr-x 1 root shell     3330 2008-12-31 10:00 devpd_ctrl.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 df -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 diff -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 dirname -> toybox
+-rwxr-xr-x 1 root shell    70496 2008-12-31 10:00 dji_agent
+-rwxr-xr-x 1 root shell   151488 2008-12-31 10:00 dji_amt
+-rwxr-xr-x 1 root shell   349728 2008-12-31 10:00 dji_arhome
+-rwxr-xr-x 1 root shell    68344 2008-12-31 10:00 dji_audio
+-rwxr-xr-x 1 root shell   619496 2008-12-31 10:00 dji_blackbox
+-rwxr-xr-x 1 root shell     2591 2008-12-31 10:00 dji_cam_crash_log.sh
+-rwxr-xr-x 1 root shell   148000 2008-12-31 10:00 dji_camera3
+-rwxr-xr-x 1 root shell    70712 2008-12-31 10:00 dji_charger
+-rwxr-xr-x 1 root shell  2999720 2008-12-31 10:00 dji_cht
+-rwxr-xr-x 1 root shell   334024 2008-12-31 10:00 dji_config_store
+-rwxr-xr-x 1 root shell     2281 2008-12-31 10:00 dji_cpu_pll_frequency_check.sh
+-rwxr-xr-x 1 root shell    13967 2008-12-31 10:00 dji_crashdump.sh
+-rwxr-xr-x 1 root shell 10276392 2008-12-31 10:00 dji_cst
+-rwxr-xr-x 1 root shell     8937 2008-12-31 10:00 dji_e3t_platform_config.sh
+-rwxr-xr-x 1 root shell   137216 2008-12-31 10:00 dji_engpc
+lrwxr-xr-x 1 root shell        7 2008-12-31 10:00 dji_fcali_test -> dji_fct
+-rwxr-xr-x 1 root shell   282912 2008-12-31 10:00 dji_fct
+-rwxr-xr-x 1 root shell    68416 2008-12-31 10:00 dji_fd_test
+-rwxr-xr-x 1 root shell    68728 2008-12-31 10:00 dji_filter_test
+-rwxr-xr-x 1 root shell   267816 2008-12-31 10:00 dji_fnm_test
+-rwxr-xr-x 1 root shell    69832 2008-12-31 10:00 dji_ftpd
+-rwxr-xr-x 1 root shell    68360 2008-12-31 10:00 dji_fulldump
+-rwxr-xr-x 1 root shell    68544 2008-12-31 10:00 dji_fw_verify
+-rwxr-xr-x 1 root shell   869584 2008-12-31 10:00 dji_gcov
+-rwxr-xr-x 1 root shell    68440 2008-12-31 10:00 dji_gdc2_test
+-rwxr-xr-x 1 root shell   216832 2008-12-31 10:00 dji_gfsk_agent
+-rwxr-xr-x 1 root shell   338096 2008-12-31 10:00 dji_glasses
+-rwxr-xr-x 1 root shell    69072 2008-12-31 10:00 dji_hardlink_test
+-rwxr-xr-x 1 root shell    75240 2008-12-31 10:00 dji_hms
+-rwxr-xr-x 1 root shell    68552 2008-12-31 10:00 dji_kmemleak
+-rwxr-xr-x 1 root shell    68488 2008-12-31 10:00 dji_kmsg
+-rwxr-xr-x 1 root shell    68440 2008-12-31 10:00 dji_mb_ctrl
+-rwxr-xr-x 1 root shell      987 2008-12-31 10:00 dji_mb_ctrl_safe.sh
+-rwxr-xr-x 1 root shell    68448 2008-12-31 10:00 dji_mctf_test
+-rwxr-xr-x 1 root shell    68344 2008-12-31 10:00 dji_media_player
+-rwxr-xr-x 1 root shell   203696 2008-12-31 10:00 dji_media_server
+-rwxr-xr-x 1 root shell   558640 2008-12-31 10:00 dji_network
+-rwxr-xr-x 1 root shell    68656 2008-12-31 10:00 dji_pinmux_check
+-rwxr-xr-x 1 root shell   271024 2008-12-31 10:00 dji_player_gtest
+-rwxr-xr-x 1 root shell    68528 2008-12-31 10:00 dji_player_performance_test
+-rwxr-xr-x 1 root shell    68648 2008-12-31 10:00 dji_playerclienttest
+-rwxr-xr-x 1 root shell    68728 2008-12-31 10:00 dji_plus_media_player_test
+-rwxr-xr-x 1 root shell  1711832 2008-12-31 10:00 dji_ppt
+-rwxr-xr-x 1 root shell     4994 2008-12-31 10:00 dji_production_check_e3t_vdec.sh
+-rwxr-xr-x 1 root shell     4714 2008-12-31 10:00 dji_production_check_h26x.sh
+-rwxr-xr-x 1 root shell   421920 2008-12-31 10:00 dji_sdrs_agent
+-rwxr-xr-x 1 root shell   142616 2008-12-31 10:00 dji_sec
+-rwxr-xr-x 1 root shell      497 2008-12-31 10:00 dji_sn_ops.sh
+-rwxr-xr-x 1 root shell    70424 2008-12-31 10:00 dji_sw_uav
+-rwxr-xr-x 1 root shell  1718464 2008-12-31 10:00 dji_sys
+-rwxr-xr-x 1 root shell     9364 2008-12-31 10:00 dji_tombstone.sh
+-rwxr-xr-x 1 root shell    72272 2008-12-31 10:00 dji_upgrade
+-rwxr-xr-x 1 root shell    68856 2008-12-31 10:00 dji_wifi_cli
+-rwxr-xr-x 1 root shell  1561896 2008-12-31 10:00 dji_wlm
+-rwxr-xr-x 1 root shell     9157 2008-12-31 10:00 dji_zv902_camera_aging_test.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 dmesg -> toybox
+-rwxr-xr-x 1 root shell   339320 2008-12-31 10:00 dnsmasq
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 dos2unix -> toybox
+-rwxr-xr-x 1 root shell    69016 2008-12-31 10:00 dsp_dma_test
+-rwxr-xr-x 1 root shell   470064 2008-12-31 10:00 dsp_frwk_test
+-rwxr-xr-x 1 root shell    69960 2008-12-31 10:00 dspf_clt
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 du -> toybox
+-rwxr-xr-x 1 root shell  1085944 2008-12-31 10:00 duml_googletest
+-rwxr-xr-x 1 root shell      718 2008-12-31 10:00 dump_reg.sh
+-rwxr-xr-x 1 root shell    69088 2008-12-31 10:00 dumpexfat
+-rwxr-xr-x 1 root shell    69328 2008-12-31 10:00 dumpsys
+-rwxr-xr-x 1 root shell   135480 2008-12-31 10:00 duss_shell
+-rwxr-xr-x 1 root shell   282592 2008-12-31 10:00 e2fsck
+-rwxr-xr-x 1 root shell    68992 2008-12-31 10:00 e2fsdroid
+-rwxr-xr-x 1 root shell    68608 2008-12-31 10:00 e3t_h264_testenc
+-rwxr-xr-x 1 root shell    68648 2008-12-31 10:00 e3t_hevc_testenc
+-rwxr-xr-x 1 root shell      196 2008-12-31 10:00 e3t_rpmb_inject.sh
+-rwxr-xr-x 1 root shell      776 2008-12-31 10:00 e3t_state_pro.sh
+-rwxr-xr-x 1 root shell   135672 2008-12-31 10:00 e3t_venc_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 echo -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 env -> toybox
+-rwxr-xr-x 1 root shell   276832 2008-12-31 10:00 esdd_test
+-rwxr-xr-x 1 root shell   535152 2008-12-31 10:00 ew_platform_gtest
+-rwxr-xr-x 1 root shell  1454032 2008-12-31 10:00 ew_platform_gtest_2d3d
+-rwxr-xr-x 1 root shell    68992 2008-12-31 10:00 ew_test_tool
+-rwxr-xr-x 1 root shell      485 2008-12-31 10:00 execute_upgrade_test.sh
+-rwxr-xr-x 1 root shell    69360 2008-12-31 10:00 exfatfsck
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 expand -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 expr -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 fallocate -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 false -> toybox
+-rwxr-xr-x 1 root shell   674160 2008-12-31 10:00 fastboot
+-rwxr-xr-x 1 root shell      781 2008-12-31 10:00 fc_tcm_dump.sh
+-rwxr-xr-x 1 root shell    68440 2008-12-31 10:00 fg_pm
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 file -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 find -> toybox
+-rwxr-xr-x 1 root shell   401312 2008-12-31 10:00 flatc
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 flock -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 fmt -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 free -> toybox
+-rwxr-xr-x 1 root shell      447 2008-12-31 10:00 gather_on_test.sh
+-rwxr-xr-x 1 root shell   842992 2008-12-31 10:00 gdbserver
+-rwxr-xr-x 1 root shell      595 2008-12-31 10:00 get_temperature.sh
+-rwxr-xr-x 1 root shell      744 2008-12-31 10:00 get_upload_sparrow2_0.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 getenforce -> toybox
+lrwxr-xr-x 1 root shell        7 2008-12-31 10:00 getevent -> toolbox
+lrwxr-xr-x 1 root shell        7 2008-12-31 10:00 getprop -> toolbox
+-rwxr-xr-x 1 root shell     2349 2008-12-31 10:00 gfsk_info.sh
+-rwxr-xr-x 1 root shell    68520 2008-12-31 10:00 gps_demo
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 grep -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 groups -> toybox
+-rwxr-xr-x 1 root shell   204632 2008-12-31 10:00 gs_vr_pointer_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 gunzip -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 gzip -> toybox
+-rwxr-xr-x 1 root shell    69208 2008-12-31 10:00 hciattach
+-rwxr-xr-x 1 root shell   201672 2008-12-31 10:00 hciconfig
+-rwxr-xr-x 1 root shell   139664 2008-12-31 10:00 hcitool
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 head -> toybox
+-rwxr-xr-x 1 root shell   542088 2008-12-31 10:00 hi556_test
+-rwxr-xr-x 1 root shell   805128 2008-12-31 10:00 hostapd
+-rwxr-xr-x 1 root shell    70000 2008-12-31 10:00 hostapd_cli
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 hostname -> toybox
+drwxr-xr-x 2 root shell     4096 2008-12-31 10:00 hw
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 hwclock -> toybox
+-rwxr-xr-x 1 root shell     1913 2008-12-31 10:00 i2c_test.sh
+-rwxr-xr-x 1 root shell      594 2008-12-31 10:00 icc_test.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 id -> toybox
+-rwxr-xr-x 1 root shell    68904 2008-12-31 10:00 idlestat
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 ifconfig -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 inotifyd -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 insmod -> toybox
+-rwxr-xr-x 1 root shell   401864 2008-12-31 10:00 interconnect_service
+-rwxr-xr-x 1 root shell   403440 2008-12-31 10:00 interconnect_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 ionice -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 iorenice -> toybox
+-rwxr-xr-x 1 root shell   786401 2008-12-31 10:00 iostat
+-rwxr-xr-x 1 root shell   640480 2008-12-31 10:00 iotop
+-rwxr-xr-x 1 root shell   333856 2008-12-31 10:00 ip
+-rwxr-xr-x 1 root shell   500520 2008-12-31 10:00 ip6tables
+lrwxr-xr-x 1 root shell        9 2008-12-31 10:00 ip6tables-restore -> ip6tables
+lrwxr-xr-x 1 root shell        9 2008-12-31 10:00 ip6tables-save -> ip6tables
+-rwxr-xr-x 1 root shell     1601 2008-12-31 10:00 ip_dump.sh
+-rwxr-xr-x 1 root shell   487592 2008-12-31 10:00 iperf3
+-rwxr-xr-x 1 root shell   433880 2008-12-31 10:00 iptables
+lrwxr-xr-x 1 root shell        8 2008-12-31 10:00 iptables-restore -> iptables
+lrwxr-xr-x 1 root shell        8 2008-12-31 10:00 iptables-save -> iptables
+-rwxr-xr-x 1 root shell     1324 2008-12-31 10:00 iris6_dump_reg.sh
+-rwxr-xr-x 1 root shell    69432 2008-12-31 10:00 iriscfg
+-rwxr-xr-x 1 root shell    68352 2008-12-31 10:00 irisdbgc
+-rwxr-xr-x 1 root shell    68400 2008-12-31 10:00 irisdbgd
+-rwxr-xr-x 1 root shell    68400 2008-12-31 10:00 isp_reg_read
+-rwxr-xr-x 1 root shell   279864 2008-12-31 10:00 iw
+-rwxr-xr-x 1 root shell   208240 2008-12-31 10:00 iwnpi
+-rwxr-xr-x 1 root shell   268808 2008-12-31 10:00 jq
+-rwxr-xr-x 1 root shell    68872 2008-12-31 10:00 jshon
+-rwxr-xr-x 1 root shell   725800 2008-12-31 10:00 kexec
+-rwxr-xr-x 1 root shell      772 2008-12-31 10:00 keyrepo_upgrade.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 kill -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 killall -> toybox
+-rwxr-xr-x 1 root shell    69160 2008-12-31 10:00 ktop_parser
+-rwxr-xr-x 1 root shell     1281 2008-12-31 10:00 lcdc_debug_log.sh
+-rwxr-xr-x 1 root shell     1520 2008-12-31 10:00 led_ctrl.sh
+-rwxr-xr-x 1 root shell      347 2008-12-31 10:00 led_ctrl_app.sh
+-rwxr-xr-x 1 root shell     9869 2008-12-31 10:00 lib_test.sh
+-rwxr-xr-x 1 root shell    18062 2008-12-31 10:00 lib_test_cases.sh
+-rwxr-xr-x 1 root shell     2289 2008-12-31 10:00 lib_test_utils.sh
+-rwxr-xr-x 1 root shell  1684752 2008-12-31 10:00 linker64
+lrwxr-xr-x 1 root shell        8 2008-12-31 10:00 linker_asan64 -> linker64
+-rwxr-xr-x 1 root shell      405 2008-12-31 10:00 linux_stress.sh
+-rwxr-xr-x 1 root shell       99 2008-12-31 10:00 linux_test.sh
+-rwxr-xr-x 1 root shell    69344 2008-12-31 10:00 llvm-symbolizer
+-rwxr-xr-x 1 root shell    68864 2008-12-31 10:00 lmkd
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 ln -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 load_policy -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 log -> toybox
+-rwxr-xr-x 1 root shell     2418 2008-12-31 10:00 log_size_daemon.sh
+-rwxr-xr-x 1 root shell    68352 2008-12-31 10:00 log_sz_limit
+-rwxr-xr-x 1 root shell    68256 2008-12-31 10:00 logcat
+-r-xr-x--- 1 logd logd    203040 2008-12-31 10:00 logd
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 logname -> toybox
+-rwxr-xr-x 1 root shell    68472 2008-12-31 10:00 logwrapper
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 losetup -> toybox
+-rwxr-xr-x 1 root shell     3754 2008-12-31 10:00 lpddr4x_mr_read.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 ls -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 lsmod -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 lsof -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 lspci -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 lsusb -> toybox
+-rwxr-xr-x 1 root shell    69128 2008-12-31 10:00 make_f2fs
+-rwxr-xr-x 1 root shell  1695824 2008-12-31 10:00 makedumpfile
+-rwxr-xr-x 1 root shell    68592 2008-12-31 10:00 mctf_perf_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 md5sum -> toybox
+-rwxr-xr-x 1 root shell   268600 2008-12-31 10:00 media-launch-1.0
+-rwxr-xr-x 1 root shell   270312 2008-12-31 10:00 media_storage_unit_test
+-rwxr-xr-x 1 root shell    68688 2008-12-31 10:00 memory_monitor
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 microcom -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mkdir -> toybox
+-rwxr-xr-x 1 root shell    68976 2008-12-31 10:00 mke2fs
+lrwxr-xr-x 1 root shell        9 2008-12-31 10:00 mkexfat -> mkexfatfs
+-rwxr-xr-x 1 root shell    75080 2008-12-31 10:00 mkexfatfs
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mkfifo -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mkfs.ext2 -> mke2fs
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mkfs.ext3 -> mke2fs
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mkfs.ext4 -> mke2fs
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mknod -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mkswap -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mktemp -> toybox
+-rwxr-xr-x 1 root shell     1528 2008-12-31 10:00 mmc_stress_test.sh
+-rwxr-xr-x 1 root shell     1217 2008-12-31 10:00 modem_ddr_load.sh
+-rwxr-xr-x 1 root shell     7899 2008-12-31 10:00 modem_info.sh
+-rwxr-xr-x 1 root shell      854 2008-12-31 10:00 modify_product_sn.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 modinfo -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 modprobe -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 more -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mount -> toybox
+-rwxr-xr-x 1 root shell     1627 2008-12-31 10:00 mount_block_ext4.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mountpoint -> toybox
+-rwxr-xr-x 1 root shell   768179 2008-12-31 10:00 mpstat
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 mv -> toybox
+-rwxr-xr-x 1 root shell    68912 2008-12-31 10:00 ndc
+-rwxr-xr-x 1 root shell   609000 2008-12-31 10:00 netd
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 netstat -> toybox
+lrwxr-xr-x 1 root shell        7 2008-12-31 10:00 newfs_msdos -> toolbox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 nice -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 nl -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 nohup -> toybox
+-rwxr-xr-x 1 root shell     3875 2008-12-31 10:00 npi_tools.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 od -> toybox
+-rwxr-xr-x 1 root shell   270768 2008-12-31 10:00 omx_comptest
+-rwxr-xr-x 1 root shell   270832 2008-12-31 10:00 omx_coretest
+-rwxr-xr-x 1 root shell   270224 2008-12-31 10:00 omx_dsp_projector_test
+-rwxr-xr-x 1 root shell   270208 2008-12-31 10:00 omx_gdcprocess_test
+-rwxr-xr-x 1 root shell    68848 2008-12-31 10:00 omx_graphcfg
+-rwxr-xr-x 1 root shell   858048 2008-12-31 10:00 omx_playertest
+-rwxr-xr-x 1 root shell    68368 2008-12-31 10:00 omx_recordtest
+-rwxr-xr-x 1 root shell   270584 2008-12-31 10:00 omx_sinktest
+-rwxr-xr-x 1 root shell   270256 2008-12-31 10:00 omx_srctest
+-rwxr-xr-x 1 root shell   270736 2008-12-31 10:00 omx_thumb_gen_test
+-rwxr-xr-x 1 root shell     6002 2008-12-31 10:00 parse_error_reason.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 paste -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 patch -> toybox
+-rwxr-xr-x 1 root shell  8695224 2008-12-31 10:00 perf
+-rwxr-xr-x 1 root shell    69160 2008-12-31 10:00 pg_tool
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 pgrep -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 pidof -> toybox
+-rwxr-xr-x 1 root shell   887838 2008-12-31 10:00 pidstat
+-rwxr-xr-x 1 root shell    69200 2008-12-31 10:00 ping
+-rwxr-xr-x 1 root shell    69768 2008-12-31 10:00 ping6
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 pkill -> toybox
+-rwxr-xr-x 1 root shell      224 2008-12-31 10:00 play_audio.sh
+-rwxr-xr-x 1 root shell     1533 2008-12-31 10:00 player_test_script.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 pmap -> toybox
+-rwxr-xr-x 1 root shell    68576 2008-12-31 10:00 pp_perf_test
+-rwxr-xr-x 1 root shell      437 2008-12-31 10:00 prepare_factory_test.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 printenv -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 printf -> toybox
+-rwxr-xr-x 1 root shell      551 2008-12-31 10:00 pro_sparrow2_0.sh
+-rwxr-xr-x 1 root shell     9488 2008-12-31 10:00 product_config.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 ps -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 pwd -> toybox
+-rwxr-xr-x 1 root shell  1717613 2008-12-31 10:00 ramdisk_k2.img
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 readlink -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 realpath -> toybox
+-rwxr-xr-x 1 root shell    68392 2008-12-31 10:00 reboot
+-rwxr-xr-x 1 root shell     3701 2008-12-31 10:00 record_test_script.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 renice -> toybox
+-rwxr-xr-x 1 root shell      639 2008-12-31 10:00 reset_e3t_screen_loop.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 restorecon -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 rm -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 rmdir -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 rmmod -> toybox
+-rwxr-xr-x 1 root shell     3375 2008-12-31 10:00 rpmb_test.sh
+-rwxr-xr-x 1 root shell     9535 2008-12-31 10:00 rt_tasks_priority_check.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 runcon -> toybox
+-rwxr-xr-x 1 root shell   832767 2008-12-31 10:00 sadc
+-rwxr-xr-x 1 root shell  1474798 2008-12-31 10:00 sadf
+-rwxr-xr-x 1 root shell   976419 2008-12-31 10:00 sar
+-rwxr-xr-x 1 root shell     1286 2008-12-31 10:00 save_lk_log.sh
+-rwxr-xr-x 1 root shell    69232 2008-12-31 10:00 schd-dbg
+-rwxr-xr-x 1 root shell   190472 2008-12-31 10:00 schedtool
+-rwxr-xr-x 1 root shell     2746 2008-12-31 10:00 scp_log.sh
+-rwxr-xr-x 1 root shell      633 2008-12-31 10:00 sdr_shell
+-rwx------ 1 root root    340320 2008-12-31 10:00 secilc
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sed -> toybox
+-rwxr-xr-x 1 root shell     1004 2008-12-31 10:00 seeya_bright.sh
+-rwxr-xr-x 1 root shell     1524 2008-12-31 10:00 seeya_bright_v2.sh
+-rwxr-xr-x 1 root shell      980 2008-12-31 10:00 seeya_temp.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sendevent -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 seq -> toybox
+-rwxr-xr-x 1 root shell    68784 2008-12-31 10:00 service
+-rwxr-xr-x 1 root shell    68816 2008-12-31 10:00 servicemanager
+-rwxr-xr-x 1 root shell      636 2008-12-31 10:00 set_buzzer.sh
+-rwxr-xr-x 1 root shell      598 2008-12-31 10:00 set_log_clean_flag.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 setenforce -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 setprop -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 setsid -> toybox
+-rwxr-xr-x 1 root shell     2973 2008-12-31 10:00 setup_usb.sh
+-rwxr-xr-x 1 root shell   203088 2008-12-31 10:00 sgdisk
+-rwxr-xr-x 1 root shell   335744 2008-12-31 10:00 sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sha1sum -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sha224sum -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sha256sum -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sha384sum -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sha512sum -> toybox
+-rwxr-xr-x 1 root shell    39969 2008-12-31 10:00 shunit2
+-rwxr-xr-x 1 root shell  3482024 2008-12-31 10:00 simpleperf
+-rwxr-xr-x 1 root shell     7579 2008-12-31 10:00 simulator_test.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sleep -> toybox
+-rwxr-xr-x 1 root shell   136400 2008-12-31 10:00 sload_f2fs
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sort -> toybox
+-rwxr-xr-x 1 root shell      806 2008-12-31 10:00 spi_test.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 split -> toybox
+-rwxr-xr-x 1 root shell    69032 2008-12-31 10:00 ss
+-rwxr-xr-x 1 root shell   203392 2008-12-31 10:00 ss_dsp_manager
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 start -> toybox
+-rwxr-xr-x 1 root shell     1017 2008-12-31 10:00 start_cam.sh
+-rwxr-xr-x 1 root shell      444 2008-12-31 10:00 start_dji_camera.sh
+-rwxr-xr-x 1 root shell     1212 2008-12-31 10:00 start_dji_system.sh
+-rwxr-xr-x 1 root shell      490 2008-12-31 10:00 start_dji_system_k2.sh
+-rwxr-xr-x 1 root shell    68728 2008-12-31 10:00 start_load_fpga
+-rwxr-xr-x 1 root shell     2040 2008-12-31 10:00 start_upgrade_test.sh
+-rwxr-xr-x 1 root shell      883 2008-12-31 10:00 start_wifi_hostapd.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 stat -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 stop -> toybox
+-rwxr-xr-x 1 root shell     1017 2008-12-31 10:00 stop_cam.sh
+-rwxr-xr-x 1 root shell      270 2008-12-31 10:00 storage_analysis_tool_usage_example.bat
+-rwxr-xr-x 1 root shell    68472 2008-12-31 10:00 storage_io
+-rwxr-xr-x 1 root shell    68504 2008-12-31 10:00 storage_tracing
+-rwxr-xr-x 1 root shell  1060064 2008-12-31 10:00 strace
+-rwxr-xr-x 1 root shell    68544 2008-12-31 10:00 stress_dds_test
+-rwxr-xr-x 1 root shell    80736 2008-12-31 10:00 stress_test_mb_benchmark_local
+-rwxr-xr-x 1 root shell    74616 2008-12-31 10:00 stress_test_mb_publish_local
+-rwxr-xr-x 1 root shell    68376 2008-12-31 10:00 stress_test_osal_msgq
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 strings -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 stty -> toybox
+-rwxr-xr-x 1 root shell     1011 2008-12-31 10:00 suspend_e3t_screen_loop.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 swapoff -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 swapon -> toybox
+-rwxr-xr-x 1 root shell       55 2008-12-31 10:00 switch_to_e3t_mipi.sh
+-rwxr-xr-x 1 root shell       55 2008-12-31 10:00 switch_to_pigeon_mipi.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sync -> toybox
+-rwxr-xr-x 1 root shell      496 2008-12-31 10:00 sync_time.sh
+-rwxr-xr-x 1 root shell    69088 2008-12-31 10:00 sys_perf_monitor
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 sysctl -> toybox
+-rwxr-xr-x 1 root shell    68960 2008-12-31 10:00 sysmode_client
+-rwxr-xr-x 1 root shell     3917 2008-12-31 10:00 sysmode_rtc_wakelock.sh
+-rwxr-xr-x 1 root shell     1119 2008-12-31 10:00 sysmode_scene_set.sh
+-rwxr-xr-x 1 root shell    68728 2008-12-31 10:00 sysmode_test
+-rwxr-xr-x 1 root shell      341 2008-12-31 10:00 system_suspend_resume.sh
+-rwxr-xr-x 1 root shell     2514 2008-12-31 10:00 system_suspend_rtc_resume.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 tac -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 tail -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 tar -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 taskset -> toybox
+-rwxr-xr-x 1 root shell  1298672 2008-12-31 10:00 tcpdump
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 tee -> toybox
+-rwxr-xr-x 1 root shell    69256 2008-12-31 10:00 tee-supplicant
+-rwxr-xr-x 1 root shell     1139 2008-12-31 10:00 temperature_get_soc.sh
+-rwxr-xr-x 1 root shell      311 2008-12-31 10:00 test_amoled.sh
+-rwxr-xr-x 1 root shell    68536 2008-12-31 10:00 test_apu_cap
+-rwxr-xr-x 1 root shell    68448 2008-12-31 10:00 test_apu_play
+-rwxr-xr-x 1 root shell    69576 2008-12-31 10:00 test_audio
+-rwxr-xr-x 1 root shell     1937 2008-12-31 10:00 test_audio_calibrate.sh
+-rwxr-xr-x 1 root shell    69248 2008-12-31 10:00 test_audio_client
+-rwxr-xr-x 1 root shell     7089 2008-12-31 10:00 test_audio_factory.sh
+-rwxr-xr-x 1 root shell      360 2008-12-31 10:00 test_audio_mainmic.sh
+-rwxr-xr-x 1 root shell     1421 2008-12-31 10:00 test_audio_play.sh
+-rwxr-xr-x 1 root shell    69312 2008-12-31 10:00 test_audio_service
+-rwxr-xr-x 1 root shell      872 2008-12-31 10:00 test_bat_info.sh
+-rwxr-xr-x 1 root shell      343 2008-12-31 10:00 test_beeper.sh
+-rwxr-xr-x 1 root shell    69416 2008-12-31 10:00 test_binder
+-rwxr-xr-x 1 root shell      197 2008-12-31 10:00 test_bt.sh
+-rwxr-xr-x 1 root shell     1400 2008-12-31 10:00 test_bulk_xfer.sh
+-rwxr-xr-x 1 root shell    68456 2008-12-31 10:00 test_buzzer
+-rwxr-xr-x 1 root shell      180 2008-12-31 10:00 test_buzzer.sh
+-rwxr-xr-x 1 root shell   136128 2008-12-31 10:00 test_cam
+-rwxr-xr-x 1 root shell     3438 2008-12-31 10:00 test_camera_link.sh
+-rwxr-xr-x 1 root shell      280 2008-12-31 10:00 test_cc_logical_i2c.sh
+-rwxr-xr-x 1 root shell      146 2008-12-31 10:00 test_cct_link.sh
+-rwxr-xr-x 1 root shell      419 2008-12-31 10:00 test_charger_good.sh
+-rwxr-xr-x 1 root shell      660 2008-12-31 10:00 test_codec_i2c.sh
+-rwxr-xr-x 1 root shell      390 2008-12-31 10:00 test_connect_bt.sh
+-rwxr-xr-x 1 root shell      442 2008-12-31 10:00 test_cpld_hw_reset.sh
+-rwxr-xr-x 1 root shell      681 2008-12-31 10:00 test_cpld_i2c.sh
+-rwxr-xr-x 1 root shell      128 2008-12-31 10:00 test_cpld_spi.sh
+-rwxr-xr-x 1 root shell      526 2008-12-31 10:00 test_ddr.sh
+-rwxr-xr-x 1 root shell      486 2008-12-31 10:00 test_ddr_dfs.sh
+-rwxr-xr-x 1 root shell     2174 2008-12-31 10:00 test_ddr_e3t.sh
+-rwxr-xr-x 1 root shell   204296 2008-12-31 10:00 test_dds_env
+-rwxr-xr-x 1 root shell    68960 2008-12-31 10:00 test_demux
+-rwxr-xr-x 1 root shell   542240 2008-12-31 10:00 test_disp
+-rwxr-xr-x 1 root shell       64 2008-12-31 10:00 test_disp_init.sh
+-rwxr-xr-x 1 root shell      435 2008-12-31 10:00 test_dji_aaa_perf.sh
+-rwxr-xr-x 1 root shell      193 2008-12-31 10:00 test_dji_boot.sh
+-rwxr-xr-x 1 root shell      193 2008-12-31 10:00 test_dji_boot_quick.sh
+-rwxr-xr-x 1 root shell    14148 2008-12-31 10:00 test_dji_camera.sh
+-rwxr-xr-x 1 root shell    34303 2008-12-31 10:00 test_dji_camera_entrance.sh
+-rwxr-xr-x 1 root shell      887 2008-12-31 10:00 test_dji_cap_cht.sh
+-rwxr-xr-x 1 root shell      527 2008-12-31 10:00 test_dji_cap_cst.sh
+-rwxr-xr-x 1 root shell      481 2008-12-31 10:00 test_dji_cap_cst_quick.sh
+-rwxr-xr-x 1 root shell      318 2008-12-31 10:00 test_dji_cdt.sh
+-rwxr-xr-x 1 root shell      418 2008-12-31 10:00 test_dji_cht.sh
+-rwxr-xr-x 1 root shell      328 2008-12-31 10:00 test_dji_cht_quick.sh
+-rwxr-xr-x 1 root shell      346 2008-12-31 10:00 test_dji_cst.sh
+-rwxr-xr-x 1 root shell      357 2008-12-31 10:00 test_dji_cst_perf.sh
+-rwxr-xr-x 1 root shell      282 2008-12-31 10:00 test_dji_cst_quick.sh
+-rwxr-xr-x 1 root shell     1061 2008-12-31 10:00 test_dji_fcali_test.sh
+-rwxr-xr-x 1 root shell      197 2008-12-31 10:00 test_dji_fct.sh
+-rwxr-xr-x 1 root shell      238 2008-12-31 10:00 test_dji_fnm.sh
+-rwxr-xr-x 1 root shell      304 2008-12-31 10:00 test_dji_fnm2.sh
+-rwxr-xr-x 1 root shell      303 2008-12-31 10:00 test_dji_fnm2_quick.sh
+-rwxr-xr-x 1 root shell      238 2008-12-31 10:00 test_dji_fnm_quick.sh
+-rwxr-xr-x 1 root shell      483 2008-12-31 10:00 test_dji_hi556_sensor_test.sh
+-rwxr-xr-x 1 root shell      431 2008-12-31 10:00 test_dji_iq_tuning_cht.sh
+-rwxr-xr-x 1 root shell      304 2008-12-31 10:00 test_dji_isp_statistics_filter_test.sh
+-rwxr-xr-x 1 root shell      437 2008-12-31 10:00 test_dji_mctf_perf.sh
+-rwxr-xr-x 1 root shell       94 2008-12-31 10:00 test_dji_pbt.sh
+-rwxr-xr-x 1 root shell      216 2008-12-31 10:00 test_dji_perf.sh
+-rwxr-xr-x 1 root shell      433 2008-12-31 10:00 test_dji_pp_perf.sh
+-rwxr-xr-x 1 root shell      192 2008-12-31 10:00 test_dji_ppt.sh
+-rwxr-xr-x 1 root shell      406 2008-12-31 10:00 test_dji_rec_cht.sh
+-rwxr-xr-x 1 root shell      384 2008-12-31 10:00 test_dji_unstable_cht.sh
+-rwxr-xr-x 1 root shell      262 2008-12-31 10:00 test_dji_unstable_cst.sh
+-rwxr-xr-x 1 root shell      230 2008-12-31 10:00 test_dji_venc_filter_test.sh
+-rwxr-xr-x 1 root shell     3289 2008-12-31 10:00 test_djidss_close_user_app.sh
+-rwxr-xr-x 1 root shell    68792 2008-12-31 10:00 test_dmp
+-rwxr-xr-x 1 root shell    68496 2008-12-31 10:00 test_duss_beeper
+-rwxr-xr-x 1 root shell     1241 2008-12-31 10:00 test_emmc.sh
+-rwxr-xr-x 1 root shell       65 2008-12-31 10:00 test_enter_key.sh
+-rwxr-xr-x 1 root shell     1592 2008-12-31 10:00 test_fan.sh
+-rwxr-xr-x 1 root shell     1809 2008-12-31 10:00 test_fan_capture.sh
+-rwxr-xr-x 1 root shell     1126 2008-12-31 10:00 test_fan_link.sh
+-rwxr-xr-x 1 root shell     1525 2008-12-31 10:00 test_fc_status.sh
+-rwxr-xr-x 1 root shell       52 2008-12-31 10:00 test_fd.sh
+-rwxr-xr-x 1 root shell      428 2008-12-31 10:00 test_fuel_config.sh
+-rwxr-xr-x 1 root shell      459 2008-12-31 10:00 test_fuel_resistor.sh
+-rwxr-xr-x 1 root shell      323 2008-12-31 10:00 test_fuel_version.sh
+-rwxr-xr-x 1 root shell     2479 2008-12-31 10:00 test_gfsk.sh
+-rwxr-xr-x 1 root shell     1127 2008-12-31 10:00 test_gps.sh
+-rwxr-xr-x 1 root shell     1475 2008-12-31 10:00 test_gps_link.sh
+-rwxr-xr-x 1 root shell      697 2008-12-31 10:00 test_gpt_link.sh
+-rwxr-xr-x 1 root shell     1024 2008-12-31 10:00 test_gui_widgets.sh
+-rwxr-xr-x 1 root shell    69016 2008-12-31 10:00 test_hal_mem
+-rwxr-xr-x 1 root shell    68656 2008-12-31 10:00 test_hal_storage
+-rwxr-xr-x 1 root shell    68424 2008-12-31 10:00 test_i2c
+-rwxr-xr-x 1 root shell   272168 2008-12-31 10:00 test_icc2
+-rwxr-xr-x 1 root shell    69672 2008-12-31 10:00 test_idec
+-rwxr-xr-x 1 root shell    68632 2008-12-31 10:00 test_ienc_e2
+-rwxr-xr-x 1 root shell      423 2008-12-31 10:00 test_iris6_i2c.sh
+-rwxr-xr-x 1 root shell     1024 2008-12-31 10:00 test_iris6_switch_lut.sh
+-rwxr-xr-x 1 root shell     1914 2008-12-31 10:00 test_keys.sh
+-rwxr-xr-x 1 root shell     1989 2008-12-31 10:00 test_lcd_brightness.sh
+-rwxr-xr-x 1 root shell      926 2008-12-31 10:00 test_led_status.sh
+-rwxr-xr-x 1 root shell      376 2008-12-31 10:00 test_lt7911d_i2c.sh
+-rwxr-xr-x 1 root shell    68608 2008-12-31 10:00 test_media_file_manager_client
+-rwxr-xr-x 1 root shell    68808 2008-12-31 10:00 test_media_file_manager_server
+-rwxr-xr-x 1 root shell    69440 2008-12-31 10:00 test_media_file_parser
+-rwxr-xr-x 1 root shell    68776 2008-12-31 10:00 test_media_storage
+-rwxr-xr-x 1 root shell    68736 2008-12-31 10:00 test_mem
+-rwxr-xr-x 1 root shell      476 2008-12-31 10:00 test_mfi_i2c.sh
+-rwxr-xr-x 1 root shell     2762 2008-12-31 10:00 test_mp_stage.sh
+-rwxr-xr-x 1 root shell   268104 2008-12-31 10:00 test_mux
+-rwxr-xr-x 1 root shell      208 2008-12-31 10:00 test_pair_key.sh
+-rwxr-xr-x 1 root shell     2995 2008-12-31 10:00 test_panel_crc.sh
+-rwxr-xr-x 1 root shell      964 2008-12-31 10:00 test_panel_osc.sh
+-rwxr-xr-x 1 root shell     1413 2008-12-31 10:00 test_panel_temp.sh
+-rwxr-xr-x 1 root shell      456 2008-12-31 10:00 test_pigeon_reset.sh
+-rwxr-xr-x 1 root shell     9087 2008-12-31 10:00 test_pm.sh
+-rwxr-xr-x 1 root shell      463 2008-12-31 10:00 test_pmic_i2c.sh
+-rwxr-xr-x 1 root shell     1061 2008-12-31 10:00 test_pmic_int.sh
+-rwxr-xr-x 1 root shell     1061 2008-12-31 10:00 test_pmic_power_good.sh
+-rwxr-xr-x 1 root shell      718 2008-12-31 10:00 test_pogo_uart.sh
+-rwxr-xr-x 1 root shell      501 2008-12-31 10:00 test_proximity_sensor.sh
+-rwxr-xr-x 1 root shell    68536 2008-12-31 10:00 test_pwm
+-rwxr-xr-x 1 root shell      362 2008-12-31 10:00 test_read_hall.sh
+-rwxr-xr-x 1 root shell      592 2008-12-31 10:00 test_read_hw_ver.sh
+-rwxr-xr-x 1 root shell      355 2008-12-31 10:00 test_read_ntc.sh
+-rwxr-xr-x 1 root shell    68600 2008-12-31 10:00 test_record_client
+-rwxr-xr-x 1 root shell    25531 2008-12-31 10:00 test_record_script.sh
+-rwxr-xr-x 1 root shell    69096 2008-12-31 10:00 test_remux
+-rwxr-xr-x 1 root shell      733 2008-12-31 10:00 test_reset_s2_link.sh
+-rwxr-xr-x 1 root shell      509 2008-12-31 10:00 test_rf.sh
+-rwxr-xr-x 1 root shell      323 2008-12-31 10:00 test_rgb_leds.sh
+-rwxr-xr-x 1 root shell    69008 2008-12-31 10:00 test_rpc_combined
+-rwxr-xr-x 1 root shell      935 2008-12-31 10:00 test_rtc_good.sh
+-rwxr-xr-x 1 root shell     4658 2008-12-31 10:00 test_runner
+-rwxr-xr-x 1 root shell     2518 2008-12-31 10:00 test_scale_percent_switch.sh
+-rwxr-xr-x 1 root shell     2828 2008-12-31 10:00 test_sd_card.sh
+-rwxr-xr-x 1 root shell     1710 2008-12-31 10:00 test_sdrlog_e3t_uart5_link.sh
+-rwxr-xr-x 1 root shell      503 2008-12-31 10:00 test_seg_led.sh
+-rwxr-xr-x 1 root shell     3182 2008-12-31 10:00 test_sensor_status.sh
+-rwxr-xr-x 1 root shell     1031 2008-12-31 10:00 test_sparrow2_hw_ver.sh
+-rwxr-xr-x 1 root shell     2836 2008-12-31 10:00 test_sparrow2_link.sh
+-rwxr-xr-x 1 root shell      522 2008-12-31 10:00 test_sparrow2_tsync.sh
+-rwxr-xr-x 1 root shell    68616 2008-12-31 10:00 test_spi
+-rwxr-xr-x 1 root shell     4802 2008-12-31 10:00 test_temp_change.sh
+-rwxr-xr-x 1 root shell      452 2008-12-31 10:00 test_touch_i2c.sh
+-rwxr-xr-x 1 root shell      431 2008-12-31 10:00 test_touch_int.sh
+-rwxr-xr-x 1 root shell      214 2008-12-31 10:00 test_usb1_host.sh
+-rwxr-xr-x 1 root shell      150 2008-12-31 10:00 test_usb_3.0.sh
+-rwxr-xr-x 1 root shell    68368 2008-12-31 10:00 test_usb_aoaspeed
+-rwxr-xr-x 1 root shell    68368 2008-12-31 10:00 test_usb_aoaxfer
+-rwxr-xr-x 1 root shell      730 2008-12-31 10:00 test_usb_otg.sh
+-rwxr-xr-x 1 root shell      411 2008-12-31 10:00 test_usb_property.sh
+-rwxr-xr-x 1 root shell     1557 2008-12-31 10:00 test_v1_e3t_uart4_link.sh
+-rwxr-xr-x 1 root shell    69080 2008-12-31 10:00 test_vdec
+-rwxr-xr-x 1 root shell     7325 2008-12-31 10:00 test_virtual_lv.sh
+-rwxr-xr-x 1 root shell      603 2008-12-31 10:00 test_vol_change.sh
+-rwxr-xr-x 1 root shell      330 2008-12-31 10:00 test_voltameter_good.sh
+-rwxr-xr-x 1 root shell     7042 2008-12-31 10:00 test_vst.sh
+-rwxr-xr-x 1 root shell      534 2008-12-31 10:00 test_wifi.sh
+-rwxr-xr-x 1 root shell      637 2008-12-31 10:00 test_wifi_bt_link.sh
+-rwxr-xr-x 1 root shell     4755 2008-12-31 10:00 test_wifi_share_switch.sh
+-rwxr-xr-x 1 root shell    38846 2008-12-31 10:00 test_wl_codec.sh
+-rwxr-xr-x 1 root shell    69872 2008-12-31 10:00 test_wl_vdec
+-rwxr-xr-x 1 root shell     4488 2008-12-31 10:00 test_wlm.sh
+-rwxr-xr-x 1 root shell     3902 2008-12-31 10:00 test_workmode_switch.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 time -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 timeout -> toybox
+-rwxr-xr-x 1 root shell    68488 2008-12-31 10:00 tinycap
+-rwxr-xr-x 1 root shell    68488 2008-12-31 10:00 tinycheck
+-rwxr-xr-x 1 root shell    68672 2008-12-31 10:00 tinymix
+-rwxr-xr-x 1 root shell    68448 2008-12-31 10:00 tinypcminfo
+-rwxr-xr-x 1 root shell    68400 2008-12-31 10:00 tinyplay
+-rwxr-xr-x 1 root shell     1077 2008-12-31 10:00 toggle_vst.sh
+-rwxr-xr-x 1 root shell   204520 2008-12-31 10:00 tombstoned
+-rwxr-xr-x 1 root shell   135096 2008-12-31 10:00 toolbox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 top -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 touch -> toybox
+-rwxr-xr-x 1 root shell   473688 2008-12-31 10:00 toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 tr -> toybox
+-rwxr-xr-x 1 root shell  1639812 2008-12-31 10:00 trace-cmd
+-rwxr-xr-x 1 root shell      739 2008-12-31 10:00 trace_mmc.sh
+-rwxr-xr-x 1 root shell   135888 2008-12-31 10:00 tree
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 true -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 truncate -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 tty -> toybox
+-rwxr-xr-x 1 root shell     1269 2008-12-31 10:00 uart_test.sh
+-rwxr-xr-x 1 root shell     3102 2008-12-31 10:00 ufs_rpmb_test.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 ulimit -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 umount -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 uname -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 uniq -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 unix2dos -> toybox
+-rwxr-xr-x 1 root shell    68600 2008-12-31 10:00 unrd
+-rwxr-xr-x 1 root shell      239 2008-12-31 10:00 unrd_ion_buffer.sh
+-rwxr-xr-x 1 root shell   140376 2008-12-31 10:00 upgrade_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 uptime -> toybox
+-rwxr-xr-x 1 root shell    68544 2008-12-31 10:00 usb_bulk_raw
+-rwxr-xr-x 1 root shell    68688 2008-12-31 10:00 usb_bulk_xfer_test_v2
+-rwxr-xr-x 1 root shell    68704 2008-12-31 10:00 usb_bulk_xfer_test_v2_async
+-rwxr-xr-x 1 root shell    68480 2008-12-31 10:00 usb_bulk_xfer_test_v3
+-rwxr-xr-x 1 root shell     1003 2008-12-31 10:00 usb_dump_test.sh
+-rwxr-xr-x 1 root shell      806 2008-12-31 10:00 usb_hub_check.sh
+-rwxr-xr-x 1 root shell     1507 2008-12-31 10:00 usb_hub_test.sh
+-rwxr-xr-x 1 root shell     1763 2008-12-31 10:00 usb_match_otgstate.sh
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 usleep -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 uudecode -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 uuencode -> toybox
+-rwxr-xr-x 1 root shell   271160 2008-12-31 10:00 v1_memleak_test
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 vmstat -> toybox
+-rwxr-xr-x 1 root shell  1068696 2008-12-31 10:00 vold
+-rwxr-xr-x 1 root shell    69016 2008-12-31 10:00 vold_prepare_subdirs
+-rwxr-xr-x 1 root shell     4327 2008-12-31 10:00 vold_test.sh
+-rwxr-xr-x 1 root shell   481008 2008-12-31 10:00 vsi_h264_testdec
+-rwxr-xr-x 1 root shell   278272 2008-12-31 10:00 vsi_jpeg_testdec
+-rwxr-xr-x 1 root shell    68872 2008-12-31 10:00 wait_for_keymaster
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 wc -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 which -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 whoami -> toybox
+-rwxr-xr-x 1 root shell    33909 2008-12-31 10:00 wifi_bt_bss_mgmt.sh
+-rwxr-xr-x 1 root shell     3601 2008-12-31 10:00 wifi_user_config.sh
+-rwxr-xr-x 1 root shell    70808 2008-12-31 10:00 wlm_mid_info_dump
+-rwxr-xr-x 1 root shell    74296 2008-12-31 10:00 wlm_share_info_dump
+-rwxr-xr-x 1 root shell   202520 2008-12-31 10:00 wpa_cli
+-rwxr-xr-x 1 root shell  1936664 2008-12-31 10:00 wpa_supplicant
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 xargs -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 xxd -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 yes -> toybox
+lrwxr-xr-x 1 root shell        6 2008-12-31 10:00 zcat -> toybox
+-rwxr-xr-x 1 root shell     5035 2008-12-31 10:00 zv900_app_liveview_test.sh
+-rwxr-xr-x 1 root shell     2974 2008-12-31 10:00 zv900_timing_switch_test.sh
+
+/system/xbin:
+total 5468
+-rwxr-xr-x 1 root shell  136704 2008-12-31 10:00 avdtptest
+-rwxr-xr-x 1 root shell   68760 2008-12-31 10:00 avinfo
+-rwxr-xr-x 1 root shell   68864 2008-12-31 10:00 avtest
+-rwxr-xr-x 1 root shell  136584 2008-12-31 10:00 bluetoothctl
+-rwxr-xr-x 1 root shell   69944 2008-12-31 10:00 bneptest
+-rwxr-xr-x 1 root shell  203984 2008-12-31 10:00 btmgmt
+-rwxr-xr-x 1 root shell  533808 2008-12-31 10:00 btmon
+-rwxr-xr-x 1 root shell   69008 2008-12-31 10:00 btproxy
+-rwxr-xr-x 1 root shell 2033320 2008-12-31 10:00 busybox
+-rwxr-xr-x 1 root shell 1211496 2008-12-31 10:00 dji_update_engine
+-rwxr-xr-x 1 root shell  219280 2008-12-31 10:00 haltest
+-rwxr-xr-x 1 root shell  201688 2008-12-31 10:00 hciconfig
+-rwxr-xr-x 1 root shell  267496 2008-12-31 10:00 hcidump
+-rwxr-xr-x 1 root shell  139664 2008-12-31 10:00 hcitool
+-rwxr-xr-x 1 root shell   68568 2008-12-31 10:00 l2ping
+-rwxr-xr-x 1 root shell   68960 2008-12-31 10:00 l2test
+-rwxr-xr-x 1 root shell   68704 2008-12-31 10:00 latencytop
+-rwxr-xr-x 1 root shell   68728 2008-12-31 10:00 librank
+-rwxr-xr-x 1 root shell  136232 2008-12-31 10:00 mcaptest
+-rwxr-xr-x 1 root shell   70784 2008-12-31 10:00 mmc_utils
+-rwsr-sr-x 1 root root    68384 2008-12-31 10:00 procmem
+-rwxr-xr-x 1 root shell   68488 2008-12-31 10:00 procrank
+-rwxr-xr-x 1 root shell   69048 2008-12-31 10:00 rctest
+-rwxr-xr-x 1 root shell   69400 2008-12-31 10:00 rfcomm
+-rwxr-xr-x 1 root shell  144720 2008-12-31 10:00 sdptool
+-rwxr-xr-x 1 root shell   68424 2008-12-31 10:00 showmap
+-rwxr-xr-x 1 root shell   68440 2008-12-31 10:00 showslab
+-rwsr-x--- 1 root shell   68400 2008-12-31 10:00 su

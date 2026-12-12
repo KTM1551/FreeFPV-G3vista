@@ -1,0 +1,8 @@
+{
+  "product": "e3t_zv902",
+  "build": "38460",
+  "binary_sha256": "265ee0c7e2e9c6a8749be6a9631d954a6a99bf2384c8309224d5fdf8689a8ebe",
+  "input": "generated on device, no media, no radio access",
+  "test": "lab/tests/test_vista_rx_consumer.c, no arguments",
+  "result": "PASS: generated non-video data; bounded demap (0 grants), retained tail, loss, truncation, compact labels and erasures."
+}

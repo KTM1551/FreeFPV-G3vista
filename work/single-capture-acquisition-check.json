@@ -1,0 +1,468 @@
+{
+  "input_sha256": {
+    "work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq": "acc6f4750e916d4d8c79cff7673a1c94615bc5477fcbab66c93b975f4135cefc",
+    "work/g3-upper8-k5565lmp/02.iq": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+    "work/grant-tb-v1-accepted.jsonl": "1b105bf3d8ca546d148f86ffa87dd0cb3c856c58d4dd59e1b585fc67c3e2837a",
+    "work/control-guided-windows-v1.npz": "7a79852c0905bc1ed66d3eb558a3939abadb77eaf5a236cd9e38644d581cf4fc",
+    "work/g3-upper8-k5565lmp/physical-g3-media-rv.json": "996ac74d486d0bcd2bf777df485c025d7dd1fe4dc867c69eed2e80b5d231d6f5"
+  },
+  "host_receiver_sha256": "cf011324fc973c7f84e3b4b9070afd0f154dfa2d34b630c59abc4c74b47e844f",
+  "center": {
+    "source": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq",
+    "ci16_words": 327680,
+    "paired_sample_times": 163840,
+    "coordinates": "Zero-based serial ci16 words; windows are half-open. s2/s2b instead select even/odd words in 8-byte paired frames at the same tuning.",
+    "replay_by_format": {
+      "ci16": {
+        "verified_controls": 4,
+        "complete_packets": 0
+      },
+      "s2": {
+        "verified_controls": 0,
+        "complete_packets": 0
+      },
+      "s2b": {
+        "verified_controls": 0,
+        "complete_packets": 0
+      }
+    },
+    "grants": [
+      {
+        "archive_half": "first",
+        "half_relative_start": 81695,
+        "archive_window": [
+          81695,
+          112415
+        ],
+        "native_window": [
+          81697,
+          112417
+        ],
+        "grid_all_zero_row_indices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "allocations": [
+          {
+            "side": -1,
+            "mcs": 22,
+            "tbs_bits": 34776,
+            "gross_bytes": 4347,
+            "manifest_accepted_data_rows": 0,
+            "native": {
+              "sample": 81697,
+              "side": -1,
+              "mcs": 22,
+              "rv": 2,
+              "blocks": 6,
+              "crc24b_mask": 0,
+              "complete": false
+            }
+          },
+          {
+            "side": 1,
+            "mcs": 17,
+            "tbs_bits": 25136,
+            "gross_bytes": 3142,
+            "manifest_accepted_data_rows": 0,
+            "native": {
+              "sample": 81697,
+              "side": 1,
+              "mcs": 17,
+              "rv": 0,
+              "blocks": 5,
+              "crc24b_mask": 0,
+              "complete": false
+            }
+          }
+        ],
+        "gross_bytes": 7489
+      },
+      {
+        "archive_half": "first",
+        "half_relative_start": 112415,
+        "archive_window": [
+          112415,
+          143135
+        ],
+        "native_window": [
+          112416,
+          143136
+        ],
+        "grid_all_zero_row_indices": [],
+        "allocations": [
+          {
+            "side": -1,
+            "mcs": 21,
+            "tbs_bits": 32472,
+            "gross_bytes": 4059,
+            "manifest_accepted_data_rows": 2,
+            "native": {
+              "sample": 112416,
+              "side": -1,
+              "mcs": 21,
+              "rv": 0,
+              "blocks": 6,
+              "crc24b_mask": 2,
+              "complete": false
+            }
+          },
+          {
+            "side": 1,
+            "mcs": 21,
+            "tbs_bits": 32472,
+            "gross_bytes": 4059,
+            "manifest_accepted_data_rows": 5,
+            "native": {
+              "sample": 112416,
+              "side": 1,
+              "mcs": 21,
+              "rv": 0,
+              "blocks": 6,
+              "crc24b_mask": 3,
+              "complete": false
+            }
+          }
+        ],
+        "gross_bytes": 8118
+      },
+      {
+        "archive_half": "first",
+        "half_relative_start": 143135,
+        "archive_window": [
+          143135,
+          173855
+        ],
+        "native_window": [
+          143136,
+          173856
+        ],
+        "grid_all_zero_row_indices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "allocations": [
+          {
+            "side": -1,
+            "mcs": 22,
+            "tbs_bits": 34776,
+            "gross_bytes": 4347,
+            "manifest_accepted_data_rows": 4,
+            "native": {
+              "sample": 143136,
+              "side": -1,
+              "mcs": 22,
+              "rv": 2,
+              "blocks": 6,
+              "crc24b_mask": 0,
+              "complete": false
+            }
+          },
+          {
+            "side": 1,
+            "mcs": 18,
+            "tbs_bits": 27056,
+            "gross_bytes": 3382,
+            "manifest_accepted_data_rows": 1,
+            "native": {
+              "sample": 143136,
+              "side": 1,
+              "mcs": 18,
+              "rv": 0,
+              "blocks": 5,
+              "crc24b_mask": 0,
+              "complete": false
+            }
+          }
+        ],
+        "gross_bytes": 7729
+      },
+      {
+        "archive_half": "last",
+        "half_relative_start": 10017,
+        "archive_window": [
+          173857,
+          204577
+        ],
+        "native_window": [
+          173855,
+          204575
+        ],
+        "grid_all_zero_row_indices": [],
+        "allocations": [
+          {
+            "side": -1,
+            "mcs": 22,
+            "tbs_bits": 34776,
+            "gross_bytes": 4347,
+            "manifest_accepted_data_rows": 2,
+            "native": {
+              "sample": 173855,
+              "side": -1,
+              "mcs": 22,
+              "rv": 0,
+              "blocks": 6,
+              "crc24b_mask": 0,
+              "complete": false
+            }
+          },
+          {
+            "side": 1,
+            "mcs": 22,
+            "tbs_bits": 34776,
+            "gross_bytes": 4347,
+            "manifest_accepted_data_rows": 6,
+            "native": {
+              "sample": 173855,
+              "side": 1,
+              "mcs": 22,
+              "rv": 0,
+              "blocks": 6,
+              "crc24b_mask": 0,
+              "complete": false
+            }
+          }
+        ],
+        "gross_bytes": 8694
+      }
+    ],
+    "gross_scheduled_transport_bytes": 32030,
+    "gross_assumptions": "Both sides; all scheduled TBs new. Includes MAC overhead. Not received bytes.",
+    "stored_grid": {
+      "shape_for_this_file": [
+        4,
+        12,
+        1520
+      ],
+      "bin_min": -760,
+      "bin_max": 760,
+      "negative_tones": 760,
+      "positive_tones": 760
+    },
+    "center_erasure_model": "Per allocation: at most 700 tones per accepted data row out of 1200; 500 other positions have zero likelihood. Rejected rows contribute none. The 760 stored bins per side are a grid extent, not a physical RF cutoff.",
+    "cp_reference": "20 kHz DC notch, 112 words at CP+24, tail lag 2048. Absolute mean-subtracted complex correlation normalized by both window norms. Search all serial starts except within \u00b1112 words of the query.",
+    "cp_checks": [
+      {
+        "grant_number": 2,
+        "page_boundary_ci16_word": 128512,
+        "byte_offset": 514048,
+        "page_peak_to_flank_ratio": 50.5,
+        "inside_both_grant_windows": true,
+        "between_reference_windows": true,
+        "before": {
+          "slot_in_grant": 0,
+          "symbol_in_slot": 6,
+          "cp_start": 125583,
+          "cp_length": 144,
+          "prefix_to_tail": {
+            "query_start": 125607,
+            "expected_start": 127655,
+            "at_expected": 0.99734,
+            "best_other_start": 127655,
+            "best_other_score": 0.99734
+          },
+          "tail_to_prefix": {
+            "query_start": 127655,
+            "expected_start": 125607,
+            "at_expected": 0.99734,
+            "best_other_start": 125607,
+            "best_other_score": 0.99734
+          }
+        },
+        "crossing": {
+          "slot_in_grant": 1,
+          "symbol_in_slot": 0,
+          "cp_start": 127775,
+          "cp_length": 160,
+          "prefix_to_tail": {
+            "query_start": 127799,
+            "expected_start": 129847,
+            "at_expected": 0.099099,
+            "best_other_start": 253216,
+            "best_other_score": 0.407436
+          },
+          "tail_to_prefix": {
+            "query_start": 129847,
+            "expected_start": 127799,
+            "at_expected": 0.099099,
+            "best_other_start": 124424,
+            "best_other_score": 0.44631
+          }
+        },
+        "after": {
+          "slot_in_grant": 1,
+          "symbol_in_slot": 1,
+          "cp_start": 129983,
+          "cp_length": 144,
+          "prefix_to_tail": {
+            "query_start": 130007,
+            "expected_start": 132055,
+            "at_expected": 0.997144,
+            "best_other_start": 132055,
+            "best_other_score": 0.997144
+          },
+          "tail_to_prefix": {
+            "query_start": 132055,
+            "expected_start": 130007,
+            "at_expected": 0.997144,
+            "best_other_start": 130007,
+            "best_other_score": 0.997144
+          }
+        }
+      },
+      {
+        "grant_number": 4,
+        "page_boundary_ci16_word": 193024,
+        "byte_offset": 772096,
+        "page_peak_to_flank_ratio": 70.18,
+        "inside_both_grant_windows": true,
+        "between_reference_windows": true,
+        "before": {
+          "slot_in_grant": 1,
+          "symbol_in_slot": 0,
+          "cp_start": 189217,
+          "cp_length": 160,
+          "prefix_to_tail": {
+            "query_start": 189241,
+            "expected_start": 191289,
+            "at_expected": 0.996423,
+            "best_other_start": 191289,
+            "best_other_score": 0.996423
+          },
+          "tail_to_prefix": {
+            "query_start": 191289,
+            "expected_start": 189241,
+            "at_expected": 0.996423,
+            "best_other_start": 189241,
+            "best_other_score": 0.996423
+          }
+        },
+        "crossing": {
+          "slot_in_grant": 1,
+          "symbol_in_slot": 1,
+          "cp_start": 191425,
+          "cp_length": 144,
+          "prefix_to_tail": {
+            "query_start": 191449,
+            "expected_start": 193497,
+            "at_expected": 0.080313,
+            "best_other_start": 185662,
+            "best_other_score": 0.492551
+          },
+          "tail_to_prefix": {
+            "query_start": 193497,
+            "expected_start": 191449,
+            "at_expected": 0.080313,
+            "best_other_start": 214333,
+            "best_other_score": 0.549504
+          }
+        },
+        "after": {
+          "slot_in_grant": 1,
+          "symbol_in_slot": 2,
+          "cp_start": 193617,
+          "cp_length": 144,
+          "prefix_to_tail": {
+            "query_start": 193641,
+            "expected_start": 195689,
+            "at_expected": 0.995405,
+            "best_other_start": 195689,
+            "best_other_score": 0.995405
+          },
+          "tail_to_prefix": {
+            "query_start": 195689,
+            "expected_start": 193641,
+            "at_expected": 0.995405,
+            "best_other_start": 193641,
+            "best_other_score": 0.995405
+          }
+        }
+      }
+    ],
+    "producer_continuity_verified": false,
+    "interpretation": "The selected prefixes are impaired in the serial view. This does not prove a physical sample drop, its duration, or continuous acquisition under either layout."
+  },
+  "upper": {
+    "source": "work/g3-upper8-k5565lmp/02.iq",
+    "format": "s2 lane 0, upper allocation",
+    "producer_continuity_verified": false,
+    "replay": {
+      "verified_controls": 3,
+      "complete_packets": 3
+    },
+    "packets": [
+      {
+        "sample": 12121,
+        "mcs": 20,
+        "rv": 0,
+        "bytes": 3622,
+        "sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+        "block_crc24b_mask": 31,
+        "crc24a": true
+      },
+      {
+        "sample": 42842,
+        "mcs": 16,
+        "rv": 2,
+        "bytes": 2833,
+        "sha256": "f24b6039bef8c68842ae55be24926ceb344467cbd7d184b7f7a75d221f10bc40",
+        "block_crc24b_mask": 15,
+        "crc24a": true
+      },
+      {
+        "sample": 104281,
+        "mcs": 20,
+        "rv": 2,
+        "bytes": 3622,
+        "sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+        "block_crc24b_mask": 31,
+        "crc24a": true
+      }
+    ],
+    "unique_channel1_fragments": [
+      {
+        "sequence": 44772,
+        "fragment": 1,
+        "bytes": 2539,
+        "samples": [
+          42842
+        ]
+      },
+      {
+        "sequence": 44773,
+        "fragment": 1,
+        "bytes": 98,
+        "samples": [
+          12121,
+          104281
+        ]
+      },
+      {
+        "sequence": 44774,
+        "fragment": 0,
+        "bytes": 2530,
+        "samples": [
+          12121,
+          104281
+        ]
+      }
+    ],
+    "unique_channel1_bytes": 5167,
+    "tail_record": 44774,
+    "tail_record_sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a",
+    "trailer_bytes": 8,
+    "declared_frame_bytes": 29477,
+    "frame_sum_verified": false,
+    "max_frame_bytes_in_verified_fragments": 5159,
+    "min_frame_bytes_outside_verified_fragments": 24318,
+    "assumption": "Credit every unique channel-1 byte other than the known trailer to this frame, including both incomplete records. Applies only to the verified transports in this file."
+  }
+}

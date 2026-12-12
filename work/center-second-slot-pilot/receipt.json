@@ -1,0 +1,372 @@
+{
+  "scope": "Offline native center decoder; one regular IQ file and one layout per invocation. Views, receiver modes, and RV choices are not independent acquisitions.",
+  "unique_files": 190,
+  "views_per_mode": 570,
+  "formats": [
+    "ci16",
+    "s2",
+    "s2b"
+  ],
+  "inputs": "160 SHA-256-pinned native archive entries plus 30 nonempty center finite RX0/RX1 sidecars with matching host and device hashes. Historical/off-center controls are included separately. Excludes upper-offset experiments, derived or stale duplicate paths, and empty transfers.",
+  "acquisition_continuity": "Two adjacent slots of bytes in the named file. No producer sample counter is available to certify RF-time continuity.",
+  "comparison": "first = original shared first-slot pilot; local = original --slot-pilots; second = shared second-slot pilot. All use --grant-window --fmt VIEW --mac --block-status. Each was tried with --grant-rv and RV0; skip the RV0 rerun only when no control passes (RV cannot affect control). Counts collapse repeats of the same receiver observation across RV policy. Transmissions are keyed by source, layout, sample, side and payload hash.",
+  "acceptance": "A transport requires a nonzero payload with CRC24A, plus every CRC24B for segmented transports. MCS 0 has one code block with CRC24A and no separate CRC24B. No partial-block reports, alternate views, or source concatenations supply payloads.",
+  "compared_host_sha256": {
+    "before": "bdac342166c7559e954687014199cd812ca644cb06b9b28bba821fa416c9e568",
+    "final": "9326c98faee963a6b6f5fe61a4511f92e4f5a2a1ee7449441b80afd8891bac1b"
+  },
+  "final_validation": "The final host build reproduced all 1710 view/mode reports in 1843 receiver invocations, including control counts, individual block masks, complete payload bytes and their verified headers.",
+  "source_c_sha256": "58976eb42bbc19d1f1c14a965d654a70c1db1e43ac8a6ea789c6bb308eb17651",
+  "scan": {
+    "path": "scan.jsonl",
+    "sha256": "5cce4f04fd0618468c090ce7dec06c87c0663ebb05fdac58460e659e535ce5bc",
+    "group_counts": [
+      {
+        "group": "center_bracket_accepted",
+        "unique_files": 23,
+        "per_mode_views": 69,
+        "modes": {
+          "first": {
+            "grants": 87,
+            "transmissions": 5
+          },
+          "local": {
+            "grants": 87,
+            "transmissions": 5
+          },
+          "second": {
+            "grants": 18,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "center_bracket_rejected",
+        "unique_files": 5,
+        "per_mode_views": 15,
+        "modes": {
+          "first": {
+            "grants": 15,
+            "transmissions": 1
+          },
+          "local": {
+            "grants": 15,
+            "transmissions": 1
+          },
+          "second": {
+            "grants": 2,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "center_finite_accepted",
+        "unique_files": 24,
+        "per_mode_views": 72,
+        "modes": {
+          "first": {
+            "grants": 5,
+            "transmissions": 0
+          },
+          "local": {
+            "grants": 5,
+            "transmissions": 0
+          },
+          "second": {
+            "grants": 6,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "center_finite_rejected",
+        "unique_files": 6,
+        "per_mode_views": 18,
+        "modes": {
+          "first": {
+            "grants": 7,
+            "transmissions": 0
+          },
+          "local": {
+            "grants": 7,
+            "transmissions": 0
+          },
+          "second": {
+            "grants": 10,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "center_gain_survey",
+        "unique_files": 25,
+        "per_mode_views": 75,
+        "modes": {
+          "first": {
+            "grants": 0,
+            "transmissions": 0
+          },
+          "local": {
+            "grants": 0,
+            "transmissions": 0
+          },
+          "second": {
+            "grants": 0,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "center_iq_diagnostic",
+        "unique_files": 5,
+        "per_mode_views": 15,
+        "modes": {
+          "first": {
+            "grants": 6,
+            "transmissions": 0
+          },
+          "local": {
+            "grants": 6,
+            "transmissions": 0
+          },
+          "second": {
+            "grants": 7,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "historical_or_control",
+        "unique_files": 60,
+        "per_mode_views": 180,
+        "modes": {
+          "first": {
+            "grants": 0,
+            "transmissions": 0
+          },
+          "local": {
+            "grants": 0,
+            "transmissions": 0
+          },
+          "second": {
+            "grants": 0,
+            "transmissions": 0
+          }
+        }
+      },
+      {
+        "group": "historical_vista",
+        "unique_files": 42,
+        "per_mode_views": 126,
+        "modes": {
+          "first": {
+            "grants": 21,
+            "transmissions": 2
+          },
+          "local": {
+            "grants": 21,
+            "transmissions": 3
+          },
+          "second": {
+            "grants": 21,
+            "transmissions": 4
+          }
+        }
+      }
+    ]
+  },
+  "per_mode": {
+    "first": {
+      "verified_grants": 141,
+      "transmissions": 8,
+      "distinct_payloads": 8
+    },
+    "local": {
+      "verified_grants": 141,
+      "transmissions": 9,
+      "distinct_payloads": 9
+    },
+    "second": {
+      "verified_grants": 64,
+      "transmissions": 4,
+      "distinct_payloads": 3
+    }
+  },
+  "before_either_mode_unique_payloads": 9,
+  "union_unique_payloads": 10,
+  "additional_transmissions": 2,
+  "new_distinct_payloads": [
+    "a2c1caed7f66a5a38e91ab7db2f33d7e02504601415be5a3d21f91e67c323704"
+  ],
+  "result": "All added transmissions are from s_12.iq at sample 70158. Negative-side MCS 6 repeats the exact bytes already decodable by --slot-pilots --grant-rv at 39436. Positive-side MCS 0 is new. No additional transport in the bracket-accepted, bracket-rejected, finite-accepted, finite-rejected, or gain-survey sets. No new channel-1 record.",
+  "capture": {
+    "path": "captures/vista_mcs22/s_12.iq",
+    "sha256": "bcf8a320af81c5d6fcbfa2dc493fbc51607586e5e27283ae92243d0505594f10",
+    "format": "s2",
+    "class": "historical linked Vista; not part of later bracket-accepted cohort",
+    "acquisition_metadata": "captures/vista_mcs22/meta.txt"
+  },
+  "reproduce": [
+    "make",
+    "-C",
+    "lab/native",
+    "host"
+  ],
+  "receiver_argv": [
+    "work/native-vista/vista_iq_replay_host",
+    "--grant-window",
+    "--grant-rv",
+    "--second-slot-pilot",
+    "--fmt",
+    "s2",
+    "--mac",
+    "--block-status",
+    "captures/vista_mcs22/s_12.iq"
+  ],
+  "payload_byte_order": "Binary files are the native transport output in PHY byte order. Application header and body hex below are in MAC byte order after per-byte bit reversal.",
+  "symbol3_curvature_cross_check": {
+    "method": "Diagnostic on the original exact S2 lane-0 window at sample 70158. Remove the complex window mean; derotate each 2048-point symbol-3 FFT with the recorded shared carrier and grant-relative anchor. Within each physical comb, let d[j]=Y[j+1]*conj(Y[j]); take the unit phasor of d[j]*conj(d[j-1]). Use j=15..139 for training and j=160..284 for held-out measurement (zero-based within 300 bins). q=-601*arg(mean phasor)/(2*pi); held coherence is the magnitude of the held mean. Curvature alone does not identify the full transmitted sequence. No effect on timing, control, or transport acceptance.",
+    "negative_even_bins_-600_to_-2": {
+      "first_slot": {"train_q": 1.118821, "held_q": 0.963296, "held_coherence": 0.943101},
+      "second_slot": {"train_q": 129.181327, "held_q": 129.629438, "held_coherence": 0.849099}
+    },
+    "positive_odd_bins_1_to_599": {
+      "first_slot": {"train_q": 1.101790, "held_q": 25.680906, "held_coherence": 0.228590},
+      "second_slot": {"train_q": 130.521017, "held_q": 68.846275, "held_coherence": 0.201810}
+    },
+    "comparison": "On the same negative-even bins at the earlier MCS-6 observation (sample 39436), slot one gave held q=127.559794 and coherence 0.831365. At 70158 the fixed q=1 versus q=128 held real scores were 0.943101 versus 0.226636 for slot one and 0.190295 versus 0.848976 for slot two."
+  },
+  "windows": [
+    {
+      "sample_start": 39436,
+      "exclusive_end": 70156,
+      "original_paired_bytes_sha256": "bbb639b360869e41f95835f420f6181ba3917da5ac14d470b2075dcfbc81348a",
+      "exact_window_reproduced": true,
+      "first_slot_held_errors_of_960": [
+        159,
+        177
+      ],
+      "first_slot_copies_crc8_passed_and_agreed": 2,
+      "shared_carrier_rad_per_sample": 0.0011031262716611242,
+      "shared_pilot_fft_start_in_window": 22096,
+      "transports": [
+        {
+          "side": -1,
+          "mcs": 6,
+          "rv": 2,
+          "bytes": 791,
+          "sha256": "f3247ada3a8653b6ecaf3c934f00e93fcc33202a9ff03cfa5a8479a5aa60088c",
+          "file": "s12-mcs6-f3247ada3a86.bin",
+          "crc24a": true,
+          "code_blocks": 2,
+          "crc24b_mask": 3,
+          "verified_application_headers": [
+            {
+              "kind": "duml",
+              "offset": 3,
+              "bytes": 50,
+              "sequence": 10312,
+              "command_set": 3,
+              "command_id": 162,
+              "crc8": true,
+              "crc16": true,
+              "transport_verified": true,
+              "frame_hex": "55320406090e48280003a2000038ef821c5c6f45d6d42d000000000000faffb6ff0c00ffffffff0000720500000011009b3c"
+            },
+            {
+              "kind": "duml",
+              "offset": 55,
+              "bytes": 15,
+              "sequence": 2468,
+              "command_set": 21,
+              "command_id": 223,
+              "crc8": true,
+              "crc16": true,
+              "transport_verified": true,
+              "frame_hex": "550f04a2211ca4090015dfa7213ecb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_start": 70158,
+      "exclusive_end": 100878,
+      "original_paired_bytes_sha256": "c648577b87164257eaacdb8b2c6f49fb6dccaa36902f2393336f31c90e81654a",
+      "exact_window_reproduced": true,
+      "first_slot_held_errors_of_960": [
+        190,
+        189
+      ],
+      "first_slot_copies_crc8_passed_and_agreed": 2,
+      "shared_carrier_rad_per_sample": 0.001091585105027358,
+      "shared_pilot_fft_start_in_window": 22096,
+      "transports": [
+        {
+          "side": -1,
+          "mcs": 6,
+          "rv": 0,
+          "bytes": 791,
+          "sha256": "f3247ada3a8653b6ecaf3c934f00e93fcc33202a9ff03cfa5a8479a5aa60088c",
+          "file": "s12-mcs6-f3247ada3a86.bin",
+          "crc24a": true,
+          "code_blocks": 2,
+          "crc24b_mask": 3,
+          "verified_application_headers": [
+            {
+              "kind": "duml",
+              "offset": 3,
+              "bytes": 50,
+              "sequence": 10312,
+              "command_set": 3,
+              "command_id": 162,
+              "crc8": true,
+              "crc16": true,
+              "transport_verified": true,
+              "frame_hex": "55320406090e48280003a2000038ef821c5c6f45d6d42d000000000000faffb6ff0c00ffffffff0000720500000011009b3c"
+            },
+            {
+              "kind": "duml",
+              "offset": 55,
+              "bytes": 15,
+              "sequence": 2468,
+              "command_set": 21,
+              "command_id": 223,
+              "crc8": true,
+              "crc16": true,
+              "transport_verified": true,
+              "frame_hex": "550f04a2211ca4090015dfa7213ecb"
+            }
+          ]
+        },
+        {
+          "side": 1,
+          "mcs": 0,
+          "rv": 2,
+          "bytes": 91,
+          "sha256": "a2c1caed7f66a5a38e91ab7db2f33d7e02504601415be5a3d21f91e67c323704",
+          "file": "s12-mcs0-a2c1caed7f66.bin",
+          "crc24a": true,
+          "code_blocks": 1,
+          "crc24b_mask": null,
+          "verified_application_headers": [
+            {
+              "kind": "mac_fragment",
+              "header_offset": 1,
+              "sequence": 6055,
+              "channel": 0,
+              "fragment": 0,
+              "final": true,
+              "declared": 29,
+              "available": 29,
+              "transport_verified": true,
+              "mac_header_hex": "1d80a7178008",
+              "body_hex": "121c800035350000000000003f3f0000000000003f3f00000000000066"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "controls": "Separate validation on the exact 70158 window: removing the second pilot or either first-slot control yields zero grants/packets; removing only the first pilot preserves both packets. Removing one paired sample rejects the short input. These modified controls are not acquisition evidence."
+}

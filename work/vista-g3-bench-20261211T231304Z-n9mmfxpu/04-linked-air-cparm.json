@@ -1,0 +1,70 @@
+{
+  "stage": "linked",
+  "samples": [
+    {
+      "start_utc": "2026-12-11T23:26:26.652Z",
+      "end_utc": "2026-12-11T23:26:28.956Z",
+      "index": 2,
+      "inode": 16389,
+      "byte_start": 7536640,
+      "byte_end": 7569408,
+      "fields": {
+        "bytes": 32768,
+        "framed": 888,
+        "ascii_records": 872,
+        "encoder_ready": 15,
+        "prio3_drop": 0,
+        "event_20700": 0,
+        "event_20606": 0,
+        "event_20538": 0,
+        "event_20583": 0,
+        "event_20584": 0,
+        "event_20576": 0
+      }
+    },
+    {
+      "start_utc": "2026-12-11T23:26:29.461Z",
+      "end_utc": "2026-12-11T23:26:31.823Z",
+      "index": 2,
+      "inode": 16389,
+      "byte_start": 8335360,
+      "byte_end": 8368128,
+      "fields": {
+        "bytes": 32768,
+        "framed": 894,
+        "ascii_records": 879,
+        "encoder_ready": 14,
+        "prio3_drop": 0,
+        "event_20700": 0,
+        "event_20606": 0,
+        "event_20538": 0,
+        "event_20583": 0,
+        "event_20584": 0,
+        "event_20576": 0
+      }
+    },
+    {
+      "start_utc": "2026-12-11T23:26:32.328Z",
+      "end_utc": "2026-12-11T23:26:34.749Z",
+      "index": 2,
+      "inode": 16389,
+      "byte_start": 9101312,
+      "byte_end": 9134080,
+      "fields": {
+        "bytes": 32768,
+        "framed": 895,
+        "ascii_records": 879,
+        "encoder_ready": 15,
+        "prio3_drop": 0,
+        "event_20700": 0,
+        "event_20606": 0,
+        "event_20538": 0,
+        "event_20583": 0,
+        "event_20584": 0,
+        "event_20576": 0
+      }
+    }
+  ],
+  "source": "Vista CPARM diagnostic log",
+  "raw_iq": false
+}

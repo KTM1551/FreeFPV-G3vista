@@ -1,0 +1,175 @@
+'[ERROR] p_t_msg->st_media_cp_data_req.u16_sep_6d_enable = %d' string=0x5c508 runtime=0x1007c508
+ refs: 0x5c304/adr
+  ref=0x5c304 runtime=0x1007c304 function~=0x5c1fc runtime~=0x1007c1fc
+   0x1007c2f4: ldrb    r1, [r4]
+   0x1007c2f8: ldr     r0, [pc, #0x200]
+   0x1007c2fc: bl      #0x1006d728
+   0x1007c300: ldrh    r1, [r6, #0x34]
+>> 0x1007c304: add     r0, pc, #0x1fc
+   0x1007c308: bl      #0x1006d728
+   0x1007c30c: mov     r0, r5
+   0x1007c310: pop     {r2, r3, r4, r5, r6, r7, r8, sb, sl, pc}
+   0x1007c314: push    {r3, r4, r5, r6, r7, r8, sb, lr}
+   0x1007c318: mov     r8, r0
+   0x1007c31c: mov     r7, r1
+   0x1007c320: mov     sb, r2
+   0x1007c324: ldr     r2, [pc, #0x21c]
+   0x1007c328: mov     r1, #0x2c
+'ThreadDmi15MediaStoreCmdRx: invalid SET_ENC_PARAM!' string=0x612d4 runtime=0x100812d4
+ refs: 0x60f90/adr
+  ref=0x60f90 no-prologue
+   0x10080f80: ldr     r2, [r0]
+   0x10080f84: mov     r0, #7
+   0x10080f88: ldr     r1, [sp, #0x64]
+   0x10080f8c: bl      #0x1007dc90
+>> 0x10080f90: add     r0, pc, #0x33c
+   0x10080f94: bl      #0x1006d728
+   0x10080f98: b       #0x10081f38
+   0x10080f9c: ldr     r0, [sp, #0x70]
+   0x10080fa0: ldr     r1, [sp, #0x6c]
+   0x10080fa4: add     r0, r0, r1
+   0x10080fa8: ldr     r1, [pc, #0x31c]
+   0x10080fac: str     r0, [sp, #0x4c]
+   0x10080fb0: ldr     r0, [sp, #0x78]
+   0x10080fb4: add     r0, r0, r1
+'ThreadDmi15MediaStoreCmdRx: failed! read addr=%x, len=%u' string=0x609ac runtime=0x100809ac
+ refs: 0x606c8/adr, 0x61040/ldr/lit=0x61308, 0x611ec/ldr/lit=0x61308, 0x61460/ldr/lit=0x61308, 0x618b4/ldr/lit=0x61308, 0x61de8/ldr/lit=0x61308, 0x61ecc/ldr/lit=0x61308
+  ref=0x606c8 runtime=0x100806c8 function~=0x5dc90 runtime~=0x1007dc90
+   0x100806b8: ldr     r0, [sp, #0x78]
+   0x100806bc: add     r0, r0, r1
+   0x100806c0: str     r0, [sp, #0x44]
+   0x100806c4: mov     r1, r0
+>> 0x100806c8: add     r0, pc, #0x2dc
+   0x100806cc: ldr     r2, [sp, #0x7c]
+   0x100806d0: bl      #0x1006d728
+   0x100806d4: b       #0x10081f38
+   0x100806d8: ldr     r0, [sp, #0x78]
+   0x100806dc: ldr     r1, [sp, #0x70]
+   0x100806e0: add     r0, r0, r1
+   0x100806e4: ldr     r1, [pc, #-0xcf8]
+   0x100806e8: add     r0, r0, r1
+   0x100806ec: str     r0, [sp, #0x50]
+  ref=0x61040 no-prologue
+   0x10081030: ldr     r0, [sp, #0x78]
+   0x10081034: add     r0, r0, r1
+   0x10081038: str     r0, [sp, #0x4c]
+   0x1008103c: mov     r1, r0
+>> 0x10081040: ldr     r0, [pc, #0x2c0]
+   0x10081044: ldr     r2, [sp, #0x7c]
+   0x10081048: bl      #0x1006d728
+   0x1008104c: b       #0x10081f38
+   0x10081050: ldr     r0, [sp, #0x78]
+   0x10081054: ldr     r1, [sp, #0x70]
+   0x10081058: add     r0, r0, r1
+   0x1008105c: ldr     r1, [pc, #0x268]
+   0x10081060: add     r0, r0, r1
+   0x10081064: str     r0, [sp, #0x50]
+  ref=0x611ec no-prologue
+   0x100811dc: ldr     r0, [sp, #0x78]
+   0x100811e0: add     r0, r0, r1
+   0x100811e4: str     r0, [sp, #0x4c]
+   0x100811e8: mov     r1, r0
+>> 0x100811ec: ldr     r0, [pc, #0x114]
+   0x100811f0: ldr     r2, [sp, #0x7c]
+   0x100811f4: bl      #0x1006d728
+   0x100811f8: b       #0x10081f38
+   0x100811fc: ldr     r0, [sp, #0x78]
+   0x10081200: ldr     r1, [sp, #0x70]
+   0x10081204: add     r0, r0, r1
+   0x10081208: ldr     r1, [pc, #0xbc]
+   0x1008120c: add     r0, r0, r1
+   0x10081210: str     r0, [sp, #0x50]
+  ref=0x61460 no-prologue
+   0x10081450: ldr     r0, [sp, #0x78]
+   0x10081454: add     r0, r0, r1
+   0x10081458: str     r0, [sp, #0x4c]
+   0x1008145c: mov     r1, r0
+>> 0x10081460: ldr     r0, [pc, #-0x160]
+   0x10081464: ldr     r2, [sp, #0x7c]
+   0x10081468: bl      #0x1006d728
+   0x1008146c: b       #0x10081f38
+   0x10081470: ldr     r0, [sp, #0x78]
+   0x10081474: ldr     r1, [sp, #0x70]
+   0x10081478: add     r0, r0, r1
+   0x1008147c: ldr     r1, [pc, #-0x1b8]
+   0x10081480: add     r0, r0, r1
+   0x10081484: str     r0, [sp, #0x50]
+  ref=0x618b4 no-prologue
+   0x100818a4: ldr     r0, [sp, #0x78]
+   0x100818a8: add     r0, r0, r1
+   0x100818ac: str     r0, [sp, #0x40]
+   0x100818b0: mov     r1, r0
+>> 0x100818b4: ldr     r0, [pc, #-0x5b4]
+   0x100818b8: ldr     r2, [sp, #0x7c]
+   0x100818bc: bl      #0x1006d728
+   0x100818c0: b       #0x10081f38
+   0x100818c4: ldr     r0, [sp, #0x78]
+   0x100818c8: ldr     r1, [sp, #0x70]
+   0x100818cc: add     r0, r0, r1
+   0x100818d0: ldr     r1, [pc, #-0x60c]
+   0x100818d4: add     r0, r0, r1
+   0x100818d8: str     r0, [sp, #0x50]
+  ref=0x61de8 no-prologue
+   0x10081dd8: ldr     r0, [sp, #0x78]
+   0x10081ddc: add     r0, r0, r1
+   0x10081de0: str     r0, [sp, #0x44]
+   0x10081de4: mov     r1, r0
+>> 0x10081de8: ldr     r0, [pc, #-0xae8]
+   0x10081dec: ldr     r2, [sp, #0x7c]
+   0x10081df0: bl      #0x1006d728
+   0x10081df4: b       #0x10081f38
+   0x10081df8: ldr     r0, [sp, #0x78]
+   0x10081dfc: ldr     r1, [sp, #0x70]
+   0x10081e00: add     r0, r0, r1
+   0x10081e04: ldr     r1, [pc, #-0xb40]
+   0x10081e08: add     r0, r0, r1
+   0x10081e0c: str     r0, [sp, #0x50]
+  ref=0x61ecc no-prologue
+   0x10081ebc: ldr     r1, [pc, #-0xbf8]
+   0x10081ec0: add     r0, r0, r1
+   0x10081ec4: str     r0, [sp, #0x44]
+   0x10081ec8: mov     r1, r0
+>> 0x10081ecc: ldr     r0, [pc, #-0xbcc]
+   0x10081ed0: ldr     r2, [sp, #0x7c]
+   0x10081ed4: bl      #0x1006d728
+   0x10081ed8: b       #0x10081f38
+   0x10081edc: ldr     r0, [sp, #0x50]
+   0x10081ee0: ldrb    r0, [r0, #4]
+   0x10081ee4: cmp     r0, #0x64
+   0x10081ee8: bgt     #0x10081f18
+   0x10081eec: ldr     r0, [sp, #0x50]
+   0x10081ef0: ldrb    r1, [r0, #4]
+'ThreadDmi15NeighborCoreUsbTx cmd_len=%d' string=0x2dd518 runtime=0x102fd518
+ refs: 0x5d9f8/ldr/lit=0x5e878
+  ref=0x5d9f8 runtime=0x1007d9f8 function~=0x5d728 runtime~=0x1007d728
+   0x1007d9e8: str     r1, [sp]
+   0x1007d9ec: ldrb    r3, [r4, #0x49]
+   0x1007d9f0: ldrb    r2, [r4, #0x48]
+   0x1007d9f4: ldrh    r1, [r4, #0x1c]
+>> 0x1007d9f8: ldr     r0, [pc, #0xe78]
+   0x1007d9fc: bl      #0x1006d728
+   0x1007da00: nop     
+   0x1007da04: ldr     r0, [sp, #0x20]
+   0x1007da08: cmp     r0, #0
+   0x1007da0c: beq     #0x1007da30
+   0x1007da10: ldr     r1, [pc, #-0x974]
+   0x1007da14: ldr     r0, [sp, #0x20]
+   0x1007da18: str     r0, [r1]
+   0x1007da1c: add     r0, sp, #0x20
+'ThreadDmi15RelayUsbRx len=%d' string=0x2dd574 runtime=0x102fd574
+ refs: 0x5dc68/ldr/lit=0x5e88c
+  ref=0x5dc68 runtime=0x1007dc68 function~=0x5d728 runtime~=0x1007d728
+   0x1007dc58: ldr     r0, [r4, #0x28]
+   0x1007dc5c: ldrb    r3, [r0, #1]
+   0x1007dc60: ldrb    r2, [r0]
+   0x1007dc64: ldrh    r1, [r4, #0x1c]
+>> 0x1007dc68: ldr     r0, [pc, #0xc1c]
+   0x1007dc6c: bl      #0x1006d728
+   0x1007dc70: mov     r1, #0x6f
+   0x1007dc74: add     r0, sp, #0x1c
+   0x1007dc78: bl      #0x10196b04
+   0x1007dc7c: b       #0x1007dc88
+   0x1007dc80: nop     
+   0x1007dc84: b       #0x1007da8c
+   0x1007dc88: nop     
+   0x1007dc8c: b       #0x1007da80

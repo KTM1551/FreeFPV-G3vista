@@ -1,0 +1,29 @@
+host_utc=2026-12-10T16:38:27Z
+not work state, run as cp gnd mode, seq 0xED
+run time 0x000001B7
+5: dmi_data_ip: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UNKNOWN mode DEFAULT qlen 500
+    link/none 
+    RX: bytes  packets  errors  dropped overrun mcast   
+    0          0        0       0       0       0      
+    TX: bytes  packets  errors  dropped carrier collsns 
+    48         1        0       0       0       0      
+07-30 22:24:31.512 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b08d7
+07-30 22:24:31.733 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b09b4
+07-30 22:24:31.952 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b0a8f
+07-30 22:24:32.282 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b0bda
+07-30 22:24:32.502 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b0cb5
+07-30 22:24:32.722 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b0d91
+07-30 22:24:32.942 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b0e6e
+07-30 22:24:33.272 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b0fb7
+07-30 22:24:33.492 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1093
+07-30 22:24:33.712 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1170
+07-30 22:24:34.045 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b12bc
+07-30 22:24:34.263 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1396
+07-30 22:24:34.483 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1472
+07-30 22:24:34.703 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b154e
+07-30 22:24:35.033 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1698
+07-30 22:24:35.253 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1774
+07-30 22:24:35.473 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1851
+07-30 22:24:35.693 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b192c
+07-30 22:24:36.025 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1a78
+07-30 22:24:36.243 F/DUSS57  (  249): V5 fSINR 0, DlMCS 0, DlTpt 0.000000, DlFreq 0, DlBw 0, dschNum 0, dschErr 0, Noise0 0, Noise1 0, RSSI0 0, RSSI1 0, RSRP0 0, RSRP1 0, sync 0, errRemain 0, dist 0, h 0, ssfn b1b52

@@ -1,0 +1,22 @@
+{
+  "role": "background capture liveness; Vista/V1 off per operator",
+  "paired_with": "acquisition.json",
+  "antenna_mask": 1,
+  "sf_count": 2,
+  "requested_bytes": 1310720,
+  "post_filter_cfg": "0x00103100",
+  "retuned": false,
+  "start": "2026-12-12T03:07:21.943Z",
+  "producer_continuity_verified": false,
+  "pre_ping": "PONG tick=742148 dump_id=0xc4670000 dump_cfg=0x00103100 dump_dst=0x73278000 rxdfetop=0xc4680000 rfc_id=0xc4680000 txpool=1342308352x0",
+  "end": "2026-12-12T03:07:22.287Z",
+  "status": "IQ_CAPTURE st=0x732f0000 cfg=0x00103100 len=491520 -> /data/local/tmp/vista-rx0-control-5422b389a13c4e749cb03e1cbda81ca9.iq in 28.1 ms (16.67 MB/s)\nFirst 8 words: 00030065 00000000 0011ff97 00000000 00a2ff9d 00000000 008b00a5 00000000",
+  "device_bytes": 491520,
+  "host_bytes": 491520,
+  "host_sha256": "74064660ac4c127a3ff239836c63e4bc5f2792c93bc5bcf482848a824f98d69e",
+  "device_sha256": "74064660ac4c127a3ff239836c63e4bc5f2792c93bc5bcf482848a824f98d69e",
+  "nonempty_transfer": true,
+  "file": "rx0-background.iq",
+  "temporary_device_file_removed": true,
+  "post_ping": "PONG tick=742600 dump_id=0xc4670000 dump_cfg=0x00103100 dump_dst=0x73278000 rxdfetop=0xc4680000 rfc_id=0xc4680000 txpool=1342308352x0"
+}

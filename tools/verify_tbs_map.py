@@ -37,6 +37,15 @@ MCS_RECORD_COUNT = 31
 MCS_RECORD_SIZE = 3
 MCS_PROFILE_COUNT = 2
 MCS_RECORDS_SHA256 = "eeec96f27031f9304bfaab016c1fce13d09575fa947b86b29fc07eefa4baddb6"
+MCS_MODULATION_FUNCTION = 0x1006E900
+MCS_MODULATION_CALLERS = (
+    0x1006A8B4,
+    0x1006AB14,
+    0x1006B028,
+    0x1007B158,
+    0x1007B9C4,
+)
+MCS_MODULATION_FUNCTION_SHA256 = "eed0079ddf881fbff26a4f12e4da32d892ab3ac55b6578153afef65fe2d13bc1"
 
 # Every exact-address literal reference to MCS_PROFILE_INDEX in this image is
 # loaded and followed by LDRH r0, [r0]. This does not rule out arbitrary memory
@@ -305,12 +314,35 @@ def verify_mcs_translation(image: RawArmImage, ram: bytes) -> dict[str, Any]:
     records_raw = ram_read(ram, MCS_RECORDS, records_size)
     require(sha256(records_raw) == MCS_RECORDS_SHA256, "MCS records changed")
     profiles: list[list[tuple[int, int, int]]] = []
+    expected_modulation_classes = (
+        [0] * 12 + [1] * 7 + [2] * 12,
+        [0] * 12 + [1] * 19,
+    )
     for profile in range(MCS_PROFILE_COUNT):
         base = profile * MCS_RECORD_COUNT * MCS_RECORD_SIZE
         records = [tuple(records_raw[base + i * 3 : base + i * 3 + 3]) for i in range(MCS_RECORD_COUNT)]
         expected_first_bytes = list(range(MCS_RECORD_COUNT)) if profile == 0 else [min(i, 24) for i in range(MCS_RECORD_COUNT)]
         require([record[0] for record in records] == expected_first_bytes, f"profile {profile} first bytes changed")
+        require(
+            [record[1] for record in records] == expected_modulation_classes[profile],
+            f"profile {profile} modulation classes changed",
+        )
         profiles.append(records)
+
+    require(
+        sha256(image.read(MCS_MODULATION_FUNCTION, 0x3C)) == MCS_MODULATION_FUNCTION_SHA256,
+        "MCS modulation-class accessor changed",
+    )
+    expect_words(
+        image,
+        0x1006E914,
+        (0xE0600280, 0xE0800080, 0xE59F2204, 0xE0800002, 0xE0812081, 0xE0800002, 0xE5D00001),
+        "MCS modulation-class byte +1 lookup",
+    )
+    require(
+        image.direct_branch_refs(MCS_MODULATION_FUNCTION) == list(MCS_MODULATION_CALLERS),
+        "MCS modulation-class callers changed",
+    )
 
     profile_index = struct.unpack("<H", ram_read(ram, MCS_PROFILE_INDEX, 2))[0]
     require(profile_index == 0, f"initialized MCS profile changed: {profile_index}")
@@ -339,11 +371,22 @@ def verify_mcs_translation(image: RawArmImage, ram: bytes) -> dict[str, Any]:
         "initialized_profile": profile_index,
         "direct_profile_writers_found": False,
         "records_va": MCS_RECORDS,
-        "record_format": ["opaque_byte_0", "opaque_byte_1", "tbs_column"],
+        "record_format": ["mcs_or_clamped_index", "modulation_class", "tbs_column"],
+        "modulation_class_accessor": MCS_MODULATION_FUNCTION,
+        "modulation_class_callers": list(MCS_MODULATION_CALLERS),
+        "modulation_class_runs": {
+            "profile_0": {"0": [0, 11], "1": [12, 18], "2": [19, 30]},
+            "profile_1": {"0": [0, 11], "1": [12, 30]},
+        },
+        "modulation_class_interpretation": (
+            "three ordered classes strongly indicate modulation order; "
+            "0/1/2 -> QPSK/16-QAM/64-QAM remains a high-confidence hypothesis"
+        ),
         "mcs_22_records": {
             "profile_0": list(profiles[0][22]),
             "profile_1": list(profiles[1][22]),
         },
+        "observed_profile_0_modulation_class": profiles[0][22][1],
         "observed_profile_0_column": profiles[0][22][2],
         "telemetry_is_direct_table_column": False,
     }
@@ -377,6 +420,7 @@ def verify(cp_path: Path) -> dict[str, Any]:
         "observed": {
             "dl_bw": 5,
             "dl_mcs": 22,
+            "modulation_class": mcs["observed_profile_0_modulation_class"],
             "row": row,
             "column": column,
             "candidates_by_unresolved_selector": candidates,
@@ -401,7 +445,8 @@ def main() -> int:
         print("TBS map callers: 0x10035e18 and 0x10059f84")
         print("selector: low byte of 0xfffc1064; accepted values 1/2; active value unresolved offline")
         print("DlBw 5 -> internal enum 1 -> TBS row 2")
-        print("initialized MCS profile 0: MCS 22 record (22, 2, 20) -> TBS column 20")
+        print("initialized MCS profile 0: MCS 22 record (22, 2, 20) -> modulation class 2, TBS column 20")
+        print("modulation classes 0/1/2 strongly indicate QPSK/16-QAM/64-QAM; exact mapping remains unproven")
         print("DlMcs telemetry is a raw halfword, not a direct 29-column index")
         print(
             "selector 1: row 2 / N_PRB 100 / column 20 -> "

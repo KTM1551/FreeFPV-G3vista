@@ -1,0 +1,76 @@
+{
+  "device": "e3t_zv902",
+  "scope": "regular-file replay of independent archived captures; no session or video decode",
+  "runs": [
+    {
+      "source": "01.iq",
+      "source_sha256": "ee73d25f061146bdf54557a10e5e884b6da96c49c096042794f6f88fa909f60a",
+      "packed_sha256": "cd9734ca02c54c8f83823929d81510ab24d849dc756e3b2c6ffb14d622a6cf51",
+      "packet_sha256": [
+        "c17d601290ffa18abcd67804fad1f4129248913118cd55b1fec27712669b715f",
+        "db467d9f416a35330eaaf7d72c73fa8d7f3d99995ff53fc0351ae9c7f0cf13c4"
+      ],
+      "block_checks": [
+        {
+          "sample": 12178,
+          "side": 1,
+          "mcs": 22,
+          "rv": 0,
+          "blocks": 6,
+          "crc24b_mask": 63,
+          "complete": true
+        },
+        {
+          "sample": 104338,
+          "side": 1,
+          "mcs": 22,
+          "rv": 0,
+          "blocks": 6,
+          "crc24b_mask": 63,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "source": "02.iq",
+      "source_sha256": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+      "packed_sha256": "45e9e6841f62683efd6bc3b18a6ada77895ce90aafe22439981e773c3a8ba03e",
+      "packet_sha256": [
+        "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+        "f24b6039bef8c68842ae55be24926ceb344467cbd7d184b7f7a75d221f10bc40",
+        "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2"
+      ],
+      "block_checks": [
+        {
+          "sample": 12121,
+          "side": 1,
+          "mcs": 20,
+          "rv": 0,
+          "blocks": 5,
+          "crc24b_mask": 31,
+          "complete": true
+        },
+        {
+          "sample": 42842,
+          "side": 1,
+          "mcs": 16,
+          "rv": 2,
+          "blocks": 4,
+          "crc24b_mask": 15,
+          "complete": true
+        },
+        {
+          "sample": 104281,
+          "side": 1,
+          "mcs": 20,
+          "rv": 2,
+          "blocks": 5,
+          "crc24b_mask": 31,
+          "complete": true
+        }
+      ],
+      "channel1_bytes": 2530,
+      "channel1_sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a"
+    }
+  ]
+}

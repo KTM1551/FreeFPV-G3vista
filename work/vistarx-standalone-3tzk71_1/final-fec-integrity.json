@@ -1,0 +1,59 @@
+{
+  "scope": "complete-only early exit versus full observed path, exact payload bytes equal, SHA-256 matches G3 receipts",
+  "transmissions": [
+    {
+      "file": "01",
+      "sample": 12178,
+      "mask": 63,
+      "mcs": 22,
+      "rv": 0,
+      "bytes": 4347,
+      "sha256": "c17d601290ffa18abcd67804fad1f4129248913118cd55b1fec27712669b715f"
+    },
+    {
+      "file": "01",
+      "sample": 104338,
+      "mask": 63,
+      "mcs": 22,
+      "rv": 0,
+      "bytes": 4347,
+      "sha256": "db467d9f416a35330eaaf7d72c73fa8d7f3d99995ff53fc0351ae9c7f0cf13c4"
+    },
+    {
+      "file": "02",
+      "sample": 12121,
+      "mask": 31,
+      "mcs": 20,
+      "rv": 0,
+      "bytes": 3622,
+      "sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2"
+    },
+    {
+      "file": "02",
+      "sample": 42842,
+      "mask": 15,
+      "mcs": 16,
+      "rv": 2,
+      "bytes": 2833,
+      "sha256": "f24b6039bef8c68842ae55be24926ceb344467cbd7d184b7f7a75d221f10bc40"
+    },
+    {
+      "file": "02",
+      "sample": 73562,
+      "mask": 31,
+      "mcs": 17,
+      "rv": 0,
+      "bytes": 3142,
+      "sha256": "484e774e5ae4588ffc0fd5678a7952f65654abf8045a8034d44dcfdbbb69a699"
+    },
+    {
+      "file": "02",
+      "sample": 104281,
+      "mask": 31,
+      "mcs": 20,
+      "rv": 2,
+      "bytes": 3622,
+      "sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2"
+    }
+  ]
+}

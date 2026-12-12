@@ -1,0 +1,193 @@
+{
+  "collected_utc": "2026-12-12T06:25:05.955774+00:00",
+  "selection_marker": "za530_pro",
+  "scope": "profile name and generic IPC table rows on build 38460. Candidate folders compared in place; no switch or consumer observed.",
+  "profiles": {
+    ".": {
+      "sha256": "48062f16d7ca416c9c3b3364d9da5955ee8f2d73bf8b133e7de474281f4b57e5",
+      "bytes": 608,
+      "queues": 25,
+      "rows": [
+        {
+          "src": 0,
+          "dst": 32,
+          "queue": 0,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 4,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 5,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        }
+      ]
+    },
+    "za530_pro": {
+      "sha256": "48062f16d7ca416c9c3b3364d9da5955ee8f2d73bf8b133e7de474281f4b57e5",
+      "bytes": 608,
+      "queues": 25,
+      "rows": [
+        {
+          "src": 0,
+          "dst": 32,
+          "queue": 0,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 4,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 5,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        }
+      ]
+    },
+    "za530_lite": {
+      "sha256": "48062f16d7ca416c9c3b3364d9da5955ee8f2d73bf8b133e7de474281f4b57e5",
+      "bytes": 608,
+      "queues": 25,
+      "rows": [
+        {
+          "src": 0,
+          "dst": 32,
+          "queue": 0,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 4,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 5,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        }
+      ]
+    },
+    "wm1695": {
+      "sha256": "525f185084fd6e53bc115e650c1bf48f29c50a31ca07fd2009dcffa08af3fba9",
+      "bytes": 864,
+      "queues": 25,
+      "rows": [
+        {
+          "src": 0,
+          "dst": 32,
+          "queue": 0,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 4,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 5,
+          "kind": 4,
+          "count": 0,
+          "size": 0
+        }
+      ]
+    },
+    "wa520": {
+      "sha256": "525f185084fd6e53bc115e650c1bf48f29c50a31ca07fd2009dcffa08af3fba9",
+      "bytes": 864,
+      "queues": 25,
+      "rows": [
+        {
+          "src": 0,
+          "dst": 32,
+          "queue": 0,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 4,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 5,
+          "kind": 4,
+          "count": 0,
+          "size": 0
+        }
+      ]
+    },
+    "universal": {
+      "sha256": "9177a8060a3974a81aa10175d3417c088d32cacd91d3e78feeea54a650a21571",
+      "bytes": 608,
+      "queues": 25,
+      "rows": [
+        {
+          "src": 0,
+          "dst": 32,
+          "queue": 0,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 4,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        },
+        {
+          "src": 32,
+          "dst": 0,
+          "queue": 5,
+          "kind": 1,
+          "count": 128,
+          "size": 32
+        }
+      ]
+    }
+  }
+}

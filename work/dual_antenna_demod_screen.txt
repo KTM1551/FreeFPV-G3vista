@@ -1,0 +1,55 @@
+center: phase=0 offset=4018 cfo=5918.5Hz references=[1, 2, 3, 4, 5, 6, 8, 9] fit=[1, 3, 5, 8] control=[2, 4, 6, 9]
+mapping search: M=1068..1092 step=2 offset=-8..+8 step=1
+fit-selected: M=1068 offset=-3 u=9 v=1 q=342 conjugate frequency fit=0.237389 control=0.237335 rank=7/221
+control-refit diagnostic: M=1068 offset=+0 u=9 v=1 q=342 conjugate frequency score=0.238117
+channel controls (held-out center-row NRMSE):
+  window= 16 median=1.197647 rows=1.1977,1.1911,1.2180,1.1976
+  window= 32 median=1.315045 rows=1.3024,1.3293,1.3263,1.3038
+  window= 64 median=1.444059 rows=1.4163,1.4740,1.4565,1.4317
+  window= 96 median=1.441522 rows=1.4170,1.4777,1.4532,1.4299
+  window=128 median=1.438982 rows=1.4164,1.4773,1.4498,1.4282
+  window=160 median=1.431696 rows=1.4123,1.4756,1.4464,1.4170
+  window=256 median=1.416379 rows=1.4114,1.4728,1.4214,1.4040
+  window=384 median=1.406525 rows=1.3810,1.4476,1.4265,1.3866
+  window=512 median=1.211800 rows=1.2153,1.2083,1.1639,1.2178
+  window=768 median=0.494944 rows=1.7161,0.4755,0.4893,0.5006
+  window=raw median=0.081187 rows=0.0172,0.0677,0.0947,0.0995
+channel estimator frozen for pair: window=raw
+lane0: phase=0 offset=3950 cfo=5807.9Hz noise=0.00174468
+lane1: phase=0 offset=3949 cfo=5955.1Hz noise=0.00157279
+matched references: 1/1(delta=+1),2/2(delta=+1),3/3(delta=+1),4/4(delta=+1),7/7(delta=+1),8/8(delta=+1),9/9(delta=+1)
+frozen reference score lane0: 0.235657
+frozen reference score lane1: 0.208218
+pair refit diagnostic: M=1068 offset=+1 u=9 v=1 q=342 conjugate frequency score=0.222240; frozen rank=4/221
+frozen pair reference null median/p95/p=0.098530/0.101363/0.0588
+data rows: 42; symbol counts=0:7,1:7,2:7,4:7,5:7,6:7
+observed lane0:
+  frequency      QPSK   EVM2=6.070502 tau50=-1.00 tau_boundary=0.119 fit_R4=0.0496
+  frequency      16-QAM EVM2=0.837692 tau50=+0.25 tau_boundary=0.048 fit_R4=0.0368
+  frequency      64-QAM EVM2=0.268204 tau50=-0.50 tau_boundary=0.048 fit_R4=0.0380
+  despread-idft  QPSK   EVM2=0.514783 tau50=+0.50 tau_boundary=0.048 fit_R4=0.0524
+  despread-idft  16-QAM EVM2=0.090029 tau50=+1.00 tau_boundary=0.119 fit_R4=0.0412
+  despread-idft  64-QAM EVM2=0.025472 tau50=-1.00 tau_boundary=0.119 fit_R4=0.0363
+observed lane1:
+  frequency      QPSK   EVM2=4.547390 tau50=+1.25 tau_boundary=0.095 fit_R4=0.0604
+  frequency      16-QAM EVM2=0.607932 tau50=+0.00 tau_boundary=0.048 fit_R4=0.0439
+  frequency      64-QAM EVM2=0.172940 tau50=+1.50 tau_boundary=0.095 fit_R4=0.0331
+  despread-idft  QPSK   EVM2=0.518612 tau50=-1.50 tau_boundary=0.071 fit_R4=0.0447
+  despread-idft  16-QAM EVM2=0.091068 tau50=-1.50 tau_boundary=0.000 fit_R4=0.0437
+  despread-idft  64-QAM EVM2=0.025851 tau50=-1.25 tau_boundary=0.048 fit_R4=0.0382
+observed mrc:
+  frequency      QPSK   EVM2=1.117158 tau50=+1.50 tau_boundary=0.048 fit_R4=0.0672
+  frequency      16-QAM EVM2=0.132487 tau50=-0.75 tau_boundary=0.048 fit_R4=0.0542
+  frequency      64-QAM EVM2=0.041068 tau50=+0.00 tau_boundary=0.095 fit_R4=0.0337
+  despread-idft  QPSK   EVM2=0.550588 tau50=+1.25 tau_boundary=0.048 fit_R4=0.0599
+  despread-idft  16-QAM EVM2=0.092970 tau50=+1.50 tau_boundary=0.071 fit_R4=0.0369
+  despread-idft  64-QAM EVM2=0.028197 tau50=-0.50 tau_boundary=0.000 fit_R4=0.0362
+MRC matched nulls: trials=16 seed=73
+  frequency      QPSK   obs=1.117158; phase median/p05/p=1.110719/1.104791/0.9412; polar median/p05/p=1.235793/1.192176/0.0588
+  frequency      16-QAM obs=0.132487; phase median/p05/p=0.136148/0.134262/0.0588; polar median/p05/p=0.157078/0.144699/0.0588
+  frequency      64-QAM obs=0.041068; phase median/p05/p=0.041277/0.040093/0.3529; polar median/p05/p=0.051834/0.045781/0.1176
+  despread-idft  QPSK   obs=0.550588; phase median/p05/p=0.550198/0.544686/0.5294; polar median/p05/p=0.557170/0.547197/0.2353
+  despread-idft  16-QAM obs=0.092970; phase median/p05/p=0.094914/0.094046/0.0588; polar median/p05/p=0.098182/0.094246/0.0588
+  despread-idft  64-QAM obs=0.028197; phase median/p05/p=0.028361/0.027472/0.4706; polar median/p05/p=0.030165/0.029299/0.0588
+verdict: no tested constellation separates from both matched nulls; there is no coding-ready LLR evidence
+interpretation: bounded correlation basis only; no standard-ZC, exact-allocation, coding, or decoder claim

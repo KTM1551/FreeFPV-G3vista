@@ -1,0 +1,54 @@
+{
+  "file_hashes": {
+    "dji_media_server": "11772b2de713755926e0caf468ae5beba3578386dcf1bd5de205b47fce084b3c",
+    "libWorkModeLiveview.so": "fb5a73bdafe264a38660716b55fa34438f2ee65b4f548b08e7cc9cdd7004a469",
+    "libOmxWlVdecSource.so": "f5e8649e3677db7b2e8955487389d6bc5fc708ca6dd482bfe24c0295b5bee82b",
+    "libduml_frwk.so": "917f9fbfdaf977d7b323a577e8edd27272112d96152aa435df64597323a11c36",
+    "libwl_codec.so": "d0b6a3a9afa63ba8970f4fefda901d58be618edcf00c2e10b9802f4066bd53d4",
+    "libduml_vcodec.so": "43e3a531a9eaf8b247872b4d48524d366d8d30b70afae2f0a05bc22098c5e57d",
+    "libduml_hal.so": "a0eae435c39b1740de007235fce3cdffb20e86b9682491021308e653c93dfa1f",
+    "libduml_util.so": "1df8a73e315c8282fdb85633e9b073a46301af9fe3cff90a6dbd6848ea6c63fb",
+    "libOmxDuss.so": "629d24afede3d93f988c9e575b6d3a8a92073d0a92cda4a6897d862c1141c7e1"
+  },
+  "graph": "latency_first_lvpipe.json",
+  "source": "OMX.dji.video_reader.wlvdec",
+  "default_codec": "h265",
+  "decoded_port": {
+    "colorFormat": "YUV420SP",
+    "height": 1080,
+    "portIndex": 0,
+    "width": 1920,
+    "bufferCount": 7
+  },
+  "startup_factory": "supportLiveview() -> mode 1 -> createWorkModeLiveview(shared_ptr<MsPublicResource>&)",
+  "wlm_before_notify": "in-band liveview SEI timing metadata update; USB skips this call",
+  "codec_stream_callback": "wl_codec_vdec_recv_api",
+  "compressed_submit": "DecDecode(instance, stream_input)",
+  "primary_input": {
+    "port": 0,
+    "interface": 3,
+    "configured_in": "0x84",
+    "configured_out": "0x4",
+    "transfer": "libusb_bulk_transfer_ion",
+    "request_bytes": 1048576
+  },
+  "same_session_legacy_media_transform_shown": false,
+  "wlm_liveview1": {
+    "transport": {
+      "type": "usbv2",
+      "host": true,
+      "ion": false,
+      "vid": "2ca3",
+      "pid": "1020",
+      "interface": 3,
+      "ep_in": "84",
+      "ep_out": "3",
+      "reconnect": true,
+      "reinit_times": 100
+    },
+    "sdr_only": "direct read",
+    "hybrid_v2": "selected list segment",
+    "configured_6d_header_removal": false,
+    "runtime_mode_observed": false
+  }
+}

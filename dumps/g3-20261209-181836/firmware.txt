@@ -1,0 +1,228 @@
+/system/etc/firmware:
+total 12
+-rw-r--r-- 1 root root 4492 2008-12-31 10:00 regulatory.db
+-rw-r--r-- 1 root root 1182 2008-12-31 10:00 regulatory.db.p7s
+
+/vendor/firmware:
+total 112
+-rw-r--r-- 1 root root  5284 1969-12-31 18:00 bt_configure_pskey.ini
+-rw-r--r-- 1 root root  3051 1969-12-31 18:00 bt_configure_rf.ini
+drwxr-xr-x 3 root shell 4096 1969-12-31 18:00 dspf
+drwxr-xr-x 2 root shell 4096 1969-12-31 18:00 iris
+drwxr-xr-x 2 root shell 4096 1969-12-31 18:00 ml
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_acma.ini
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_chile.ini
+-rw-r--r-- 1 root root  6882 1969-12-31 18:00 wifi_board_china.ini
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_default.ini
+-rw-r--r-- 1 root root  6858 1969-12-31 18:00 wifi_board_etsi.ini
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_fcc.ini
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_ic.ini
+-rw-r--r-- 1 root root  6883 1969-12-31 18:00 wifi_board_kcc.ini
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_mexico.ini
+-rw-r--r-- 1 root root  6858 1969-12-31 18:00 wifi_board_mkk.ini
+-rw-r--r-- 1 root root  6880 1969-12-31 18:00 wifi_board_ww.ini
+
+/vendor/firmware/dspf:
+total 9188
+drwxr-xr-x 2 root shell    4096 1969-12-31 18:00 dsp_bandwidth_fw
+-rw-r--r-- 1 root root  4385120 1969-12-31 18:00 ss_dsp0.fw
+-rw-r--r-- 1 root root   315264 1969-12-31 18:00 ss_dsp0_no_EC.fw
+-rw-r--r-- 1 root root  4385120 1969-12-31 18:00 ss_dsp1.fw
+-rw-r--r-- 1 root root   315264 1969-12-31 18:00 ss_dsp1_no_EC.fw
+
+/vendor/firmware/dspf/dsp_bandwidth_fw:
+total 72
+-rw-r--r-- 1 root root 35968 1969-12-31 18:00 ss_dsp0.fw
+-rw-r--r-- 1 root root 35968 1969-12-31 18:00 ss_dsp1.fw
+
+/vendor/firmware/iris:
+total 648
+-rw-r--r-- 1 root root  57284 1969-12-31 18:00 iris6.fw
+-rw-r--r-- 1 root root 141568 1969-12-31 18:00 iris6_ccf1.fw
+-rw-r--r-- 1 root root   3144 1969-12-31 18:00 iris6_ccf2.fw
+-rw-r--r-- 1 root root    798 1969-12-31 18:00 iris6_ccf3.fw
+-rw-r--r-- 1 root root 141568 1969-12-31 18:00 p11_iris6_ccf1b.fw
+-rw-r--r-- 1 root root   3144 1969-12-31 18:00 p11_iris6_ccf2b.fw
+-rw-r--r-- 1 root root    798 1969-12-31 18:00 p11_iris6_ccf3b.fw
+-rw-r--r-- 1 root root 141568 1969-12-31 18:00 p12_iris6_ccf1b.fw
+-rw-r--r-- 1 root root   3144 1969-12-31 18:00 p12_iris6_ccf2b.fw
+-rw-r--r-- 1 root root    798 1969-12-31 18:00 p12_iris6_ccf3b.fw
+-rw-r--r-- 1 root root 141568 1969-12-31 18:00 p26_iris6_ccf1b.fw
+-rw-r--r-- 1 root root   3144 1969-12-31 18:00 p26_iris6_ccf2b.fw
+-rw-r--r-- 1 root root    798 1969-12-31 18:00 p26_iris6_ccf3b.fw
+
+/vendor/firmware/ml:
+total 0
+
+/vendor/modem_firmware:
+total 4
+drwxr-xr-x 13 root shell 4096 1969-12-31 18:00 sparrow2
+
+/vendor/modem_firmware/sparrow2:
+total 2452
+-rw-r--r-- 1 root root  428128 1969-12-31 18:00 amt.bin
+-rw-r--r-- 2 root root  309600 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root  131072 1969-12-31 18:00 bootarea.img
+-rw-r--r-- 2 root root  430368 1969-12-31 18:00 cp.img
+-rw-r--r-- 2 root root    1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 2 root root  359648 1969-12-31 18:00 dsp.img
+-rw-r--r-- 2 root root     864 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 2 root root  597856 1969-12-31 18:00 l1c.img
+-rw-r--r-- 2 root root  123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 2 root root   10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 2 root root   46816 1969-12-31 18:00 scp.img
+-rw-r--r-- 2 root root      80 1969-12-31 18:00 share_info.bin
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 universal
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa020
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa030
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa140
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa233
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa520
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa521
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wa530
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 wm1695
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 za530_lite
+drwxr-xr-x 2 root shell   4096 1969-12-31 18:00 za530_pro
+
+/vendor/modem_firmware/sparrow2/universal:
+total 2044
+-rw-r--r-- 1 root root 390336 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 551904 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 252288 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    608 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 677216 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  58176 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa020:
+total 1844
+-rw-r--r-- 1 root root 315232 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 472704 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 254976 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    608 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 625632 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  58176 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa030:
+total 2004
+-rw-r--r-- 1 root root 345024 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 556000 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 252288 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    608 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 677312 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  58176 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa140:
+total 1756
+-rw-r--r-- 1 root root 268896 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 401312 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 358784 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    864 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 561568 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  46816 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa233:
+total 1760
+-rw-r--r-- 1 root root 268896 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 401856 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 358784 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    864 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 561568 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  46816 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa520:
+total 1784
+-rw-r--r-- 1 root root 265792 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 442336 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 358432 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    864 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 542304 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  58176 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa521:
+total 1856
+-rw-r--r-- 1 root root 306272 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 422784 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 359616 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    864 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 589888 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  58176 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wa530:
+total 2032
+-rw-r--r-- 1 root root 388992 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 544704 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 252000 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    816 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 676960 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  58176 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/wm1695:
+total 1860
+-rw-r--r-- 2 root root 309600 1969-12-31 18:00 ap.img
+-rw-r--r-- 2 root root 430368 1969-12-31 18:00 cp.img
+-rw-r--r-- 2 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 2 root root 359648 1969-12-31 18:00 dsp.img
+-rw-r--r-- 2 root root    864 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 2 root root 597856 1969-12-31 18:00 l1c.img
+-rw-r--r-- 2 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 2 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 2 root root  46816 1969-12-31 18:00 scp.img
+-rw-r--r-- 2 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/za530_lite:
+total 1892
+-rw-r--r-- 1 root root 317344 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 509312 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 255648 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    608 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 644736 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  46816 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin
+
+/vendor/modem_firmware/sparrow2/za530_pro:
+total 1892
+-rw-r--r-- 1 root root 317344 1969-12-31 18:00 ap.img
+-rw-r--r-- 1 root root 509312 1969-12-31 18:00 cp.img
+-rw-r--r-- 1 root root   1120 1969-12-31 18:00 cp_nvram.bin
+-rw-r--r-- 1 root root 255648 1969-12-31 18:00 dsp.img
+-rw-r--r-- 1 root root    608 1969-12-31 18:00 ipc.bin
+-rw-r--r-- 1 root root 644736 1969-12-31 18:00 l1c.img
+-rw-r--r-- 1 root root 123248 1969-12-31 18:00 pwr.bin
+-rw-r--r-- 1 root root  10336 1969-12-31 18:00 rf_nvram.bin
+-rw-r--r-- 1 root root  46816 1969-12-31 18:00 scp.img
+-rw-r--r-- 1 root root     80 1969-12-31 18:00 share_info.bin

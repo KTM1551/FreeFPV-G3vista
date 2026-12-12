@@ -1,0 +1,5 @@
+/blackbox/liveview_dump/uav_liveview_dump_0.h264 0 1722388108
+/blackbox/liveview_dump/uav_liveview_dump_1.h264 0 1722388158
+NOW=1722388202
+/system/bin/sh: awk: not found
+UP=

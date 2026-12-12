@@ -1,0 +1,71 @@
+{
+  "libwl_codec.so": {
+    "device_file": "/system/lib64/libwl_codec.so",
+    "host_file": "work/g3-stock-media-elf-zcmywomx/libwl_codec.so",
+    "bytes": 265664,
+    "device_and_host_sha256": "d0b6a3a9afa63ba8970f4fefda901d58be618edcf00c2e10b9802f4066bd53d4",
+    "wl_symbols": {},
+    "needed": [
+      "libduml_util.so",
+      "libduml_hal.so",
+      "libduml_osal.so",
+      "libduml_vcodec.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ]
+  },
+  "libOmxDuss.so": {
+    "device_file": "/system/lib64/libOmxDuss.so",
+    "host_file": "work/g3-stock-media-elf-zcmywomx/libOmxDuss.so",
+    "bytes": 134336,
+    "device_and_host_sha256": "629d24afede3d93f988c9e575b6d3a8a92073d0a92cda4a6897d862c1141c7e1",
+    "wl_symbols": {},
+    "needed": [
+      "liblog.so",
+      "libOmxCore.so",
+      "libduml_hal.so",
+      "libduml_osal.so",
+      "libduml_util.so",
+      "libduml_frwk.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ]
+  },
+  "libduml_frwk.so": {
+    "device_file": "/system/lib64/libduml_frwk.so",
+    "host_file": "work/g3-stock-media-elf-zcmywomx/libduml_frwk.so",
+    "bytes": 2512592,
+    "device_and_host_sha256": "917f9fbfdaf977d7b323a577e8edd27272112d96152aa435df64597323a11c36",
+    "wl_symbols": {
+      "duss_wl_channel_create_codec": "0xd7a60",
+      "duss_wl_create_channel": "0xd75f4",
+      "duss_wl_recv": "0xd7fa4"
+    },
+    "needed": [
+      "libduml_util.so",
+      "libduml_hal.so",
+      "libfw_util.so",
+      "libduml_shineIO.so",
+      "libduml_osal.so",
+      "liblog.so",
+      "liblog_util.so",
+      "libquicklz.so",
+      "libduml_fastrtps.so",
+      "libcutils.so",
+      "libusb.so",
+      "libusbmuxd.so",
+      "libwl_codec.so",
+      "libwlm.so",
+      "libduml_vcodec.so",
+      "libwlm_liveview.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ]
+  }
+}

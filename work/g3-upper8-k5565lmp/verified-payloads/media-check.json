@@ -1,0 +1,26 @@
+[
+  {
+    "sequence": 44774,
+    "source": "02.iq",
+    "transport_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+    "record_file": "channel-1-sequence-44774.bin",
+    "length": 2530,
+    "sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a",
+    "prefix": "00e6ae05612b04f9c2dd8947",
+    "annex_b_start": -1,
+    "ffmpeg": [
+      {
+        "skipped": 0,
+        "frames": 0,
+        "returncode": 69,
+        "stderr": "[h264 @ 0xad3028380] missing picture in access unit with size 2530\n[extract_extradata @ 0xad2c100a0] No start code is found.\n[in#0/h264 @ 0xad2c14000] could not find codec parameters\n[h264 @ 0xad3029180] No start code is found.\n[h264 @ 0xad3029180] Error splitting the input into NAL units.\n[vist#0:0/h264 @ 0xad2c0c180] [dec:h264 @ 0xad2c14280] Decoding error: Invalid data found when processing input\n[vist#0:0/h264 @ 0xad2c0c180] [dec:h264 @ 0xad2c14280] Decode error rate 1 exceeds maximum 0.666667\n[vf#0:0 @ 0xad2c24000] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0xad2c24000] Task"
+      },
+      {
+        "skipped": 4,
+        "frames": 0,
+        "returncode": 69,
+        "stderr": "[h264 @ 0x721410380] missing picture in access unit with size 2526\n[extract_extradata @ 0x7208040a0] No start code is found.\n[in#0/h264 @ 0x720808000] could not find codec parameters\n[h264 @ 0x721411180] No start code is found.\n[h264 @ 0x721411180] Error splitting the input into NAL units.\n[vist#0:0/h264 @ 0x720800180] [dec:h264 @ 0x720808280] Decoding error: Invalid data found when processing input\n[vist#0:0/h264 @ 0x720800180] [dec:h264 @ 0x720808280] Decode error rate 1 exceeds maximum 0.666667\n[vf#0:0 @ 0x720818000] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x720818000] Task"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "source": "channel-1-sequence-44774.bin",
+  "record_sha256": "a8d3db328dfae383f2d547b3c55794f3d978cbc44746ad0d7dc414c61ca6909a",
+  "declared_frame_bytes": 29477,
+  "assumptions": [
+    "single observed allocation",
+    "one new MCS-22 payload in every aligned 1 ms grant",
+    "no MAC overhead or retransmissions"
+  ],
+  "minimum_complete_grants": 7,
+  "minimum_aligned_iq_samples": 215040,
+  "minimum_aligned_s2_bytes": 1720320,
+  "snapshot_max_bytes": 1310720,
+  "maximum_aligned_full_grants": 5,
+  "maximum_gross_payload_bytes": 21735,
+  "one_snapshot_can_meet_lower_bound": false
+}

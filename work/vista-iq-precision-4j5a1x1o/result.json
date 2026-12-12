@@ -1,0 +1,149 @@
+{
+  "scope": "Host file replay of two separate G3 RF recordings; one active lane, original 30.72 MS/s. No live capture, hardware change, multi-antenna combining, lower-rate averaging, or crypto.",
+  "formats": {
+    "control": "original S2",
+    "iq8_proxy": "round each I,Q component to nearest multiple of 16, saturate signed 8-bit codes, expand back by 16 for source scaling",
+    "phase8_proxy": "nearest of 256 phase bins, constant radius 512 on active lane, preserve zeros; not the analog mod LUT"
+  },
+  "results": [
+    {
+      "source_file": "work/g3-upper8-k5565lmp/01.iq",
+      "source_sha256": "ee73d25f061146bdf54557a10e5e884b6da96c49c096042794f6f88fa909f60a",
+      "mode": "control",
+      "verified": [
+        {
+          "sample": 12178,
+          "mcs": 22,
+          "rv": 0,
+          "block_mask": 63,
+          "crc24a": true,
+          "payload_sha256": "c17d601290ffa18abcd67804fad1f4129248913118cd55b1fec27712669b715f",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 104338,
+          "mcs": 22,
+          "rv": 0,
+          "block_mask": 63,
+          "crc24a": true,
+          "payload_sha256": "db467d9f416a35330eaaf7d72c73fa8d7f3d99995ff53fc0351ae9c7f0cf13c4",
+          "matches_archived_payload": true
+        }
+      ]
+    },
+    {
+      "source_file": "work/g3-upper8-k5565lmp/01.iq",
+      "source_sha256": "ee73d25f061146bdf54557a10e5e884b6da96c49c096042794f6f88fa909f60a",
+      "mode": "iq8_proxy",
+      "verified": [
+        {
+          "sample": 104338,
+          "mcs": 22,
+          "rv": 0,
+          "block_mask": 63,
+          "crc24a": true,
+          "payload_sha256": "db467d9f416a35330eaaf7d72c73fa8d7f3d99995ff53fc0351ae9c7f0cf13c4",
+          "matches_archived_payload": true
+        }
+      ]
+    },
+    {
+      "source_file": "work/g3-upper8-k5565lmp/01.iq",
+      "source_sha256": "ee73d25f061146bdf54557a10e5e884b6da96c49c096042794f6f88fa909f60a",
+      "mode": "phase8_proxy",
+      "verified": []
+    },
+    {
+      "source_file": "work/g3-upper8-k5565lmp/02.iq",
+      "source_sha256": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+      "mode": "control",
+      "verified": [
+        {
+          "sample": 12121,
+          "mcs": 20,
+          "rv": 0,
+          "block_mask": 31,
+          "crc24a": true,
+          "payload_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 42842,
+          "mcs": 16,
+          "rv": 2,
+          "block_mask": 15,
+          "crc24a": true,
+          "payload_sha256": "f24b6039bef8c68842ae55be24926ceb344467cbd7d184b7f7a75d221f10bc40",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 73562,
+          "mcs": 17,
+          "rv": 0,
+          "block_mask": 31,
+          "crc24a": true,
+          "payload_sha256": "484e774e5ae4588ffc0fd5678a7952f65654abf8045a8034d44dcfdbbb69a699",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 104281,
+          "mcs": 20,
+          "rv": 2,
+          "block_mask": 31,
+          "crc24a": true,
+          "payload_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+          "matches_archived_payload": true
+        }
+      ]
+    },
+    {
+      "source_file": "work/g3-upper8-k5565lmp/02.iq",
+      "source_sha256": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+      "mode": "iq8_proxy",
+      "verified": [
+        {
+          "sample": 12121,
+          "mcs": 20,
+          "rv": 0,
+          "block_mask": 31,
+          "crc24a": true,
+          "payload_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 42842,
+          "mcs": 16,
+          "rv": 2,
+          "block_mask": 15,
+          "crc24a": true,
+          "payload_sha256": "f24b6039bef8c68842ae55be24926ceb344467cbd7d184b7f7a75d221f10bc40",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 73562,
+          "mcs": 17,
+          "rv": 0,
+          "block_mask": 31,
+          "crc24a": true,
+          "payload_sha256": "484e774e5ae4588ffc0fd5678a7952f65654abf8045a8034d44dcfdbbb69a699",
+          "matches_archived_payload": true
+        },
+        {
+          "sample": 104281,
+          "mcs": 20,
+          "rv": 2,
+          "block_mask": 31,
+          "crc24a": true,
+          "payload_sha256": "efdb309180f35389b43db99f04badbeb85491f6cc02a662970fc235556c33ee2",
+          "matches_archived_payload": true
+        }
+      ]
+    },
+    {
+      "source_file": "work/g3-upper8-k5565lmp/02.iq",
+      "source_sha256": "4e3af6c3d6c52588e75b8b9ef5b1f9d77a6a2ae515e04fc570de9ecffed17d3d",
+      "mode": "phase8_proxy",
+      "verified": []
+    }
+  ]
+}

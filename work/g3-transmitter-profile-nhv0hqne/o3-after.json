@@ -1,0 +1,207 @@
+{
+  "collected_utc": "2026-12-12T06:28:03.672339+00:00",
+  "source": "read-only state after user reported DJI O3 Air Unit selection; no device reconfiguration or media read",
+  "before": "o4-pro-before.json",
+  "product": "e3t_zv902",
+  "android_build": "38460",
+  "profile_marker_before_and_after_reads": "wm1695",
+  "previous_marker": "za530_pro",
+  "device_uptime": "18964.02 52150.35",
+  "hashes_by_vendor_folder": {
+    ".": {
+      "ap.img": "10d395df5e0abeb1d48ef6f00fb8f848e3241cf60f4cda7caca69d060e5a9efd",
+      "cp.img": "8c77e6cf3b7eda02c4cfb5c90afb6bf6af042f1e4facf7fa4bb2363e9d415386",
+      "l1c.img": "859142d55e430588541ddfe301e18f3b1bd959d23b7b12e35fe3b733a030b0c8",
+      "dsp.img": "a2271c247b96a9589906ec88939b98ba935b3c523824aa39a3ba0dd97717a40c",
+      "ipc.bin": "525f185084fd6e53bc115e650c1bf48f29c50a31ca07fd2009dcffa08af3fba9",
+      "scp.img": "4fdcf96ee4e50414d9ee82c7bf841f1c752a1e3806255f6f2fba86fb1f890b4b"
+    },
+    "wm1695": {
+      "ap.img": "10d395df5e0abeb1d48ef6f00fb8f848e3241cf60f4cda7caca69d060e5a9efd",
+      "cp.img": "8c77e6cf3b7eda02c4cfb5c90afb6bf6af042f1e4facf7fa4bb2363e9d415386",
+      "l1c.img": "859142d55e430588541ddfe301e18f3b1bd959d23b7b12e35fe3b733a030b0c8",
+      "dsp.img": "a2271c247b96a9589906ec88939b98ba935b3c523824aa39a3ba0dd97717a40c",
+      "ipc.bin": "525f185084fd6e53bc115e650c1bf48f29c50a31ca07fd2009dcffa08af3fba9",
+      "scp.img": "4fdcf96ee4e50414d9ee82c7bf841f1c752a1e3806255f6f2fba86fb1f890b4b"
+    },
+    "za530_pro": {
+      "ap.img": "58b074006d34cfe9f5a0d86f7972df9c4f6783adee333b2c9172d6f61011cea6",
+      "cp.img": "2b223dfd407beda9a4139cb07e8621373d51950c5ecea242f018911cb97e9e0b",
+      "l1c.img": "05563b6cd1182ba8de79f97278272a103858119b9c2238e80c63940b12bc8cc6",
+      "dsp.img": "aa2d3781522eb835da6811bd644336a9396488f45b0b89761bb9f586c0301a56",
+      "ipc.bin": "48062f16d7ca416c9c3b3364d9da5955ee8f2d73bf8b133e7de474281f4b57e5",
+      "scp.img": "0d657898803c000be759d0dd84d4c01bb9e3d3cfa3500a09168e4df65e20ee29"
+    }
+  },
+  "root_matches_archived_profiles": [
+    "wm1695"
+  ],
+  "same_device_and_inode_as_root": {
+    "wm1695": [
+      "ap.img",
+      "cp.img",
+      "l1c.img",
+      "dsp.img",
+      "ipc.bin",
+      "scp.img"
+    ],
+    "za530_pro": []
+  },
+  "stat": {
+    "/vendor/modem_firmware/sparrow2/./ap.img": {
+      "device": 66312,
+      "inode": 216,
+      "bytes": 309600
+    },
+    "/vendor/modem_firmware/sparrow2/./cp.img": {
+      "device": 66312,
+      "inode": 217,
+      "bytes": 430368
+    },
+    "/vendor/modem_firmware/sparrow2/./l1c.img": {
+      "device": 66312,
+      "inode": 221,
+      "bytes": 597856
+    },
+    "/vendor/modem_firmware/sparrow2/./dsp.img": {
+      "device": 66312,
+      "inode": 219,
+      "bytes": 359648
+    },
+    "/vendor/modem_firmware/sparrow2/./ipc.bin": {
+      "device": 66312,
+      "inode": 220,
+      "bytes": 864
+    },
+    "/vendor/modem_firmware/sparrow2/./scp.img": {
+      "device": 66312,
+      "inode": 224,
+      "bytes": 46816
+    },
+    "/vendor/modem_firmware/sparrow2/wm1695/ap.img": {
+      "device": 66312,
+      "inode": 216,
+      "bytes": 309600
+    },
+    "/vendor/modem_firmware/sparrow2/wm1695/cp.img": {
+      "device": 66312,
+      "inode": 217,
+      "bytes": 430368
+    },
+    "/vendor/modem_firmware/sparrow2/wm1695/l1c.img": {
+      "device": 66312,
+      "inode": 221,
+      "bytes": 597856
+    },
+    "/vendor/modem_firmware/sparrow2/wm1695/dsp.img": {
+      "device": 66312,
+      "inode": 219,
+      "bytes": 359648
+    },
+    "/vendor/modem_firmware/sparrow2/wm1695/ipc.bin": {
+      "device": 66312,
+      "inode": 220,
+      "bytes": 864
+    },
+    "/vendor/modem_firmware/sparrow2/wm1695/scp.img": {
+      "device": 66312,
+      "inode": 224,
+      "bytes": 46816
+    },
+    "/vendor/modem_firmware/sparrow2/za530_pro/ap.img": {
+      "device": 66312,
+      "inode": 238,
+      "bytes": 317344
+    },
+    "/vendor/modem_firmware/sparrow2/za530_pro/cp.img": {
+      "device": 66312,
+      "inode": 239,
+      "bytes": 509312
+    },
+    "/vendor/modem_firmware/sparrow2/za530_pro/l1c.img": {
+      "device": 66312,
+      "inode": 243,
+      "bytes": 644736
+    },
+    "/vendor/modem_firmware/sparrow2/za530_pro/dsp.img": {
+      "device": 66312,
+      "inode": 241,
+      "bytes": 255648
+    },
+    "/vendor/modem_firmware/sparrow2/za530_pro/ipc.bin": {
+      "device": 66312,
+      "inode": 242,
+      "bytes": 608
+    },
+    "/vendor/modem_firmware/sparrow2/za530_pro/scp.img": {
+      "device": 66312,
+      "inode": 246,
+      "bytes": 46816
+    }
+  },
+  "ipc": {
+    "bytes": 864,
+    "row_count": 25,
+    "rows": [
+      {
+        "src": 0,
+        "dst": 32,
+        "queue": 0,
+        "kind": 1,
+        "count": 128,
+        "size": 32
+      },
+      {
+        "src": 32,
+        "dst": 0,
+        "queue": 4,
+        "kind": 1,
+        "count": 128,
+        "size": 32
+      },
+      {
+        "src": 32,
+        "dst": 0,
+        "queue": 5,
+        "kind": 4,
+        "count": 0,
+        "size": 0
+      }
+    ]
+  },
+  "usb": {
+    "idVendor": "2ca3",
+    "idProduct": "1020",
+    "devnum": "4",
+    "speed": "5000",
+    "bConfigurationValue": "1"
+  },
+  "interface_3_alt_0": [
+    {
+      "endpoint": "0x84",
+      "attributes": 2,
+      "max_packet": 1024
+    },
+    {
+      "endpoint": "0x4",
+      "attributes": 2,
+      "max_packet": 1024
+    }
+  ],
+  "other_hashes": {
+    "/etc/s2_fastboot.json": "820f337dc9ec6a9f9aeb68aece3c5f30015228946aec3a426c393e43c8f7f7a1",
+    "/system/etc/latency_first_lvpipe.json": "eb8f5b5799ff9e7ca50e9984206672984b6f828d0d276156bfa301bf195c98f2",
+    "/system/etc/secondary_liveview_pipe.json": "3e3adca2f80eba5815a64b519aba924551818a6fb19d78c9078d0a26b023f3bb",
+    "/sys/bus/usb/devices/2-1/descriptors": "4c1087d8c520d3caffda118d4b00fe1619519feef7b500fce5602cf84b9a4e85"
+  },
+  "service_state": {
+    "dji.sdrs_agent_service": "1",
+    "init.svc.dji_sdrs_agent": "running",
+    "dji.sdrs_agent_service_startup": "1",
+    "init.svc.dji_media_server": "running"
+  },
+  "pid": {
+    "dji_sdrs_agent": "12659",
+    "dji_media_server": "955"
+  }
+}

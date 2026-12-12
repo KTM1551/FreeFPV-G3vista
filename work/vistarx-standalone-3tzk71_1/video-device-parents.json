@@ -1,0 +1,22 @@
+{
+  "video1": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video10": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video11": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video12": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video13": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video14": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video15": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video16": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video17": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video18": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video19": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video2": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video20": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video3": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video4": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video5": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video6": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video7": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video8": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera",
+  "video9": "/sys/devices/platform/soc/soc:cam_loader/f3000000.e3t-camera"
+}

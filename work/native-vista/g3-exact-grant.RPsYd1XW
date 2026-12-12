@@ -1,0 +1,5 @@
+mkdir -p "../../work/native-vista"
+"/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android23-clang" -O2 -Wall -Wextra -std=c11 vista_iq_replay.c vista_turbo.c vista_erasure.c vista_mac.c -lm -o "../../work/native-vista/vista_iq_replay_g3"
+{"source": "synthetic", "decoder": "G3", "side": 1, "input_samples": 30720, "mixed_blocks": false, "block_crcs": 6, "complete": true, "bytes": 4347, "sha256": "350c89c3c04487df3e433432560f54d721132d2604742ec285a7b8ed63cab5b2", "host_framemd5": ["fbc1ca2004f0d28a2a2246c9674e12e8", "66c11b4db05f358a5603b6e9c38fae10"]}
+{"source": "synthetic", "decoder": "G3", "side": -1, "input_samples": 30720, "mixed_blocks": false, "block_crcs": 6, "complete": true, "bytes": 4347, "sha256": "350c89c3c04487df3e433432560f54d721132d2604742ec285a7b8ed63cab5b2", "host_framemd5": ["fbc1ca2004f0d28a2a2246c9674e12e8", "66c11b4db05f358a5603b6e9c38fae10"]}
+{"source": "synthetic", "decoder": "G3", "side": 1, "input_samples": 30720, "mixed_blocks": true, "block_crcs": 6, "complete": false}

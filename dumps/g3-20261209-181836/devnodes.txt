@@ -1,0 +1,760 @@
+
+crw-------  1 root   root    10, 112 1969-12-31 18:00 /dev/aoa
+crw-------  1 root   root   120,   0 1969-12-31 18:00 /dev/apm16d24-dev
+crw-------  1 root   root    10, 113 1969-12-31 18:00 /dev/apple_roleswitch
+crw-------  1 root   root    10, 114 1969-12-31 18:00 /dev/applecp
+crw-rw-rw-  1 root   root    10, 109 1969-12-31 18:00 /dev/ashmem
+crw-rw-rw-  1 root   root    10, 104 1969-12-31 18:00 /dev/binder
+crw-------  1 root   root    10,  82 1969-12-31 18:00 /dev/cam_data_intf
+crw-------  1 root   root    10,  79 1969-12-31 18:00 /dev/cam_ecg
+crw-------  1 root   root    10,  85 1969-12-31 18:00 /dev/cam_uio
+lrwxrwxrwx  1 root   root         52 1969-12-31 18:00 /dev/camfreq -> /sys/devices/platform/soc/soc:cam_clk_domain/camfreq
+crw-------  1 root   root    10,  71 1969-12-31 18:00 /dev/codec-cdma
+crw-------  1 root   root    10,  69 1969-12-31 18:00 /dev/codec-h264e
+crw-------  1 root   root    10,  72 1969-12-31 18:00 /dev/codec-h265e
+crw-------  1 root   root    10,  70 1969-12-31 18:00 /dev/codec-r2t
+crw-------  1 root   root     5,   1 1969-12-31 18:00 /dev/console
+crw-------  1 root   root    10, 101 1969-12-31 18:00 /dev/cpu_dma_latency
+crw-------  1 root   root    10, 236 1969-12-31 18:00 /dev/device-mapper
+crw-------  1 root   root    10,  98 1969-12-31 18:00 /dev/dji_ae
+crw-------  1 root   root    10,  97 1969-12-31 18:00 /dev/dji_af
+crw-------  1 root   root    10,  96 1969-12-31 18:00 /dev/dji_awb
+crw-------  1 root   root    10,  94 1969-12-31 18:00 /dev/dji_blc
+crw-------  1 root   root    10, 123 1969-12-31 18:00 /dev/dji_c2d
+crw-------  1 root   root    10,  86 1969-12-31 18:00 /dev/dji_disp_consumer
+crw-------  1 root   root    10, 124 1969-12-31 18:00 /dev/dji_display
+crw-------  1 root   root    10,  90 1969-12-31 18:00 /dev/dji_frog
+crw-------  1 root   root    10,  84 1969-12-31 18:00 /dev/dji_gdc_v2
+crw-------  1 root   root    10,  81 1969-12-31 18:00 /dev/dji_hardlink_drv
+crw-------  1 root   root    10, 125 1969-12-31 18:00 /dev/dji_kevent
+crw-------  1 root   root    10, 126 1969-12-31 18:00 /dev/dji_khms
+crw-------  1 root   root    10,  83 1969-12-31 18:00 /dev/dji_mctf_v2
+crw-------  1 root   root    10,  93 1969-12-31 18:00 /dev/dji_pfr
+crw-------  1 root   root    10,  89 1969-12-31 18:00 /dev/dji_pyrd_gen_v2
+crw-------  1 root   root    10,  88 1969-12-31 18:00 /dev/dji_pyrd_recon
+crw-------  1 root   root    10,  92 1969-12-31 18:00 /dev/dji_rgb_stat
+crw-------  1 root   root    10,  95 1969-12-31 18:00 /dev/dji_rltm
+crw-------  1 root   root    10, 122 1969-12-31 18:00 /dev/dji_video_in
+crw-------  1 root   root    10,   0 1969-12-31 18:00 /dev/dji_vtx
+crw-------  1 root   root    10,  87 1969-12-31 18:00 /dev/dji_ycc
+crw-------  1 root   root    10,  75 1969-12-31 18:00 /dev/dsp_core0
+crw-------  1 root   root    10,  74 1969-12-31 18:00 /dev/dsp_core1
+crw-------  1 root   root    10,  77 1969-12-31 18:00 /dev/eagle_dsp0_pm
+crw-------  1 root   root    10,  76 1969-12-31 18:00 /dev/eagle_dsp1_pm
+crw-------  1 root   root    10,  78 1969-12-31 18:00 /dev/eagle_vir_dsp_pm
+-rw-r--r--  1 logd   logd         24 1969-12-31 18:00 /dev/event-log-tags
+lrwxrwxrwx  1 root   root         13 1969-12-31 18:00 /dev/fd -> /proc/self/fd
+crw-------  1 root   root    10, 100 1969-12-31 18:00 /dev/fg_pm
+crw-------  1 root   root   241,   1 1969-12-31 18:00 /dev/fmem
+crw-rw-rw-  1 root   root     1,   7 1969-12-31 18:00 /dev/full
+crw-------  1 root   root    10,  65 2026-12-09 18:16 /dev/gnss_common_ctl
+crw-------  1 root   root    10,  64 2026-12-09 18:16 /dev/gnss_pmnotify_ctl
+crw-------  1 root   root   254,   0 1969-12-31 18:00 /dev/gpiochip0
+crw-------  1 root   root   254,   1 1969-12-31 18:00 /dev/gpiochip1
+crw-------  1 root   root   254,   2 1969-12-31 18:00 /dev/gpiochip2
+crw-------  1 root   root   254,   3 1969-12-31 18:00 /dev/gpiochip3
+crw-------  1 root   root   254,   4 1969-12-31 18:00 /dev/gpiochip4
+crw-------  1 root   root    10,  67 1969-12-31 18:00 /dev/hantrodec
+crw-rw-rw-  1 root   root    10, 103 1969-12-31 18:00 /dev/hwbinder
+crw-------  1 root   root    10,  68 1969-12-31 18:00 /dev/hx280
+crw-------  1 root   root    89,   0 1969-12-31 18:00 /dev/i2c-0
+crw-------  1 root   root    89,   1 1969-12-31 18:00 /dev/i2c-1
+crw-------  1 root   root    89,  12 1969-12-31 18:00 /dev/i2c-12
+crw-------  1 root   root    89,  13 1969-12-31 18:00 /dev/i2c-13
+crw-------  1 root   root    89,  15 1969-12-31 18:00 /dev/i2c-15
+crw-------  1 root   root    89,   6 1969-12-31 18:00 /dev/i2c-6
+crw-------  1 root   root    89,   7 1969-12-31 18:00 /dev/i2c-7
+crw-------  1 root   root    89,   8 1969-12-31 18:00 /dev/i2c-8
+crw-------  1 root   root    89,   9 1969-12-31 18:00 /dev/i2c-9
+crw-------  1 root   root    10,  80 1969-12-31 18:00 /dev/icc_dev
+crw-rw-rw-  1 root   root    10, 127 1969-12-31 18:00 /dev/ion
+crw-------  1 root   root    10,  99 1969-12-31 18:00 /dev/iris
+crw-r--r--  1 root   root     1,  11 1969-12-31 18:00 /dev/kmsg
+crw--w--w-  1 root   root     1,  11 1969-12-31 18:00 /dev/kmsg_debug
+crw-------  1 root   root    10, 111 1969-12-31 18:00 /dev/linesync
+crw-------  1 root   root    10, 107 1969-12-31 18:00 /dev/log_events
+crw-------  1 root   root    10, 108 1969-12-31 18:00 /dev/log_main
+crw-------  1 root   root    10, 106 1969-12-31 18:00 /dev/log_radio
+crw-------  1 root   root    10, 105 1969-12-31 18:00 /dev/log_system
+crw-------  1 root   root   157,   0 1969-12-31 18:00 /dev/master_nrf52810_rx
+crw-------  1 root   root   252,   0 1969-12-31 18:00 /dev/media0
+crw-------  1 root   root     1,   1 1969-12-31 18:00 /dev/mem
+crw-------  1 root   root   243,   0 1969-12-31 18:00 /dev/mmcblk0rpmb
+crw-------  1 root   root    10,  91 1969-12-31 18:00 /dev/mrt_dev
+crw-------  1 root   root    10, 116 1969-12-31 18:00 /dev/noc_qos
+crw-rw-rw-  1 root   root     1,   3 1969-12-31 18:00 /dev/null
+crw-------  1 root   root    10, 120 1969-12-31 18:00 /dev/oct
+crw-------  1 root   root    10, 110 1969-12-31 18:00 /dev/perf_trace
+crw-------  1 root   root    10, 119 1969-12-31 18:00 /dev/peri-timestamp
+crw-------  1 root   root    10, 118 1969-12-31 18:00 /dev/pps-dji-gpio
+crw-rw-rw-  1 root   root     5,   2 1969-12-31 18:00 /dev/ptmx
+crw-rw-rw-  1 root   root     1,   8 1969-12-31 18:00 /dev/random
+crw-------  1 root   root    10, 242 1969-12-31 18:00 /dev/rfkill
+crw-------  1 root   root    10, 115 1969-12-31 18:00 /dev/shared_mem
+crw-------  1 root   root   156,   0 1969-12-31 18:00 /dev/slave_nrf52810_rx
+crw-------  1 root   root   255,   0 2026-12-09 18:16 /dev/slog_wcn0
+crw-------  1 root   root   255,   1 2026-12-09 18:16 /dev/slog_wcn1
+crw-------  1 root   root   153,   0 1969-12-31 18:00 /dev/spidev5.0
+crwsrwsrwt  1 root   root   246,   0 1969-12-31 18:00 /dev/sysak
+crw-------  1 root   root   248,   0 1969-12-31 18:00 /dev/tee0
+crw-------  1 root   root   248,  16 1969-12-31 18:00 /dev/teepriv0
+crw-rw-rw-  1 root   root     5,   0 1969-12-31 18:00 /dev/tty
+crw-------  1 root   root     4,   0 1969-12-31 18:00 /dev/tty0
+crw-------  1 root   root     4,   1 1969-12-31 18:00 /dev/tty1
+crw-------  1 root   root     4,  10 1969-12-31 18:00 /dev/tty10
+crw-------  1 root   root     4,  11 1969-12-31 18:00 /dev/tty11
+crw-------  1 root   root     4,  12 1969-12-31 18:00 /dev/tty12
+crw-------  1 root   root     4,  13 1969-12-31 18:00 /dev/tty13
+crw-------  1 root   root     4,  14 1969-12-31 18:00 /dev/tty14
+crw-------  1 root   root     4,  15 1969-12-31 18:00 /dev/tty15
+crw-------  1 root   root     4,  16 1969-12-31 18:00 /dev/tty16
+crw-------  1 root   root     4,  17 1969-12-31 18:00 /dev/tty17
+crw-------  1 root   root     4,  18 1969-12-31 18:00 /dev/tty18
+crw-------  1 root   root     4,  19 1969-12-31 18:00 /dev/tty19
+crw-------  1 root   root     4,   2 1969-12-31 18:00 /dev/tty2
+crw-------  1 root   root     4,  20 1969-12-31 18:00 /dev/tty20
+crw-------  1 root   root     4,  21 1969-12-31 18:00 /dev/tty21
+crw-------  1 root   root     4,  22 1969-12-31 18:00 /dev/tty22
+crw-------  1 root   root     4,  23 1969-12-31 18:00 /dev/tty23
+crw-------  1 root   root     4,  24 1969-12-31 18:00 /dev/tty24
+crw-------  1 root   root     4,  25 1969-12-31 18:00 /dev/tty25
+crw-------  1 root   root     4,  26 1969-12-31 18:00 /dev/tty26
+crw-------  1 root   root     4,  27 1969-12-31 18:00 /dev/tty27
+crw-------  1 root   root     4,  28 1969-12-31 18:00 /dev/tty28
+crw-------  1 root   root     4,  29 1969-12-31 18:00 /dev/tty29
+crw-------  1 root   root     4,   3 1969-12-31 18:00 /dev/tty3
+crw-------  1 root   root     4,  30 1969-12-31 18:00 /dev/tty30
+crw-------  1 root   root     4,  31 1969-12-31 18:00 /dev/tty31
+crw-------  1 root   root     4,  32 1969-12-31 18:00 /dev/tty32
+crw-------  1 root   root     4,  33 1969-12-31 18:00 /dev/tty33
+crw-------  1 root   root     4,  34 1969-12-31 18:00 /dev/tty34
+crw-------  1 root   root     4,  35 1969-12-31 18:00 /dev/tty35
+crw-------  1 root   root     4,  36 1969-12-31 18:00 /dev/tty36
+crw-------  1 root   root     4,  37 1969-12-31 18:00 /dev/tty37
+crw-------  1 root   root     4,  38 1969-12-31 18:00 /dev/tty38
+crw-------  1 root   root     4,  39 1969-12-31 18:00 /dev/tty39
+crw-------  1 root   root     4,   4 1969-12-31 18:00 /dev/tty4
+crw-------  1 root   root     4,  40 1969-12-31 18:00 /dev/tty40
+crw-------  1 root   root     4,  41 1969-12-31 18:00 /dev/tty41
+crw-------  1 root   root     4,  42 1969-12-31 18:00 /dev/tty42
+crw-------  1 root   root     4,  43 1969-12-31 18:00 /dev/tty43
+crw-------  1 root   root     4,  44 1969-12-31 18:00 /dev/tty44
+crw-------  1 root   root     4,  45 1969-12-31 18:00 /dev/tty45
+crw-------  1 root   root     4,  46 1969-12-31 18:00 /dev/tty46
+crw-------  1 root   root     4,  47 1969-12-31 18:00 /dev/tty47
+crw-------  1 root   root     4,  48 1969-12-31 18:00 /dev/tty48
+crw-------  1 root   root     4,  49 1969-12-31 18:00 /dev/tty49
+crw-------  1 root   root     4,   5 1969-12-31 18:00 /dev/tty5
+crw-------  1 root   root     4,  50 1969-12-31 18:00 /dev/tty50
+crw-------  1 root   root     4,  51 1969-12-31 18:00 /dev/tty51
+crw-------  1 root   root     4,  52 1969-12-31 18:00 /dev/tty52
+crw-------  1 root   root     4,  53 1969-12-31 18:00 /dev/tty53
+crw-------  1 root   root     4,  54 1969-12-31 18:00 /dev/tty54
+crw-------  1 root   root     4,  55 1969-12-31 18:00 /dev/tty55
+crw-------  1 root   root     4,  56 1969-12-31 18:00 /dev/tty56
+crw-------  1 root   root     4,  57 1969-12-31 18:00 /dev/tty57
+crw-------  1 root   root     4,  58 1969-12-31 18:00 /dev/tty58
+crw-------  1 root   root     4,  59 1969-12-31 18:00 /dev/tty59
+crw-------  1 root   root     4,   6 1969-12-31 18:00 /dev/tty6
+crw-------  1 root   root     4,  60 1969-12-31 18:00 /dev/tty60
+crw-------  1 root   root     4,  61 1969-12-31 18:00 /dev/tty61
+crw-------  1 root   root     4,  62 1969-12-31 18:00 /dev/tty62
+crw-------  1 root   root     4,  63 1969-12-31 18:00 /dev/tty63
+crw-------  1 root   root     4,   7 1969-12-31 18:00 /dev/tty7
+crw-------  1 root   root     4,   8 1969-12-31 18:00 /dev/tty8
+crw-------  1 root   root     4,   9 1969-12-31 18:00 /dev/tty9
+crw-------  1 root   root   240,   0 2026-12-09 18:18 /dev/ttyBT0
+crw-------  1 root   root   244,   0 1969-12-31 18:00 /dev/ttyGS0
+crw-------  1 root   root     4,  64 1969-12-31 18:00 /dev/ttyS0
+crw-------  1 root   root     4,  72 1969-12-31 18:00 /dev/ttyS0_raw
+crw-------  1 root   root     4,  65 1969-12-31 18:00 /dev/ttyS1
+crw-------  1 root   root     4,  73 1969-12-31 18:00 /dev/ttyS1_raw
+crw-------  1 root   root     4,  66 1969-12-31 18:00 /dev/ttyS2
+crw-------  1 root   root     4,  67 1969-12-31 18:00 /dev/ttyS3
+crw-------  1 root   root     4,  68 2026-12-09 18:18 /dev/ttyS4
+crw-------  1 root   root     4,  76 1969-12-31 18:00 /dev/ttyS4_raw
+crw-------  1 root   root     4,  69 1969-12-31 18:00 /dev/ttyS5
+crw-------  1 root   root     4,  70 1969-12-31 18:00 /dev/ttyS6
+crw-------  1 root   root     4,  71 1969-12-31 18:00 /dev/ttyS7
+crw-------  1 root   root     4, 128 1969-12-31 18:00 /dev/ttySec0
+crw-------  1 root   root    10, 117 1969-12-31 18:00 /dev/tzasc
+crw-------  1 root   root   242,   0 1969-12-31 18:00 /dev/tzlog
+crw-------  1 root   root    10, 223 1969-12-31 18:00 /dev/uinput
+crw-------  1 root   root    10, 121 1969-12-31 18:00 /dev/unrd
+crw-rw-rw-  1 root   root     1,   9 1969-12-31 18:00 /dev/urandom
+crw-------  1 root   root    81,  20 1969-12-31 18:00 /dev/v4l-subdev0
+crw-------  1 root   root    81,  21 1969-12-31 18:00 /dev/v4l-subdev1
+crw-------  1 root   root    81,  30 1969-12-31 18:00 /dev/v4l-subdev10
+crw-------  1 root   root    81,  31 1969-12-31 18:00 /dev/v4l-subdev11
+crw-------  1 root   root    81,  32 1969-12-31 18:00 /dev/v4l-subdev12
+crw-------  1 root   root    81,  33 1969-12-31 18:00 /dev/v4l-subdev13
+crw-------  1 root   root    81,  34 1969-12-31 18:00 /dev/v4l-subdev14
+crw-------  1 root   root    81,  35 1969-12-31 18:00 /dev/v4l-subdev15
+crw-------  1 root   root    81,  36 1969-12-31 18:00 /dev/v4l-subdev16
+crw-------  1 root   root    81,  37 1969-12-31 18:00 /dev/v4l-subdev17
+crw-------  1 root   root    81,  38 1969-12-31 18:00 /dev/v4l-subdev18
+crw-------  1 root   root    81,  39 1969-12-31 18:00 /dev/v4l-subdev19
+crw-------  1 root   root    81,  22 1969-12-31 18:00 /dev/v4l-subdev2
+crw-------  1 root   root    81,  40 1969-12-31 18:00 /dev/v4l-subdev20
+crw-------  1 root   root    81,  41 1969-12-31 18:00 /dev/v4l-subdev21
+crw-------  1 root   root    81,  42 1969-12-31 18:00 /dev/v4l-subdev22
+crw-------  1 root   root    81,  43 1969-12-31 18:00 /dev/v4l-subdev23
+crw-------  1 root   root    81,  23 1969-12-31 18:00 /dev/v4l-subdev3
+crw-------  1 root   root    81,  24 1969-12-31 18:00 /dev/v4l-subdev4
+crw-------  1 root   root    81,  25 1969-12-31 18:00 /dev/v4l-subdev5
+crw-------  1 root   root    81,  26 1969-12-31 18:00 /dev/v4l-subdev6
+crw-------  1 root   root    81,  27 1969-12-31 18:00 /dev/v4l-subdev7
+crw-------  1 root   root    81,  28 1969-12-31 18:00 /dev/v4l-subdev8
+crw-------  1 root   root    81,  29 1969-12-31 18:00 /dev/v4l-subdev9
+crw-------  1 root   root    10,  73 1969-12-31 18:00 /dev/vc8000ej_pm
+crw-------  1 root   root     7,   0 1969-12-31 18:00 /dev/vcs
+crw-------  1 root   root     7,   1 1969-12-31 18:00 /dev/vcs1
+crw-------  1 root   root     7, 128 1969-12-31 18:00 /dev/vcsa
+crw-------  1 root   root     7, 129 1969-12-31 18:00 /dev/vcsa1
+crw-------  1 root   root     7,  64 1969-12-31 18:00 /dev/vcsu
+crw-------  1 root   root     7,  65 1969-12-31 18:00 /dev/vcsu1
+crw-------  1 root   root    81,   0 1969-12-31 18:00 /dev/video1
+crw-------  1 root   root    81,   9 1969-12-31 18:00 /dev/video10
+crw-------  1 root   root    81,  14 1969-12-31 18:00 /dev/video11
+crw-------  1 root   root    81,   5 1969-12-31 18:00 /dev/video12
+crw-------  1 root   root    81,  10 1969-12-31 18:00 /dev/video13
+crw-------  1 root   root    81,  15 1969-12-31 18:00 /dev/video14
+crw-------  1 root   root    81,  17 1969-12-31 18:00 /dev/video15
+crw-------  1 root   root    81,  18 1969-12-31 18:00 /dev/video16
+crw-------  1 root   root    81,   6 1969-12-31 18:00 /dev/video17
+crw-------  1 root   root    81,  11 1969-12-31 18:00 /dev/video18
+crw-------  1 root   root    81,  16 1969-12-31 18:00 /dev/video19
+crw-------  1 root   root    81,   1 1969-12-31 18:00 /dev/video2
+crw-------  1 root   root    81,  19 1969-12-31 18:00 /dev/video20
+crw-------  1 root   root    81,   2 1969-12-31 18:00 /dev/video3
+crw-------  1 root   root    81,   7 1969-12-31 18:00 /dev/video4
+crw-------  1 root   root    81,  12 1969-12-31 18:00 /dev/video5
+crw-------  1 root   root    81,   3 1969-12-31 18:00 /dev/video6
+crw-------  1 root   root    81,   8 1969-12-31 18:00 /dev/video7
+crw-------  1 root   root    81,  13 1969-12-31 18:00 /dev/video8
+crw-------  1 root   root    81,   4 1969-12-31 18:00 /dev/video9
+crw-rw-rw-  1 root   root    10, 102 1969-12-31 18:00 /dev/vndbinder
+crw-------  1 root   root    10, 130 1969-12-31 18:00 /dev/watchdog
+crw-------  1 root   root   247,   0 1969-12-31 18:00 /dev/watchdog0
+crw-------  1 root   root    10,  63 2026-12-09 18:16 /dev/wcn
+crw-------  1 root   root    10,  66 2026-12-09 18:16 /dev/wcn_op
+-rw-------  1 root   root       1024 2026-12-09 18:15 /dev/wlm_shm_XXXXXXXXX
+srwx------  1 root   root          0 1969-12-31 18:00 /dev/wlm_shm_sync
+crw-rw-rw-  1 root   root     1,   5 1969-12-31 18:00 /dev/zero
+
+/dev:
+total 8
+drwx--x--x 2 root   root       1400 1969-12-31 18:00 __properties__
+crw------- 1 root   root    10, 112 1969-12-31 18:00 aoa
+crw------- 1 root   root   120,   0 1969-12-31 18:00 apm16d24-dev
+crw------- 1 root   root    10, 113 1969-12-31 18:00 apple_roleswitch
+crw------- 1 root   root    10, 114 1969-12-31 18:00 applecp
+crw-rw-rw- 1 root   root    10, 109 1969-12-31 18:00 ashmem
+crw-rw-rw- 1 root   root    10, 104 1969-12-31 18:00 binder
+drwxr-xr-x 6 root   root        700 1969-12-31 18:00 block
+drwxr-xr-x 3 root   root         60 1969-12-31 18:00 bus
+crw------- 1 root   root    10,  82 1969-12-31 18:00 cam_data_intf
+crw------- 1 root   root    10,  79 1969-12-31 18:00 cam_ecg
+crw------- 1 root   root    10,  85 1969-12-31 18:00 cam_uio
+lrwxrwxrwx 1 root   root         52 1969-12-31 18:00 camfreq -> /sys/devices/platform/soc/soc:cam_clk_domain/camfreq
+drw------- 2 root   root          0 1969-12-31 18:00 cg2_bpf
+drwx--x--x 2 system system       60 1969-12-31 18:00 cgroup_info
+crw------- 1 root   root    10,  71 1969-12-31 18:00 codec-cdma
+crw------- 1 root   root    10,  69 1969-12-31 18:00 codec-h264e
+crw------- 1 root   root    10,  72 1969-12-31 18:00 codec-h265e
+crw------- 1 root   root    10,  70 1969-12-31 18:00 codec-r2t
+crw------- 1 root   root     5,   1 1969-12-31 18:00 console
+crw------- 1 root   root    10, 101 1969-12-31 18:00 cpu_dma_latency
+drwxr-xr-x 4 system system        0 2026-12-09 18:16 cpuctl
+dr-xr-xr-x 7 system system        0 1969-12-31 18:00 cpuset
+crw------- 1 root   root    10, 236 1969-12-31 18:00 device-mapper
+crw------- 1 root   root    10,  98 1969-12-31 18:00 dji_ae
+crw------- 1 root   root    10,  97 1969-12-31 18:00 dji_af
+crw------- 1 root   root    10,  96 1969-12-31 18:00 dji_awb
+crw------- 1 root   root    10,  94 1969-12-31 18:00 dji_blc
+crw------- 1 root   root    10, 123 1969-12-31 18:00 dji_c2d
+crw------- 1 root   root    10,  86 1969-12-31 18:00 dji_disp_consumer
+crw------- 1 root   root    10, 124 1969-12-31 18:00 dji_display
+crw------- 1 root   root    10,  90 1969-12-31 18:00 dji_frog
+crw------- 1 root   root    10,  84 1969-12-31 18:00 dji_gdc_v2
+crw------- 1 root   root    10,  81 1969-12-31 18:00 dji_hardlink_drv
+crw------- 1 root   root    10, 125 1969-12-31 18:00 dji_kevent
+crw------- 1 root   root    10, 126 1969-12-31 18:00 dji_khms
+crw------- 1 root   root    10,  83 1969-12-31 18:00 dji_mctf_v2
+crw------- 1 root   root    10,  93 1969-12-31 18:00 dji_pfr
+crw------- 1 root   root    10,  89 1969-12-31 18:00 dji_pyrd_gen_v2
+crw------- 1 root   root    10,  88 1969-12-31 18:00 dji_pyrd_recon
+crw------- 1 root   root    10,  92 1969-12-31 18:00 dji_rgb_stat
+crw------- 1 root   root    10,  95 1969-12-31 18:00 dji_rltm
+crw------- 1 root   root    10, 122 1969-12-31 18:00 dji_video_in
+crw------- 1 root   root    10,   0 1969-12-31 18:00 dji_vtx
+crw------- 1 root   root    10,  87 1969-12-31 18:00 dji_ycc
+crw------- 1 root   root    10,  75 1969-12-31 18:00 dsp_core0
+crw------- 1 root   root    10,  74 1969-12-31 18:00 dsp_core1
+crw------- 1 root   root    10,  77 1969-12-31 18:00 eagle_dsp0_pm
+crw------- 1 root   root    10,  76 1969-12-31 18:00 eagle_dsp1_pm
+crw------- 1 root   root    10,  78 1969-12-31 18:00 eagle_vir_dsp_pm
+-rw-r--r-- 1 logd   logd         24 1969-12-31 18:00 event-log-tags
+lrwxrwxrwx 1 root   root         13 1969-12-31 18:00 fd -> /proc/self/fd
+crw------- 1 root   root    10, 100 1969-12-31 18:00 fg_pm
+crw------- 1 root   root   241,   1 1969-12-31 18:00 fmem
+drwxrwx--- 2 root   system       60 1969-12-31 18:00 fscklogs
+crw-rw-rw- 1 root   root     1,   7 1969-12-31 18:00 full
+crw------- 1 root   root    10,  65 2026-12-09 18:16 gnss_common_ctl
+crw------- 1 root   root    10,  64 2026-12-09 18:16 gnss_pmnotify_ctl
+crw------- 1 root   root   254,   0 1969-12-31 18:00 gpiochip0
+crw------- 1 root   root   254,   1 1969-12-31 18:00 gpiochip1
+crw------- 1 root   root   254,   2 1969-12-31 18:00 gpiochip2
+crw------- 1 root   root   254,   3 1969-12-31 18:00 gpiochip3
+crw------- 1 root   root   254,   4 1969-12-31 18:00 gpiochip4
+crw------- 1 root   root    10,  67 1969-12-31 18:00 hantrodec
+crw-rw-rw- 1 root   root    10, 103 1969-12-31 18:00 hwbinder
+crw------- 1 root   root    10,  68 1969-12-31 18:00 hx280
+crw------- 1 root   root    89,   0 1969-12-31 18:00 i2c-0
+crw------- 1 root   root    89,   1 1969-12-31 18:00 i2c-1
+crw------- 1 root   root    89,  12 1969-12-31 18:00 i2c-12
+crw------- 1 root   root    89,  13 1969-12-31 18:00 i2c-13
+crw------- 1 root   root    89,  15 1969-12-31 18:00 i2c-15
+crw------- 1 root   root    89,   6 1969-12-31 18:00 i2c-6
+crw------- 1 root   root    89,   7 1969-12-31 18:00 i2c-7
+crw------- 1 root   root    89,   8 1969-12-31 18:00 i2c-8
+crw------- 1 root   root    89,   9 1969-12-31 18:00 i2c-9
+crw------- 1 root   root    10,  80 1969-12-31 18:00 icc_dev
+drwxr-xr-x 2 root   root        120 2026-12-09 18:15 input
+crw-rw-rw- 1 root   root    10, 127 1969-12-31 18:00 ion
+crw------- 1 root   root    10,  99 1969-12-31 18:00 iris
+crw-r--r-- 1 root   root     1,  11 1969-12-31 18:00 kmsg
+crw--w--w- 1 root   root     1,  11 1969-12-31 18:00 kmsg_debug
+crw------- 1 root   root    10, 111 1969-12-31 18:00 linesync
+crw------- 1 root   root    10, 107 1969-12-31 18:00 log_events
+crw------- 1 root   root    10, 108 1969-12-31 18:00 log_main
+crw------- 1 root   root    10, 106 1969-12-31 18:00 log_radio
+crw------- 1 root   root    10, 105 1969-12-31 18:00 log_system
+drwxr-xr-x 2 root   root         60 1969-12-31 18:00 mapper
+crw------- 1 root   root   157,   0 1969-12-31 18:00 master_nrf52810_rx
+crw------- 1 root   root   252,   0 1969-12-31 18:00 media0
+crw------- 1 root   root     1,   1 1969-12-31 18:00 mem
+drwx------ 4 root   system        0 1969-12-31 18:00 memcg
+crw------- 1 root   root   243,   0 1969-12-31 18:00 mmcblk0rpmb
+crw------- 1 root   root    10,  91 1969-12-31 18:00 mrt_dev
+crw------- 1 root   root    10, 116 1969-12-31 18:00 noc_qos
+crw-rw-rw- 1 root   root     1,   3 1969-12-31 18:00 null
+crw------- 1 root   root    10, 120 1969-12-31 18:00 oct
+crw------- 1 root   root    10, 110 1969-12-31 18:00 perf_trace
+crw------- 1 root   root    10, 119 1969-12-31 18:00 peri-timestamp
+crw------- 1 root   root    10, 118 1969-12-31 18:00 pps-dji-gpio
+crw-rw-rw- 1 root   root     5,   2 1969-12-31 18:00 ptmx
+drwxr-xr-x 2 root   root          0 1969-12-31 18:00 pts
+crw-rw-rw- 1 root   root     1,   8 1969-12-31 18:00 random
+crw------- 1 root   root    10, 242 1969-12-31 18:00 rfkill
+crw------- 1 root   root    10, 115 1969-12-31 18:00 shared_mem
+crw------- 1 root   root   156,   0 1969-12-31 18:00 slave_nrf52810_rx
+crw------- 1 root   root   255,   0 2026-12-09 18:16 slog_wcn0
+crw------- 1 root   root   255,   1 2026-12-09 18:16 slog_wcn1
+drwxr-xr-x 2 root   root        120 1969-12-31 18:00 snd
+drwxr-xr-x 2 root   root        280 1969-12-31 18:00 socket
+crw------- 1 root   root   153,   0 1969-12-31 18:00 spidev5.0
+crwsrwsrwt 1 root   root   246,   0 1969-12-31 18:00 sysak
+crw------- 1 root   root   248,   0 1969-12-31 18:00 tee0
+crw------- 1 root   root   248,  16 1969-12-31 18:00 teepriv0
+crw-rw-rw- 1 root   root     5,   0 1969-12-31 18:00 tty
+crw------- 1 root   root     4,   0 1969-12-31 18:00 tty0
+crw------- 1 root   root     4,   1 1969-12-31 18:00 tty1
+crw------- 1 root   root     4,  10 1969-12-31 18:00 tty10
+crw------- 1 root   root     4,  11 1969-12-31 18:00 tty11
+crw------- 1 root   root     4,  12 1969-12-31 18:00 tty12
+crw------- 1 root   root     4,  13 1969-12-31 18:00 tty13
+crw------- 1 root   root     4,  14 1969-12-31 18:00 tty14
+crw------- 1 root   root     4,  15 1969-12-31 18:00 tty15
+crw------- 1 root   root     4,  16 1969-12-31 18:00 tty16
+crw------- 1 root   root     4,  17 1969-12-31 18:00 tty17
+crw------- 1 root   root     4,  18 1969-12-31 18:00 tty18
+crw------- 1 root   root     4,  19 1969-12-31 18:00 tty19
+crw------- 1 root   root     4,   2 1969-12-31 18:00 tty2
+crw------- 1 root   root     4,  20 1969-12-31 18:00 tty20
+crw------- 1 root   root     4,  21 1969-12-31 18:00 tty21
+crw------- 1 root   root     4,  22 1969-12-31 18:00 tty22
+crw------- 1 root   root     4,  23 1969-12-31 18:00 tty23
+crw------- 1 root   root     4,  24 1969-12-31 18:00 tty24
+crw------- 1 root   root     4,  25 1969-12-31 18:00 tty25
+crw------- 1 root   root     4,  26 1969-12-31 18:00 tty26
+crw------- 1 root   root     4,  27 1969-12-31 18:00 tty27
+crw------- 1 root   root     4,  28 1969-12-31 18:00 tty28
+crw------- 1 root   root     4,  29 1969-12-31 18:00 tty29
+crw------- 1 root   root     4,   3 1969-12-31 18:00 tty3
+crw------- 1 root   root     4,  30 1969-12-31 18:00 tty30
+crw------- 1 root   root     4,  31 1969-12-31 18:00 tty31
+crw------- 1 root   root     4,  32 1969-12-31 18:00 tty32
+crw------- 1 root   root     4,  33 1969-12-31 18:00 tty33
+crw------- 1 root   root     4,  34 1969-12-31 18:00 tty34
+crw------- 1 root   root     4,  35 1969-12-31 18:00 tty35
+crw------- 1 root   root     4,  36 1969-12-31 18:00 tty36
+crw------- 1 root   root     4,  37 1969-12-31 18:00 tty37
+crw------- 1 root   root     4,  38 1969-12-31 18:00 tty38
+crw------- 1 root   root     4,  39 1969-12-31 18:00 tty39
+crw------- 1 root   root     4,   4 1969-12-31 18:00 tty4
+crw------- 1 root   root     4,  40 1969-12-31 18:00 tty40
+crw------- 1 root   root     4,  41 1969-12-31 18:00 tty41
+crw------- 1 root   root     4,  42 1969-12-31 18:00 tty42
+crw------- 1 root   root     4,  43 1969-12-31 18:00 tty43
+crw------- 1 root   root     4,  44 1969-12-31 18:00 tty44
+crw------- 1 root   root     4,  45 1969-12-31 18:00 tty45
+crw------- 1 root   root     4,  46 1969-12-31 18:00 tty46
+crw------- 1 root   root     4,  47 1969-12-31 18:00 tty47
+crw------- 1 root   root     4,  48 1969-12-31 18:00 tty48
+crw------- 1 root   root     4,  49 1969-12-31 18:00 tty49
+crw------- 1 root   root     4,   5 1969-12-31 18:00 tty5
+crw------- 1 root   root     4,  50 1969-12-31 18:00 tty50
+crw------- 1 root   root     4,  51 1969-12-31 18:00 tty51
+crw------- 1 root   root     4,  52 1969-12-31 18:00 tty52
+crw------- 1 root   root     4,  53 1969-12-31 18:00 tty53
+crw------- 1 root   root     4,  54 1969-12-31 18:00 tty54
+crw------- 1 root   root     4,  55 1969-12-31 18:00 tty55
+crw------- 1 root   root     4,  56 1969-12-31 18:00 tty56
+crw------- 1 root   root     4,  57 1969-12-31 18:00 tty57
+crw------- 1 root   root     4,  58 1969-12-31 18:00 tty58
+crw------- 1 root   root     4,  59 1969-12-31 18:00 tty59
+crw------- 1 root   root     4,   6 1969-12-31 18:00 tty6
+crw------- 1 root   root     4,  60 1969-12-31 18:00 tty60
+crw------- 1 root   root     4,  61 1969-12-31 18:00 tty61
+crw------- 1 root   root     4,  62 1969-12-31 18:00 tty62
+crw------- 1 root   root     4,  63 1969-12-31 18:00 tty63
+crw------- 1 root   root     4,   7 1969-12-31 18:00 tty7
+crw------- 1 root   root     4,   8 1969-12-31 18:00 tty8
+crw------- 1 root   root     4,   9 1969-12-31 18:00 tty9
+crw------- 1 root   root   240,   0 2026-12-09 18:18 ttyBT0
+crw------- 1 root   root   244,   0 1969-12-31 18:00 ttyGS0
+crw------- 1 root   root     4,  64 1969-12-31 18:00 ttyS0
+crw------- 1 root   root     4,  72 1969-12-31 18:00 ttyS0_raw
+crw------- 1 root   root     4,  65 1969-12-31 18:00 ttyS1
+crw------- 1 root   root     4,  73 1969-12-31 18:00 ttyS1_raw
+crw------- 1 root   root     4,  66 1969-12-31 18:00 ttyS2
+crw------- 1 root   root     4,  67 1969-12-31 18:00 ttyS3
+crw------- 1 root   root     4,  68 2026-12-09 18:18 ttyS4
+crw------- 1 root   root     4,  76 1969-12-31 18:00 ttyS4_raw
+crw------- 1 root   root     4,  69 1969-12-31 18:00 ttyS5
+crw------- 1 root   root     4,  70 1969-12-31 18:00 ttyS6
+crw------- 1 root   root     4,  71 1969-12-31 18:00 ttyS7
+crw------- 1 root   root     4, 128 1969-12-31 18:00 ttySec0
+crw------- 1 root   root    10, 117 1969-12-31 18:00 tzasc
+crw------- 1 root   root   242,   0 1969-12-31 18:00 tzlog
+crw------- 1 root   root    10, 223 1969-12-31 18:00 uinput
+crw------- 1 root   root    10, 121 1969-12-31 18:00 unrd
+crw-rw-rw- 1 root   root     1,   9 1969-12-31 18:00 urandom
+drwxr-xr-x 8 root   root        160 1969-12-31 18:00 usb-ffs
+crw------- 1 root   root    81,  20 1969-12-31 18:00 v4l-subdev0
+crw------- 1 root   root    81,  21 1969-12-31 18:00 v4l-subdev1
+crw------- 1 root   root    81,  30 1969-12-31 18:00 v4l-subdev10
+crw------- 1 root   root    81,  31 1969-12-31 18:00 v4l-subdev11
+crw------- 1 root   root    81,  32 1969-12-31 18:00 v4l-subdev12
+crw------- 1 root   root    81,  33 1969-12-31 18:00 v4l-subdev13
+crw------- 1 root   root    81,  34 1969-12-31 18:00 v4l-subdev14
+crw------- 1 root   root    81,  35 1969-12-31 18:00 v4l-subdev15
+crw------- 1 root   root    81,  36 1969-12-31 18:00 v4l-subdev16
+crw------- 1 root   root    81,  37 1969-12-31 18:00 v4l-subdev17
+crw------- 1 root   root    81,  38 1969-12-31 18:00 v4l-subdev18
+crw------- 1 root   root    81,  39 1969-12-31 18:00 v4l-subdev19
+crw------- 1 root   root    81,  22 1969-12-31 18:00 v4l-subdev2
+crw------- 1 root   root    81,  40 1969-12-31 18:00 v4l-subdev20
+crw------- 1 root   root    81,  41 1969-12-31 18:00 v4l-subdev21
+crw------- 1 root   root    81,  42 1969-12-31 18:00 v4l-subdev22
+crw------- 1 root   root    81,  43 1969-12-31 18:00 v4l-subdev23
+crw------- 1 root   root    81,  23 1969-12-31 18:00 v4l-subdev3
+crw------- 1 root   root    81,  24 1969-12-31 18:00 v4l-subdev4
+crw------- 1 root   root    81,  25 1969-12-31 18:00 v4l-subdev5
+crw------- 1 root   root    81,  26 1969-12-31 18:00 v4l-subdev6
+crw------- 1 root   root    81,  27 1969-12-31 18:00 v4l-subdev7
+crw------- 1 root   root    81,  28 1969-12-31 18:00 v4l-subdev8
+crw------- 1 root   root    81,  29 1969-12-31 18:00 v4l-subdev9
+crw------- 1 root   root    10,  73 1969-12-31 18:00 vc8000ej_pm
+crw------- 1 root   root     7,   0 1969-12-31 18:00 vcs
+crw------- 1 root   root     7,   1 1969-12-31 18:00 vcs1
+crw------- 1 root   root     7, 128 1969-12-31 18:00 vcsa
+crw------- 1 root   root     7, 129 1969-12-31 18:00 vcsa1
+crw------- 1 root   root     7,  64 1969-12-31 18:00 vcsu
+crw------- 1 root   root     7,  65 1969-12-31 18:00 vcsu1
+crw------- 1 root   root    81,   0 1969-12-31 18:00 video1
+crw------- 1 root   root    81,   9 1969-12-31 18:00 video10
+crw------- 1 root   root    81,  14 1969-12-31 18:00 video11
+crw------- 1 root   root    81,   5 1969-12-31 18:00 video12
+crw------- 1 root   root    81,  10 1969-12-31 18:00 video13
+crw------- 1 root   root    81,  15 1969-12-31 18:00 video14
+crw------- 1 root   root    81,  17 1969-12-31 18:00 video15
+crw------- 1 root   root    81,  18 1969-12-31 18:00 video16
+crw------- 1 root   root    81,   6 1969-12-31 18:00 video17
+crw------- 1 root   root    81,  11 1969-12-31 18:00 video18
+crw------- 1 root   root    81,  16 1969-12-31 18:00 video19
+crw------- 1 root   root    81,   1 1969-12-31 18:00 video2
+crw------- 1 root   root    81,  19 1969-12-31 18:00 video20
+crw------- 1 root   root    81,   2 1969-12-31 18:00 video3
+crw------- 1 root   root    81,   7 1969-12-31 18:00 video4
+crw------- 1 root   root    81,  12 1969-12-31 18:00 video5
+crw------- 1 root   root    81,   3 1969-12-31 18:00 video6
+crw------- 1 root   root    81,   8 1969-12-31 18:00 video7
+crw------- 1 root   root    81,  13 1969-12-31 18:00 video8
+crw------- 1 root   root    81,   4 1969-12-31 18:00 video9
+crw-rw-rw- 1 root   root    10, 102 1969-12-31 18:00 vndbinder
+crw------- 1 root   root    10, 130 1969-12-31 18:00 watchdog
+crw------- 1 root   root   247,   0 1969-12-31 18:00 watchdog0
+crw------- 1 root   root    10,  63 2026-12-09 18:16 wcn
+crw------- 1 root   root    10,  66 2026-12-09 18:16 wcn_op
+-rw------- 1 root   root       1024 2026-12-09 18:15 wlm_shm_XXXXXXXXX
+srwx------ 1 root   root          0 1969-12-31 18:00 wlm_shm_sync
+crw-rw-rw- 1 root   root     1,   5 1969-12-31 18:00 zero
+
+/dev/__properties__:
+total 316
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 properties_serial
+-r--r--r-- 1 root root   9012 1969-12-31 18:00 property_info
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:audio_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:bluetooth_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:bootloader_boot_reason_prop:s0
+-r--r--r-- 1 root root 131072 2026-12-09 18:15 u:object_r:boottime_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:config_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:cppreopt_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_bootanim_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_bugreport_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_console_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_default_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_dumpstate_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_fuse_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_interface_restart_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_interface_start_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_interface_stop_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_mdnsd_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_restart_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_rildaemon_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_sigstop_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_start_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ctl_stop_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:dalvik_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:debug_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:debuggerd_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:default_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:device_logging_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:dhcp_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:dumpstate_options_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:dumpstate_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:ffs_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:fingerprint_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:firstboot_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:hwservicemanager_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:last_boot_reason_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:log_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:log_tag_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:logd_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:logpersistd_logging_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:lowpan_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:mmc_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:net_dns_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:net_radio_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:netd_stable_secret_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:nfc_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:overlay_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:pan_result_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:persist_debug_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:persistent_properties_ready_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:pm_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:powerctl_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:radio_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:restorecon_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:safemode_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:security_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:sensors_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:serialno_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:shell_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:system_boot_reason_prop:s0
+-r--r--r-- 1 root root 131072 2026-12-09 18:16 u:object_r:system_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:system_radio_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:test_boot_reason_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:traced_enabled_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:vendor_default_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:vold_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:wifi_log_prop:s0
+-r--r--r-- 1 root root 131072 1969-12-31 18:00 u:object_r:wifi_prop:s0
+
+/dev/block:
+total 0
+drwxr-xr-x 2 root root               520 1969-12-31 18:00 by-name
+drwxr-xr-x 3 root root                60 1969-12-31 18:00 dm
+brw------- 1 root root          253,   0 1969-12-31 18:00 dm-0
+drwx------ 2 root root               240 1969-12-31 18:00 mirror
+brw------- 1 root root          179,   0 1969-12-31 18:00 mmcblk0
+brw------- 1 root root          179,   8 1969-12-31 18:00 mmcblk0boot0
+brw------- 1 root root          179,  16 1969-12-31 18:00 mmcblk0boot1
+brw------- 1 root root          179,   1 1969-12-31 18:00 mmcblk0p1
+brw------- 1 root root          259,   2 1969-12-31 18:00 mmcblk0p10
+brw------- 1 root root          259,   3 1969-12-31 18:00 mmcblk0p11
+brw------- 1 root root          259,   4 1969-12-31 18:00 mmcblk0p12
+brw------- 1 root root          259,   5 1969-12-31 18:00 mmcblk0p13
+brw------- 1 root root          259,   6 1969-12-31 18:00 mmcblk0p14
+brw------- 1 root root          259,   7 1969-12-31 18:00 mmcblk0p15
+brw------- 1 root root          259,   8 1969-12-31 18:00 mmcblk0p16
+brw------- 1 root root          259,   9 2026-12-09 18:15 mmcblk0p17
+brw------- 1 root root          259,  10 2026-12-09 18:18 mmcblk0p18
+brw------- 1 root root          259,  11 1969-12-31 18:00 mmcblk0p19
+brw------- 1 root root          179,   2 2026-12-09 18:15 mmcblk0p2
+brw------- 1 root root          259,  12 1969-12-31 18:00 mmcblk0p20
+brw------- 1 root root          259,  13 1969-12-31 18:00 mmcblk0p21
+brw------- 1 root root          259,  14 1969-12-31 18:00 mmcblk0p22
+brw------- 1 root root          259,  15 1969-12-31 18:00 mmcblk0p23
+brw------- 1 root root          259,  16 1969-12-31 18:00 mmcblk0p24
+brw------- 1 root root          179,   3 1969-12-31 18:00 mmcblk0p3
+brw------- 1 root root          179,   4 1969-12-31 18:00 mmcblk0p4
+brw------- 1 root root          179,   5 1969-12-31 18:00 mmcblk0p5
+brw------- 1 root root          179,   6 1969-12-31 18:00 mmcblk0p6
+brw------- 1 root root          179,   7 1969-12-31 18:00 mmcblk0p7
+brw------- 1 root root          259,   0 1969-12-31 18:00 mmcblk0p8
+brw------- 1 root root          259,   1 1969-12-31 18:00 mmcblk0p9
+drwx------ 2 root reserved_disk       40 1969-12-31 18:00 vold
+brw------- 1 root root          254,   0 2026-12-09 18:15 zram0
+
+/dev/bus:
+total 0
+drwxr-xr-x 4 root root 80 2026-12-09 18:16 usb
+
+/dev/cg2_bpf:
+total 0
+-r--r--r-- 1 root root 0 2026-12-09 18:18 cgroup.controllers
+-rw-r--r-- 1 root root 0 2026-12-09 18:18 cgroup.max.depth
+-rw-r--r-- 1 root root 0 2026-12-09 18:18 cgroup.max.descendants
+-rw-r--r-- 1 root root 0 2026-12-09 18:18 cgroup.procs
+-r--r--r-- 1 root root 0 2026-12-09 18:18 cgroup.stat
+-rw-r--r-- 1 root root 0 2026-12-09 18:18 cgroup.subtree_control
+-rw-r--r-- 1 root root 0 2026-12-09 18:18 cgroup.threads
+
+/dev/cgroup_info:
+total 4
+-rw-r--r-- 1 root root 176 1969-12-31 18:00 cgroup.rc
+
+/dev/cpuctl:
+total 0
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.clone_children
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.procs
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.sane_behavior
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cpu.cfs_period_us
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cpu.cfs_quota_us
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 cpu.info
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cpu.shares
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 cpu.stat
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 notify_on_release
+drwx------ 2 root   root   0 2026-12-09 18:18 pid_2092
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 release_agent
+drwx------ 2 root   root   0 2026-12-09 18:18 sys_perf
+-rw-rw-rw- 1 system system 0 1969-12-31 18:00 tasks
+
+/dev/cpuset:
+total 0
+drwxr-xr-x 2 system system 0 1969-12-31 18:00 background
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.clone_children
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.procs
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.sane_behavior
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cpu_exclusive
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cpus
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 effective_cpus
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 effective_mems
+drwxr-xr-x 2 system system 0 1969-12-31 18:00 foreground
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 mem_exclusive
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 mem_hardwall
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory_migrate
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory_pressure
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory_pressure_enabled
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory_spread_page
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory_spread_slab
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 mems
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 notify_on_release
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 release_agent
+drwxr-xr-x 2 system system 0 1969-12-31 18:00 restricted
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 sched_load_balance
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 sched_relax_domain_level
+drwxrwxr-x 2 system system 0 1969-12-31 18:00 system-background
+-rw-rw-r-- 1 system system 0 1969-12-31 18:00 tasks
+drwxr-xr-x 2 system system 0 1969-12-31 18:00 top-app
+
+/dev/fscklogs:
+total 4
+-rw-rw-r-- 1 root root 1045 1969-12-31 18:00 log
+
+/dev/input:
+total 0
+crw------- 1 root root 13,  64 1969-12-31 18:00 event0
+crw------- 1 root root 13,  65 2026-12-09 18:15 event1
+crw------- 1 root root 13,  66 2026-12-09 18:15 event2
+crw------- 1 root root 13,  67 2026-12-09 18:15 event3
+
+/dev/mapper:
+total 0
+crw------- 1 root root 10, 236 1969-12-31 18:00 control
+
+/dev/memcg:
+total 0
+drwxr-xr-x 2 system system 0 1969-12-31 18:00 apps
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.clone_children
+--w--w--w- 1 root   root   0 2026-12-09 18:18 cgroup.event_control
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.procs
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 cgroup.sane_behavior
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.failcnt
+--w------- 1 root   root   0 2026-12-09 18:18 memory.force_empty
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.info
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.failcnt
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.limit_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.max_usage_in_bytes
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.slabinfo
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.tcp.failcnt
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.tcp.limit_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.tcp.max_usage_in_bytes
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.tcp.usage_in_bytes
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.kmem.usage_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.limit_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.max_usage_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.memsw.failcnt
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.memsw.limit_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.memsw.max_usage_in_bytes
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.memsw.usage_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.move_charge_at_immigrate
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.oom_control
+---------- 1 root   root   0 2026-12-09 18:18 memory.pressure_level
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.soft_limit_in_bytes
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.stat
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.swappiness
+-r--r--r-- 1 root   root   0 2026-12-09 18:18 memory.usage_in_bytes
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 memory.use_hierarchy
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 notify_on_release
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 release_agent
+dr-xr-x--- 2 system system 0 1969-12-31 18:00 system
+-rw-r--r-- 1 root   root   0 2026-12-09 18:18 tasks
+
+/dev/pts:
+total 0
+c--------- 1 root root 5,   2 1969-12-31 18:00 ptmx
+
+/dev/snd:
+total 0
+crw------- 1 root root 116,   0 1969-12-31 18:00 controlC0
+crw------- 1 root root 116,  24 1969-12-31 18:00 pcmC0D0c
+crw------- 1 root root 116,  16 1969-12-31 18:00 pcmC0D0p
+crw------- 1 root root 116,  33 1969-12-31 18:00 timer
+
+/dev/socket:
+total 0
+srw-rw---- 1 root   inet   0 1969-12-31 18:00 dnsproxyd
+srw-rw---- 1 root   system 0 1969-12-31 18:00 fwmarkd
+srw-rw-rw- 1 logd   logd   0 1969-12-31 18:00 logd
+srw-rw-rw- 1 logd   logd   0 1969-12-31 18:00 logdr
+s-w--w--w- 1 logd   logd   0 1969-12-31 18:00 logdw
+srw-rw---- 1 root   system 0 1969-12-31 18:00 mdns
+srw-rw---- 1 root   system 0 1969-12-31 18:00 netd
+srw-rw-rw- 1 root   root   0 1969-12-31 18:00 property_service
+srw-rw-rw- 1 system system 0 1969-12-31 18:00 tombstoned_crash
+srw-rw-rw- 1 system system 0 1969-12-31 18:00 tombstoned_intercept
+srw-rw-rw- 1 system system 0 1969-12-31 18:00 tombstoned_java_trace
+srw-rw---- 1 root   mount  0 1969-12-31 18:00 vold
+
+/dev/usb-ffs:
+total 0
+dr-xr-xr-x 1 shell shell 0 1969-12-31 18:00 adb
+dr-xr-xr-x 1 shell shell 0 1969-12-31 18:00 bulk
+dr-xr-xr-x 1 shell shell 0 1969-12-31 18:00 bulk1
+dr-xr-xr-x 1 shell shell 0 1969-12-31 18:00 bulk4
+dr-xr-xr-x 1 shell shell 0 1969-12-31 18:00 bulk5
+dr-xr-xr-x 1 shell shell 0 1969-12-31 18:00 bulk6

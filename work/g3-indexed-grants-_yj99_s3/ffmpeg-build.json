@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/FFmpeg/FFmpeg",
+  "commit": "b591b1fc0f69af869a2462963b96ef8aeeb456b6",
+  "tag": "n8.1.4",
+  "ndk": "r30",
+  "api": 28,
+  "binary": "work/native-vista/ffmpeg-g3-h264",
+  "bytes": 1512976,
+  "sha256": "755c89c59a8b04dd899d0d12f83f9be8f6432cdfc6eeac129b8b22e93d6dbbdf",
+  "configuration": "\"--enable-cross-compile --target-os=android --arch=aarch64 --cc=/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android28-clang --cxx=/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android28-clang++ --ar=/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar --nm=/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-nm --ranlib=/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib --strip=/opt/homebrew/share/android-ndk/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-strip --disable-autodetect --disable-everything --disable-programs --disable-doc --disable-debug --disable-network --disable-avdevice --disable-swresample --disable-swscale --enable-small --enable-ffmpeg --enable-avfilter --enable-decoder=h264 --enable-parser=h264 --enable-demuxer=h264 --enable-encoder=rawvideo --enable-muxer=rawvideo --enable-protocol=file\""
+}

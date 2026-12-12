@@ -1,0 +1,180 @@
+{
+  "source": "synthetic clear channel-1 record",
+  "frames_encoded": 60,
+  "chunk_count": 27,
+  "h264_sha256": "74304ae8e8d70e001606ac401cd8ca11deabb7ff5d1cc06bcbc668705bab8f47",
+  "h264_bytes": 30254,
+  "crc24b_passed": 42,
+  "crc24a_passed": 7,
+  "samples": [
+    0,
+    30720,
+    61440,
+    92160,
+    122880,
+    153600,
+    184320
+  ],
+  "display": {
+    "client_exit": 0,
+    "events": [],
+    "before": {
+      "unused": true,
+      "owner_pid": null,
+      "enabled": false,
+      "dsi_on": true,
+      "frame_count": null,
+      "frame": null
+    },
+    "samples": [
+      {
+        "t": 0.0,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.317,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": true,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.657,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 0.987,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 1.283,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 1.601,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 1.916,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 2.203,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 2.486,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 2.799,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 3.124,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 3.432,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 3.773,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 4.109,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      },
+      {
+        "t": 4.401,
+        "unused": true,
+        "owner_pid": null,
+        "enabled": false,
+        "dsi_on": false,
+        "frame_count": null,
+        "frame": null
+      }
+    ],
+    "after": {
+      "unused": true,
+      "owner_pid": null,
+      "enabled": false,
+      "dsi_on": true,
+      "frame_count": null,
+      "frame": null
+    },
+    "player_pid": 951,
+    "playback_complete": false,
+    "lcd_plane_advanced": false,
+    "lcd_plane_released": true,
+    "optical_confirmation": false
+  }
+}

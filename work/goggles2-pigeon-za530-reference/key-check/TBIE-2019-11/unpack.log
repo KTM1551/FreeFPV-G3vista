@@ -1,0 +1,16 @@
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:511: DeprecationWarning: Due to '_pack_', the 'ImgPkgHeader' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgPkgHeader(LittleEndianStructure):
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:636: DeprecationWarning: Due to '_pack_', the 'ImgChunkHeader' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgChunkHeader(LittleEndianStructure):
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:680: DeprecationWarning: Due to '_pack_', the 'ImgRSAPublicKey64' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgRSAPublicKey64(LittleEndianStructure):
+/Users/sehrawe/Downloads/vista-g3/ref/dji-firmware-tools/dji_imah_fwsig.py:690: DeprecationWarning: Due to '_pack_', the 'ImgRSAPublicKey96' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+  class ImgRSAPublicKey96(LittleEndianStructure):
+cp.sig: Warning: Header field 'reserved' is non-zero; the tool is not designed to handle this.
+cp.sig: Warning: 'PRAK' matches multiple keys; using first, 'PRAK-2021-09'
+cp.sig: Key choices: PRAK-2021-09, PRAK-2020-04, PRAK-2018-01, PRAK-2020-01, PRAK-2019-09, PRAK-2017-12, PRAK-2017-08, PRAK-2017-01
+cp.sig: Warning: Image file head signature does not match the length of auth key. Continuing anyway.
+cp.sig: Warning: Image file head signature verification failed. Continuing anyway.
+cp.sig: Warning: Decrypted chunks checksum verification failed. Continuing anyway.
+cp.sig: Warning: Image file head signature verification caused cryptographic exception: Incorrect signature
+cp.sig: Un-signed 8 chunks, skipped/truncated 0 chunks.

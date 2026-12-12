@@ -1,0 +1,24 @@
+{
+  "code_sha256": "9ce64693bebd63d59e0294cb87279cbe533d6702c543c78302559974f3fd2e9e",
+  "scope": "offline packet metadata helper, not decryption or codec admission",
+  "cases": [
+    {
+      "source": "documented-6D-control",
+      "header_byte": 109,
+      "recognized": true,
+      "output_halfwords": [
+        2530,
+        37
+      ]
+    },
+    {
+      "source": "checked-Vista-channel1",
+      "header_byte": 0,
+      "recognized": false,
+      "output_halfwords": [
+        65535,
+        65535
+      ]
+    }
+  ]
+}

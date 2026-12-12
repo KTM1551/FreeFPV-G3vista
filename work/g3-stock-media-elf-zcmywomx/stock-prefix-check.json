@@ -1,0 +1,29 @@
+{
+  "scope": "isolated stock predicates for new unit vs final delimiter; no playback or device execution",
+  "cases": [
+    {
+      "input": "three-byte-AVC-control",
+      "bytes": 12,
+      "new_access_unit_prefix": true,
+      "terminal_aud": true
+    },
+    {
+      "input": "four-byte-HEVC-control",
+      "bytes": 13,
+      "new_access_unit_prefix": true,
+      "terminal_aud": true
+    },
+    {
+      "input": "missing-aud-control",
+      "bytes": 9,
+      "new_access_unit_prefix": true,
+      "terminal_aud": false
+    },
+    {
+      "input": "verified-channel-1-record-44774",
+      "bytes": 2530,
+      "new_access_unit_prefix": false,
+      "terminal_aud": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+capture quality:
+  work/g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq lane=0 no-rail-pileup rail=0.0000% near=0.0003% pileup=0.0x rails/FFT=0.00 rms=282.5 kurtosis=14.837 papr=33.23
+  work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq lane=0 no-rail-pileup rail=0.0000% near=0.0000% pileup=0.0x rails/FFT=0.00 rms=311.2 kurtosis=14.716 papr=27.18
+  work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq lane=1 no-rail-pileup rail=0.0003% near=0.0006% pileup=infx rails/FFT=0.01 rms=306.4 kurtosis=15.665 papr=32.00
+center: phase=5 offset=13650 cfo=1334.4Hz references=[2, 3, 4, 5, 6, 7, 8] fit=[2, 4, 6, 8] control=[3, 5, 7]
+mapping search: M=1092..1096 step=2 offset=+8..+16 step=2
+fit-selected: M=1092 offset=+12 u=13 v=1 q=492 direct frequency fit=0.126685 control=0.117542 rank=4/15
+control-refit diagnostic: M=1092 offset=+8 u=13 v=1 q=492 direct frequency score=0.118768
+channel controls (held-out center-row NRMSE):
+  window= 16 median=1.016938 rows=1.0113,1.0169,1.0172
+  window= 32 median=1.007637 rows=1.0015,1.0102,1.0076
+  window= 64 median=0.990888 rows=0.9909,1.0129,0.9798
+  window= 96 median=0.992181 rows=0.9922,1.0169,0.9727
+  window=128 median=0.973095 rows=0.9731,0.9693,1.0023
+  window=160 median=0.971357 rows=0.9352,1.0275,0.9714
+  window=256 median=0.940353 rows=0.9404,0.9526,0.9340
+  window=384 median=0.933490 rows=0.9335,0.9451,0.9283
+  window=512 median=0.938306 rows=0.9428,0.9336,0.9383
+  window=768 median=0.897000 rows=0.8400,0.8970,0.9208
+  window=raw median=0.739897 rows=0.7399,0.7383,0.7496
+channel estimator frozen for pair: window=raw
+lane timing mode: shared
+lane0: phase=0 offset=6330 cfo=6814.2Hz noise=0.0162947
+lane1: phase=0 offset=6330 cfo=6816.6Hz noise=0.0117747
+matched references: 1/1(delta=+0),2/2(delta=+0),3/3(delta=+0),5/5(delta=+0),6/6(delta=+0),7/7(delta=+0)
+frozen reference score lane0: 0.128802
+frozen reference score lane1: 0.129049
+pair refit diagnostic: M=1092 offset=+16 u=13 v=1 q=492 direct frequency score=0.129075; frozen rank=2/15
+frozen pair reference null median/p95/p=0.098825/0.101306/0.0039
+paired channel controls (excluded-reference NRMSE):
+  model=raw-nearest     window=raw median=0.766041 targets=0.7889,0.8515,0.7432,0.7279
+  model=interpolate     window=raw median=0.835638 targets=0.7901,0.8812,0.6451,0.9253
+  model=interpolate     window= 32 median=1.006495 targets=1.0055,1.0054,1.0075,1.0144
+  model=interpolate     window= 64 median=1.021750 targets=1.0294,1.0141,1.0383,0.9998
+  model=interpolate     window=128 median=0.969731 targets=0.9616,0.9778,0.9111,0.9990
+  model=interpolate     window=256 median=0.946889 targets=0.9357,0.9581,0.8880,0.9750
+  model=interpolate-cfo window=raw median=0.717470 targets=0.7582,0.7748,0.6392,0.6767
+  model=interpolate-cfo window= 32 median=1.010939 targets=1.0149,1.0056,1.0075,1.0144
+  model=interpolate-cfo window= 64 median=1.017925 targets=1.0361,0.9859,1.0383,0.9998
+  model=interpolate-cfo window=128 median=0.989824 targets=0.9385,0.9806,1.0031,0.9990
+  model=interpolate-cfo window=256 median=0.995585 targets=1.0042,0.9581,1.0006,0.9906
+paired channel model frozen for data: interpolate-cfo window=raw
+data rows: 36; symbol counts=0:6,1:6,2:6,4:6,5:6,6:6
+observed lane0:
+  frequency      QPSK   EVM2=1.317322 tau50=-0.50 tau_boundary=0.083 fit_R4=0.0588
+  frequency      16-QAM EVM2=0.197116 tau50=-0.75 tau_boundary=0.028 fit_R4=0.0464
+  frequency      64-QAM EVM2=0.044533 tau50=-1.25 tau_boundary=0.028 fit_R4=0.0381
+  despread-idft  QPSK   EVM2=0.532599 tau50=-0.25 tau_boundary=0.028 fit_R4=0.0528
+  despread-idft  16-QAM EVM2=0.094357 tau50=+2.25 tau_boundary=0.083 fit_R4=0.0358
+  despread-idft  64-QAM EVM2=0.026932 tau50=+1.50 tau_boundary=0.056 fit_R4=0.0374
+observed lane1:
+  frequency      QPSK   EVM2=1.190428 tau50=-1.50 tau_boundary=0.028 fit_R4=0.0565
+  frequency      16-QAM EVM2=0.167692 tau50=-1.00 tau_boundary=0.000 fit_R4=0.0383
+  frequency      64-QAM EVM2=0.042206 tau50=+0.25 tau_boundary=0.028 fit_R4=0.0378
+  despread-idft  QPSK   EVM2=0.532517 tau50=+0.00 tau_boundary=0.028 fit_R4=0.0515
+  despread-idft  16-QAM EVM2=0.094652 tau50=+2.00 tau_boundary=0.000 fit_R4=0.0389
+  despread-idft  64-QAM EVM2=0.027573 tau50=-1.50 tau_boundary=0.000 fit_R4=0.0402
+observed mrc:
+  frequency      QPSK   EVM2=1.008486 tau50=-0.75 tau_boundary=0.000 fit_R4=0.0518
+  frequency      16-QAM EVM2=0.142851 tau50=+0.00 tau_boundary=0.056 fit_R4=0.0364
+  frequency      64-QAM EVM2=0.036093 tau50=-1.50 tau_boundary=0.083 fit_R4=0.0380
+  despread-idft  QPSK   EVM2=0.545179 tau50=-1.75 tau_boundary=0.056 fit_R4=0.0572
+  despread-idft  16-QAM EVM2=0.096577 tau50=+0.75 tau_boundary=0.083 fit_R4=0.0479
+  despread-idft  64-QAM EVM2=0.028286 tau50=+2.00 tau_boundary=0.111 fit_R4=0.0401
+MRC paired pre-combining nulls: trials=256 seed=73
+  frequency      QPSK   obs=1.008486; phase median/p05/p=1.015753/1.004925/0.1128; polar median/p05/p=1.280912/1.126456/0.0039
+  frequency      16-QAM obs=0.142851; phase median/p05/p=0.144264/0.141232/0.2179; polar median/p05/p=0.176967/0.152405/0.0078
+  frequency      64-QAM obs=0.036093; phase median/p05/p=0.034840/0.033024/0.8016; polar median/p05/p=0.040948/0.033063/0.1790
+  despread-idft  QPSK   obs=0.545179; phase median/p05/p=0.548872/0.537369/0.2957; polar median/p05/p=0.545482/0.534910/0.4630
+  despread-idft  16-QAM obs=0.096577; phase median/p05/p=0.095830/0.093459/0.6809; polar median/p05/p=0.095620/0.093143/0.7315
+  despread-idft  64-QAM obs=0.028286; phase median/p05/p=0.028728/0.027526/0.2957; polar median/p05/p=0.028650/0.027549/0.3502
+verdict: no tested constellation separates from both matched nulls; there is no coding-ready LLR evidence
+LLR readiness: false; bit order, scrambling, labelled bits, and LLR calibration are unverified
+interpretation: bounded correlation basis only; no standard-ZC, exact-allocation, coding, or decoder claim

@@ -1,0 +1,22 @@
+capture captures/rosetta1/s_01.iq: rows=63 rail=0.1852% rails/FFT=7.59
+capture captures/rosetta1/s_02.iq: rows=63 rail=0.1913% rails/FFT=7.84
+capture captures/rosetta1/s_03.iq: rows=63 rail=0.1752% rails/FFT=7.17
+capture captures/rosetta1/s_04.iq: rows=63 rail=0.1450% rails/FFT=5.94
+capture captures/rosetta1/s_05.iq: rows=63 rail=0.1923% rails/FFT=7.88
+capture captures/rosetta1/s_06.iq: rows=63 rail=0.1624% rails/FFT=6.65
+capture captures/rosetta1/s_07.iq: rows=63 rail=0.2026% rails/FFT=8.30
+capture captures/rosetta1/s_08.iq: rows=63 rail=0.1562% rails/FFT=6.40
+capture captures/rosetta1/s_09.iq: rows=63 rail=0.1657% rails/FFT=6.79
+capture captures/rosetta1/s_10.iq: rows=63 rail=0.1782% rails/FFT=7.30
+metric: lower observed inverse-DFT envelope kurtosis than the clipping-matched random-phase null
+M=1092 offset= -12 observed=1.724716 null50/p05=1.861233/1.856486 effect=+0.136517 empirical_p=0.015385
+M=1092 offset=  -6 observed=1.730635 null50/p05=1.861497/1.857450 effect=+0.130861 empirical_p=0.015385
+M=1092 offset=  +0 observed=1.766066 null50/p05=1.879894/1.874652 effect=+0.113828 empirical_p=0.015385
+M=1092 offset=  +6 observed=1.732328 null50/p05=1.861723/1.856977 effect=+0.129395 empirical_p=0.015385
+M=1092 offset= +12 observed=1.723620 null50/p05=1.860578/1.856218 effect=+0.136958 empirical_p=0.015385
+M=1096 offset= -12 observed=1.722091 null50/p05=1.861137/1.855986 effect=+0.139046 empirical_p=0.015385
+M=1096 offset=  -6 observed=1.731401 null50/p05=1.862213/1.856346 effect=+0.130812 empirical_p=0.015385
+M=1096 offset=  +0 observed=1.769750 null50/p05=1.879207/1.875520 effect=+0.109457 empirical_p=0.015385
+M=1096 offset=  +6 observed=1.724313 null50/p05=1.861732/1.856542 effect=+0.137419 empirical_p=0.015385
+M=1096 offset= +12 observed=1.717861 null50/p05=1.859124/1.855038 effect=+0.141263 empirical_p=0.015385
+interpretation: separation supports cross-subcarrier phase structure only; it does not establish SC-FDMA, QAM, exact allocation, or LLRs

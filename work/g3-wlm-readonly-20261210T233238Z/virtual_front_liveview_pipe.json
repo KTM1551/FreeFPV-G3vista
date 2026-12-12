@@ -1,0 +1,198 @@
+{
+    "Edges": [
+        {
+            "fromNode": 0,
+            "fromPort": 0,
+            "toNode": 1,
+            "toPort": 0
+        },
+        {
+            "fromNode": 1,
+            "fromPort": 2,
+            "toNode": 2,
+            "toPort": 0
+        },
+        {
+            "fromNode": 2,
+            "fromPort": 2,
+            "toNode": 3,
+            "toPort": 0
+        },
+        {
+            "fromNode": 3,
+            "fromPort": 1,
+            "toNode": 4,
+            "toPort": 0
+        },
+        {
+            "fromNode": 5,
+            "fromPort": 0,
+            "toNode": 1,
+            "toPort": 1
+        },
+        {
+            "fromNode": 6,
+            "fromPort": 0,
+            "toNode": 2,
+            "toPort": 1
+        }
+    ],
+    "Nodes": [
+        {
+            "name": "OMX.dji.video_reader.mdc",
+            "nodeId": 0,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7,
+                        "framerate" : 3932160
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"liveview_wlvdec_chn\",\"type\":0,\"portsettingchange_enable\":false,\"wl_meta_append_enable\":true}"
+            },
+            "role": "source"
+        },
+        {
+            "name": "OMX.dji.video_compositor.c2d",
+            "nodeId": 1,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 4,
+                        "framerate" : 3932160
+                    },
+                    {
+                        "colorFormat": "ARGB8888",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920,
+                        "bufferCount": 4
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 2,
+                        "width": 1920,
+                        "bufferCount": 4
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.video_compositor.c2d",
+            "nodeId": 2,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 4,
+                        "framerate" : 3932160
+                    },
+                    {
+                        "colorFormat": "ARGB8888",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920,
+                        "bufferCount": 4
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 2,
+                        "width": 1920,
+                        "bufferCount": 4
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_processor.yuv.dsp_projector",
+            "nodeId": 3,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    },
+                    {
+                        "colorFormat": "ARGB8888",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920,
+                        "bufferCount": 4
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.gfx.liveview",
+            "nodeId": 4,
+            "parameter": {
+                "threadPriority": 23,
+                "portDef": [
+                    {
+                        "colorFormat": "ARGB8888",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    }
+                ],
+                "url":"{\"vsync_ctrl_enable_phase_check\":false,\"vsync_ctrl_enable__frame_id_check\":false,\"extra_time_thr_for_sync\":23,\"enable_vsync_ctrl\":false}"
+            },
+            "role": "sink"
+        },
+        {
+            "name": "OMX.dji.video_reader.mdc",
+            "nodeId": 5,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "ARGB8888",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 4
+                    }
+                ],
+                "url": "{\"channel_id\":0,\"device\":\"EAGLE_DEVICE\",\"name\":\"VIRTUAL_LIVEVIEW_AR\",\"type\":0}"
+            },
+            "role": "source"
+        },
+        {
+            "name": "OMX.dji.video_reader.mdc",
+            "nodeId": 6,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "ARGB8888",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 4
+                    }
+                ],
+                "url": "{\"channel_id\":0,\"device\":\"EAGLE_DEVICE\",\"name\":\"VIRTUAL_LIVEVIEW_GLS\",\"type\":0}"
+            },
+            "role": "source"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{"path": "work/g3-vista-final01-accepted-20261211T000249Z/pair05.iq", "totals": {"windows": 11, "maps_considered": 8960, "maps_with_both_branches": 1648}, "candidates": []}
+{"path": "work/g3-vista-final01-accepted-20261211T000249Z/rx0.iq", "totals": {"windows": 6, "maps_considered": 6528, "maps_with_both_branches": 1232}, "candidates": []}
+{"path": "work/g3-vista-final08-accepted-20261211T000227Z/pair05.iq", "totals": {"windows": 6, "maps_considered": 3072, "maps_with_both_branches": 544}, "candidates": []}
+{"path": "work/g3-vista-final08-accepted-20261211T000227Z/rx0.iq", "totals": {"windows": 2, "maps_considered": 384, "maps_with_both_branches": 0}, "candidates": []}
+{"path": "work/g3-vista-held01-accepted-20261211T000617Z/pair05.iq", "totals": {"windows": 8, "maps_considered": 2048, "maps_with_both_branches": 176}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/01_pair05.iq", "totals": {}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/02_pair05.iq", "totals": {"windows": 5, "maps_considered": 512, "maps_with_both_branches": 64}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/03_pair05.iq", "totals": {"windows": 1, "maps_considered": 2688, "maps_with_both_branches": 0}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/04_pair05.iq", "totals": {"windows": 5, "maps_considered": 2688, "maps_with_both_branches": 544}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/05_pair05.iq", "totals": {"windows": 7, "maps_considered": 8064, "maps_with_both_branches": 1216}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/06_pair05.iq", "totals": {"windows": 4, "maps_considered": 1408, "maps_with_both_branches": 320}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/07_pair05.iq", "totals": {"windows": 8, "maps_considered": 8064, "maps_with_both_branches": 2736}, "candidates": []}
+{"path": "work/g3-vista-heldbatch01-accepted-20261211T000638Z/08_pair05.iq", "totals": {"windows": 6, "maps_considered": 6144, "maps_with_both_branches": 480}, "candidates": []}
+{"path": "work/g3-vista-live12-accepted-20261211T000157Z/ant2.iq", "totals": {"windows": 2, "maps_considered": 2432, "maps_with_both_branches": 352}, "candidates": []}
+{"path": "work/g3-vista-live12-accepted-20261211T000157Z/ant3.iq", "totals": {"windows": 6, "maps_considered": 4352, "maps_with_both_branches": 784}, "candidates": []}
+{"path": "work/g3-vista-live12-accepted-20261211T000157Z/pair05.iq", "totals": {"windows": 9, "maps_considered": 7552, "maps_with_both_branches": 1328}, "candidates": []}
+{"path": "work/g3-vista-live12-accepted-20261211T000157Z/rx0.iq", "totals": {"windows": 11, "maps_considered": 11008, "maps_with_both_branches": 1680}, "candidates": []}
+{"path": "work/g3-vista-live12-accepted-20261211T000157Z/rx1.iq", "totals": {"windows": 8, "maps_considered": 8320, "maps_with_both_branches": 1072}, "candidates": []}
+{"path": "work/g3-vista-live16-accepted-20261211T000132Z/ant2.iq", "totals": {"windows": 10, "maps_considered": 9344, "maps_with_both_branches": 3488}, "candidates": []}
+{"path": "work/g3-vista-live16-accepted-20261211T000132Z/ant3.iq", "totals": {"windows": 11, "maps_considered": 16128, "maps_with_both_branches": 5312}, "candidates": []}
+{"path": "work/g3-vista-live16-accepted-20261211T000132Z/pair05.iq", "totals": {"windows": 3, "maps_considered": 256, "maps_with_both_branches": 32}, "candidates": []}
+{"path": "work/g3-vista-live16-accepted-20261211T000132Z/rx0.iq", "totals": {"windows": 7, "maps_considered": 9600, "maps_with_both_branches": 704}, "candidates": []}
+{"path": "work/g3-vista-live16-accepted-20261211T000132Z/rx1.iq", "totals": {"windows": 5, "maps_considered": 1920, "maps_with_both_branches": 384}, "candidates": []}

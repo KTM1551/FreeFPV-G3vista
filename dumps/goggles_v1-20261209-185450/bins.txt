@@ -1,0 +1,487 @@
+lrwxr-xr-x root     shell             2020-06-22 20:58 acpi -> toybox
+-rwxr-xr-x root     shell      429704 2020-06-22 20:58 adb
+-rwxr-xr-x root     shell       10205 2020-06-22 20:58 aging_test.sh
+-rwxr-xr-x root     shell        9028 2020-06-22 20:58 aging_test_local.sh
+-rwxr-xr-x root     shell       13896 2020-06-22 20:58 amt_test_cmd
+-rwxr-xr-x root     shell        2964 2020-06-22 20:58 ap_dummy_cmd.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 basename -> toybox
+-rwxr-xr-x root     shell       18056 2020-06-22 20:58 blkid
+lrwxr-xr-x root     shell             2020-06-22 20:58 blockdev -> toybox
+-rwxr-xr-x root     shell      174052 2020-06-22 20:58 boot_control
+-rwxr-xr-x root     shell       86916 2020-06-22 20:58 bulk
+lrwxr-xr-x root     shell             2020-06-22 20:58 bzcat -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 cal -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 cat -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 chcon -> toybox
+-rwxr-xr-x root     shell        1507 2020-06-22 20:58 check_clk_config.sh
+-rwxr-xr-x root     shell         672 2020-06-22 20:58 check_rtc_power_mode.sh
+-rwxr-xr-x root     shell       13900 2020-06-22 20:58 check_secure_debug
+-rwxr-xr-x root     shell        4368 2020-06-22 20:58 check_upgrade_slot_v1.sh
+-rwxr-xr-x root     shell        4226 2020-06-22 20:58 check_upgrade_slot_v2.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 chgrp -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 chmod -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 chown -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 chroot -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 cksum -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 clear -> toybox
+-rwxr-xr-x root     shell        2600 2020-06-22 20:58 clear_factory_data.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 cmp -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 comm -> toybox
+-rwxr-xr-x root     shell       22152 2020-06-22 20:58 coremark
+lrwxr-xr-x root     shell             2020-06-22 20:58 cp -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 cpio -> toybox
+-rwxr-xr-x root     shell         209 2020-06-22 20:58 cs47l35-hpout-config.sh
+-rwxr-xr-x root     shell        2996 2020-06-22 20:58 cs_check_system_state.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 cut -> toybox
+-rwxr-xr-x root     shell        1010 2020-06-22 20:58 data_fsck.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 date -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 dd -> toolbox
+-rwxr-xr-x root     shell       42564 2020-06-22 20:58 debuggerd
+lrwxr-xr-x root     shell             2020-06-22 20:58 df -> toolbox
+-rwxr-xr-x root     shell       22136 2020-06-22 20:58 df_andi
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_bltload
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_cpuload
+-rwxr-xr-x root     shell       22088 2020-06-22 20:58 df_databuffer
+-rwxr-xr-x root     shell       18040 2020-06-22 20:58 df_dioload
+-rwxr-xr-x root     shell      110900 2020-06-22 20:58 df_dok
+-rwxr-xr-x root     shell       17992 2020-06-22 20:58 df_drivertest
+-rwxr-xr-x root     shell       18040 2020-06-22 20:58 df_fire
+-rwxr-xr-x root     shell       13888 2020-06-22 20:58 df_flip
+-rwxr-xr-x root     shell       22144 2020-06-22 20:58 df_font
+-rwxr-xr-x root     shell       18040 2020-06-22 20:58 df_image
+-rwxr-xr-x root     shell       42792 2020-06-22 20:58 df_input
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_joystick
+-rwxr-xr-x root     shell       41376 2020-06-22 20:58 df_knuckles
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_layer
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_matrix
+-rwxr-xr-x root     shell       18040 2020-06-22 20:58 df_neo
+-rwxr-xr-x root     shell       18056 2020-06-22 20:58 df_netload
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_palette
+-rwxr-xr-x root     shell       18044 2020-06-22 20:58 df_particle
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_porter
+-rwxr-xr-x root     shell       22144 2020-06-22 20:58 df_pss
+-rwxr-xr-x root     shell       17992 2020-06-22 20:58 df_spacedream
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_stress
+-rwxr-xr-x root     shell       26536 2020-06-22 20:58 df_texture
+-rwxr-xr-x root     shell       18344 2020-06-22 20:58 df_ve_test
+-rwxr-xr-x root     shell       18044 2020-06-22 20:58 df_video
+-rwxr-xr-x root     shell       17996 2020-06-22 20:58 df_video_particle
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 df_window
+-rwxr-xr-x root     shell       75472 2020-06-22 20:58 dhcpcd
+-rwxr-xr-x root     shell       13892 2020-06-22 20:58 dhcptool
+lrwxr-xr-x root     shell             2020-06-22 20:58 dirname -> toybox
+-rwxr-xr-x root     shell       40140 2020-06-22 20:58 dji_amt
+-rwxr-xr-x root     shell       35820 2020-06-22 20:58 dji_blackbox
+-rwxr-xr-x root     shell        3309 2020-06-22 20:58 dji_crashdump.sh
+-rwxr-xr-x root     shell       38980 2020-06-22 20:58 dji_ftpd
+-rwxr-xr-x root     shell       17992 2020-06-22 20:58 dji_fulldump
+-rwxr-xr-x root     shell       13896 2020-06-22 20:58 dji_fw_verify
+lrwxrwxrwx root     root              2024-05-28 14:19 dji_glasses -> /opt/bin/modloader
+-rwxr-xr-x root     root      3511616 2024-05-28 14:19 dji_glasses_original
+-rwxr-xr-x root     shell      277488 2020-06-22 20:58 dji_hdvt_gnd
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 dji_kmsg
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 dji_mb_ctrl
+-rwxr-xr-x root     shell       22088 2020-06-22 20:58 dji_mb_parser
+-rwxr-xr-x root     shell       13892 2020-06-22 20:58 dji_monitor
+-rwxr-xr-x root     shell       31548 2020-06-22 20:58 dji_sec
+-rwxr-xr-x root     shell         355 2020-06-22 20:58 dji_setup_uart.sh
+-rwxr-xr-x root     shell         497 2020-06-22 20:58 dji_sn_ops.sh
+-rwxr-xr-x root     shell         508 2020-06-22 20:58 dji_state_pro.sh
+-rwxr-xr-x root     shell      385580 2020-06-22 20:58 dji_sys
+-rwxr-xr-x root     shell        2357 2020-06-22 20:58 dji_tombstone.sh
+-rwxr-xr-x root     shell       30100 2020-06-22 20:58 dji_verify
+lrwxr-xr-x root     shell             2020-06-22 20:58 dmesg -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 dos2unix -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 du -> toolbox
+-rwxr-xr-x root     shell       54932 2020-06-22 20:58 dumpstate
+-rwxr-xr-x root     shell      163044 2020-06-22 20:58 e2fsck
+-rwxr-xr-x root     shell          45 2020-06-22 20:58 eagle_rpmb_inject.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 echo -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 env -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 expand -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 expr -> toybox
+-rwxr-xr-x root     shell        1012 2020-06-22 20:58 factory_upgrade_verify.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 fallocate -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 false -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 find -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 free -> toybox
+-rwxr-xr-x root     shell      397672 2020-06-22 20:58 gdbserver
+-rwxr-xr-x root     shell         649 2020-06-22 20:58 get_file_by_name.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 getenforce -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 getevent -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 getprop -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 grep -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 groups -> toybox
+-rwxr-xr-x root     shell       17984 2020-06-22 20:58 gzip
+lrwxr-xr-x root     shell             2020-06-22 20:58 head -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 hostname -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 hwclock -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 id -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 ifconfig -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 iftop -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 inotifyd -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 insmod -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 ioctl -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 ionice -> toolbox
+-rwxr-xr-x root     shell      297904 2020-06-22 20:58 iozone
+-rwxr-xr-x root     shell      173948 2020-06-22 20:58 ip
+-rwxr-xr-x root     shell         646 2020-06-22 20:58 ip_set_test.sh
+-rwxr-xr-x root     shell       71976 2020-06-22 20:58 iperf3
+-rwxr-xr-x root     shell      160900 2020-06-22 20:58 iw
+-rwxr-xr-x root     shell       18048 2020-06-22 20:58 keystore_cli
+lrwxr-xr-x root     shell             2020-06-22 20:58 kill -> toybox
+-rwxr-xr-x root     shell        8060 2020-06-22 20:58 lib_test.sh
+-rwxr-xr-x root     shell        9060 2020-06-22 20:58 lib_test_cases.sh
+-rwxr-xr-x root     shell      188932 2020-06-22 20:58 linker
+lrwxr-xr-x root     shell             2020-06-22 20:58 ln -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 load_policy -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 log -> toolbox
+-rwxr-xr-x root     shell       30328 2020-06-22 20:58 logcat
+-rwxr-xr-x root     shell       50856 2020-06-22 20:58 logd
+lrwxr-xr-x root     shell             2020-06-22 20:58 logname -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 logpersist.cat -> logpersist.start
+-rwxr-xr-x root     shell         898 2020-06-22 20:58 logpersist.start
+lrwxr-xr-x root     shell             2020-06-22 20:58 logpersist.stop -> logpersist.start
+-rwxr-xr-x root     shell       22156 2020-06-22 20:58 logwrapper
+lrwxr-xr-x root     shell             2020-06-22 20:58 losetup -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 ls -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 lsmod -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 lsof -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 lsusb -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 md5sum -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 mkdir -> toybox
+-rwxr-xr-x root     shell       28000 2020-06-22 20:58 mkexfat
+lrwxr-xr-x root     shell             2020-06-22 20:58 mknod -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 mkswap -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 mktemp -> toybox
+-rwxr-xr-x root     shell       30492 2020-06-22 20:58 mmc_utils
+-rwxr-xr-x root     shell       15309 2020-06-22 20:58 modem_info.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 modinfo -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 more -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 mount -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 mountpoint -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 mv -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 nandread -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 netstat -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 newfs_msdos -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 nice -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 nl -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 nohup -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 od -> toybox
+-rwxr-xr-x root     shell        1100 2020-06-22 20:58 ota.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 paste -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 patch -> toybox
+-rwxr-xr-x root     shell      937196 2020-06-22 20:58 perf
+lrwxr-xr-x root     shell             2020-06-22 20:58 pgrep -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 pidof -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 pkill -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 pmap -> toybox
+-rwxr-xr-x root     shell       26264 2020-06-22 20:58 pngtest
+lrwxr-xr-x root     shell             2020-06-22 20:58 printenv -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 printf -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 prlimit -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 ps -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 pwd -> toybox
+-rwxr-xr-x root     shell       13884 2020-06-22 20:58 r
+lrwxr-xr-x root     shell             2020-06-22 20:58 readlink -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 realpath -> toybox
+-rwxr-xr-x root     shell       13888 2020-06-22 20:58 reboot
+-rwxr-xr-x root     shell        3075 2020-06-22 20:58 recovery_update.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 renice -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 restorecon -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 rm -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 rmdir -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 rmmod -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 route -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 runcon -> toybox
+-rwxr-xr-x root     shell       46660 2020-06-22 20:58 sdrs_log
+-rwxr-xr-x root     shell       13896 2020-06-22 20:58 sdrs_log_cmd
+lrwxr-xr-x root     shell             2020-06-22 20:58 sed -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 sendevent -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 seq -> toybox
+-rwxr-xr-x root     shell       22136 2020-06-22 20:58 service
+-rwxr-xr-x root     shell       18096 2020-06-22 20:58 servicemanager
+-rwxr-xr-x root     shell         336 2020-06-22 20:58 set_country_code.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 setenforce -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 setprop -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 setsid -> toybox
+-rwxr-xr-x root     shell         333 2020-06-22 20:58 setup_usb.sh
+-rwxr-xr-x root     root          544 2024-05-28 14:18 setup_usb_serial.sh
+-rwxr-xr-x root     shell      112308 2020-06-22 20:58 sgdisk
+-rwxr-xr-x root     shell      170012 2020-06-22 20:58 sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 sha1sum -> toybox
+-rwxr-xr-x root     shell        3417 2020-06-22 20:58 show_upgrade_indicator.sh
+-rwxr-xr-x root     shell        6363 2020-06-22 20:58 show_upgrade_indicator_v2.sh
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 showlease
+lrwxr-xr-x root     shell             2020-06-22 20:58 sleep -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 sort -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 split -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 start -> toolbox
+-rwxr-xr-x root     root         7323 2024-05-28 14:18 start_dji_system.sh
+-rwxr-xr-x root     root         9510 2024-05-28 14:18 start_dji_system.sh.orig
+-rwxr-xr-x root     shell       18104 2020-06-22 20:58 start_load_fpga
+lrwxr-xr-x root     shell             2020-06-22 20:58 stat -> toybox
+-rwxr-xr-x root     shell       17984 2020-06-22 20:58 stdbuf
+lrwxr-xr-x root     shell             2020-06-22 20:58 stop -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 strings -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 swapoff -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 swapon -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 sync -> toybox
+-rwxr-xr-x root     shell         605 2020-06-22 20:58 sync_time.sh
+lrwxr-xr-x root     shell             2020-06-22 20:58 sysctl -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 tac -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 tail -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 tar -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 taskset -> toybox
+-rwxr-xr-x root     shell     2074984 2020-06-22 20:58 tcpdump
+lrwxr-xr-x root     shell             2020-06-22 20:58 tee -> toybox
+-rwxr-xr-x root     shell       22152 2020-06-22 20:58 tee-supplicant
+-rwxr-xr-x root     shell           0 2020-06-22 20:58 tee_helloworld
+-rwxr-xr-x root     shell       13896 2020-06-22 20:58 test_amt_nvram
+-rwxr-xr-x root     shell       30692 2020-06-22 20:58 test_audio
+-rwxr-xr-x root     shell       13976 2020-06-22 20:58 test_audio_path
+-rwxr-xr-x root     shell        1173 2020-06-22 20:58 test_audio_play.sh
+-rwxr-xr-x root     shell       13544 2020-06-22 20:58 test_audio_wm150.sh
+-rwxr-xr-x root     shell         760 2020-06-22 20:58 test_avin.sh
+-rwxr-xr-x root     shell        1468 2020-06-22 20:58 test_avin_stress.sh
+-rwxr-xr-x root     shell         585 2020-06-22 20:58 test_buzzer.sh
+-rwxr-xr-x root     shell         927 2020-06-22 20:58 test_cpld_i2c.sh
+-rwxr-xr-x root     shell         526 2020-06-22 20:58 test_ddr.sh
+-rwxr-xr-x root     shell       43372 2020-06-22 20:58 test_disp
+-rwxr-xr-x root     shell        1241 2020-06-22 20:58 test_emmc.sh
+-rwxr-xr-x root     shell         635 2020-06-22 20:58 test_fan.sh
+-rwxr-xr-x root     shell         871 2020-06-22 20:58 test_glass_imu.sh
+-rwxr-xr-x root     shell       17996 2020-06-22 20:58 test_hal_storage
+-rwxr-xr-x root     shell       13892 2020-06-22 20:58 test_i2c
+-rwxr-xr-x root     shell         374 2020-06-22 20:58 test_imu.sh
+-rwxr-xr-x root     shell         712 2020-06-22 20:58 test_keys.sh
+-rwxr-xr-x root     shell         722 2020-06-22 20:58 test_lattice_led.sh
+-rwxr-xr-x root     shell        1593 2020-06-22 20:58 test_lcd_brightness.sh
+-rwxr-xr-x root     shell       11107 2020-06-22 20:58 test_lcdc_wm150.sh
+-rwxr-xr-x root     shell       17984 2020-06-22 20:58 test_mb
+-rwxr-xr-x root     shell       18044 2020-06-22 20:58 test_mem
+-rwxr-xr-x root     shell        2413 2020-06-22 20:58 test_mp_stage.sh
+-rwxr-xr-x root     shell       46836 2020-06-22 20:58 test_mpu9250
+-rwxr-xr-x root     shell       18528 2020-06-22 20:58 test_pigeon_download
+-rwxr-xr-x root     shell       17996 2020-06-22 20:58 test_pigeon_lv_ctrl
+-rwxr-xr-x root     shell       18056 2020-06-22 20:58 test_pwm
+-rwxr-xr-x root     shell         965 2020-06-22 20:58 test_rf.sh
+-rwxr-xr-x root     shell        1279 2020-06-22 20:58 test_rtc.sh
+-rwxr-xr-x root     shell        2003 2020-06-22 20:58 test_sdcard.sh
+-rwxr-xr-x root     shell       22152 2020-06-22 20:58 test_spi
+-rwxr-xr-x root     shell       13892 2020-06-22 20:58 test_uart
+lrwxr-xr-x root     shell             2020-06-22 20:58 time -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 timeout -> toybox
+-rwxr-xr-x root     shell       17984 2020-06-22 20:58 tinymix
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 tinypcminfo
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 tinyplay
+-rwxr-xr-x root     shell       97332 2020-06-22 20:58 toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 top -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 touch -> toybox
+-rwxr-xr-x root     shell      254320 2020-06-22 20:58 toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 tr -> toybox
+-rwxr-xr-x root     shell       18052 2020-06-22 20:58 tracepath
+-rwxr-xr-x root     shell       18052 2020-06-22 20:58 tracepath6
+-rwxr-xr-x root     shell       22172 2020-06-22 20:58 traceroute6
+lrwxr-xr-x root     shell             2020-06-22 20:58 true -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 truncate -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 umount -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 uname -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 uniq -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 unix2dos -> toybox
+-rwxr-xr-x root     shell       18036 2020-06-22 20:58 unrd
+-rwxr-xr-x root     shell      527712 2020-06-22 20:58 update_engine
+lrwxr-xr-x root     shell             2020-06-22 20:58 uptime -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 usleep -> toybox
+-rwxr-xr-x root     shell       30328 2020-06-22 20:58 valgrind
+lrwxr-xr-x root     shell             2020-06-22 20:58 vmstat -> toybox
+-rwxr-xr-x root     shell      378916 2020-06-22 20:58 vold
+lrwxr-xr-x root     shell             2020-06-22 20:58 watchprops -> toolbox
+lrwxr-xr-x root     shell             2020-06-22 20:58 wc -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 which -> toybox
+lrwxr-xr-x root     shell             2020-06-22 20:58 whoami -> toybox
+-rwxr-xr-x root     shell       13892 2020-06-22 20:58 write_udc
+lrwxr-xr-x root     shell             2020-06-22 20:58 xargs -> toybox
+-rwxr-xr-x root     shell           0 2020-06-22 20:58 xtest
+lrwxr-xr-x root     shell             2020-06-22 20:58 yes -> toybox
+-rwxr-xr-x root     shell      174056 2020-06-22 20:58 add-property-tag
+-rwxr-xr-x root     shell     2062016 2020-06-22 20:58 busybox
+-rwxr-xr-x root     shell      186384 2020-06-22 20:58 check-lost+found
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 cpustats
+-rwxr-xr-x root     shell       17984 2020-06-22 20:58 ksminfo
+-rwxr-xr-x root     shell       18052 2020-06-22 20:58 latencytop
+-rwsr-sr-x root     root        18272 2020-06-22 20:58 librank
+-rwxr-xr-x root     shell       34624 2020-06-22 20:58 micro_bench
+-rwxr-xr-x root     shell      186516 2020-06-22 20:58 micro_bench_static
+-rwxr-xr-x root     shell      108220 2020-06-22 20:58 perfprofd
+-rwsr-sr-x root     root        17984 2020-06-22 20:58 procmem
+-rwsr-sr-x root     root        17988 2020-06-22 20:58 procrank
+-rwxr-xr-x root     shell       18048 2020-06-22 20:58 puncture_fs
+-rwxr-xr-x root     shell       26176 2020-06-22 20:58 rawbu
+-rwxr-xr-x root     shell       17992 2020-06-22 20:58 sane_schedstat
+-rwxr-xr-x root     shell       17984 2020-06-22 20:58 showmap
+-rwxr-xr-x root     shell       17988 2020-06-22 20:58 showslab
+-rwxr-xr-x root     shell      128636 2020-06-22 20:58 simpleperf
+-rwxr-xr-x root     shell       66868 2020-06-22 20:58 sqlite3
+-rwxr-xr-x root     shell      284440 2020-06-22 20:58 strace
+-rwsr-x--- root     shell       17980 2020-06-22 20:58 su
+-rwxr-xr-x root     shell       22212 2020-06-22 20:58 taskstats
+-rwxr-xr-x root     shell      830036 2020-06-22 20:58 tcpdump
+lrwxrwxrwx root     root              2024-05-28 14:17 [ -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 [[ -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ar -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ash -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 awk -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 base64 -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 basename -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 bunzip2 -> /opt/bin/busybox
+-rwsr-xr-x root     root       551860 2022-12-04 08:27 busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 bzcat -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 cat -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 chgrp -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 chmod -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 chown -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 clear -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 cmp -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 cp -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 crontab -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 cryptpw -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 cut -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 date -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 dd -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 df -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 diff -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 dirname -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 dmesg -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 dos2unix -> /opt/bin/busybox
+-rwxr-xr-x root     root         7288 2022-12-02 19:37 draw_to_screensaver
+-rwxr-xr-x root     root         4276 2022-12-02 19:37 draw_to_splash
+lrwxrwxrwx root     root              2024-05-28 14:17 du -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 echo -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 egrep -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 env -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 expr -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 false -> /opt/bin/busybox
+-rwxr-xr-x root     root          448 2023-06-13 10:42 fbwrapper
+lrwxrwxrwx root     root              2024-05-28 14:17 fgrep -> /opt/bin/busybox
+-rwxr-xr-x root     root       240416 2022-04-02 17:23 find
+lrwxrwxrwx root     root              2024-05-28 14:17 free -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 fsync -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 grep -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 gunzip -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 gzip -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 head -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 hexdump -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 hostid -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 hostname -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 id -> /opt/bin/busybox
+-rwxr-xr-x root     root         2604 2022-12-02 19:37 image-changer.sh
+lrwxrwxrwx root     root              2024-05-28 14:17 iostat -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ipcalc -> /opt/bin/busybox
+-rwxr-xr-x root     root       268348 2022-12-01 11:47 jq
+-rwxr-xr-x root     root        22212 2022-04-03 13:31 jsonfilter
+lrwxrwxrwx root     root              2024-05-28 14:17 kill -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 killall -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 less -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ln -> /opt/bin/busybox
+-rwxr-xr-x root     root        31908 2021-03-19 05:43 locale.new
+-rwxr-xr-x root     root       244220 2021-03-19 05:43 localedef.new
+lrwxrwxrwx root     root              2024-05-28 14:17 lock -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 logger -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 login -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ls -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 lsusb -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 md5sum -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 mkdir -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 mkfifo -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 mknod -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 mktemp -> /opt/bin/busybox
+-rwxr-xr-x root     root          779 2023-06-13 10:42 modloader
+-rwxr-xr-x root     root         2341 2023-06-13 10:42 modmanager
+lrwxrwxrwx root     root              2024-05-28 14:17 more -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 mount -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 mv -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 nc -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 netmsg -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 netstat -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 nice -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 nslookup -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 od -> /opt/bin/busybox
+-rwxr-xr-x root     root       752572 2022-12-04 08:20 opkg
+-rwxr-xr-x root     root         6621 2022-10-09 21:23 package-config
+lrwxrwxrwx root     root              2024-05-28 14:17 passwd -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 patch -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 pgrep -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 pidof -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ping -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ping6 -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 printf -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 ps -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 pwd -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 readlink -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 renice -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 reset -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 rev -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 rm -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 rmdir -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 run-parts -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sed -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 seq -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 setserial -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sh -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sha1sum -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sha256sum -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sha512sum -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sleep -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sort -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 stat -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 strings -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 stty -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 su -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 sync -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 tail -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 tar -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 tee -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 telnet -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 test -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 time -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 top -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 touch -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 tr -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 traceroute -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 true -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 tty -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 umount -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 uname -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 uniq -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 unix2dos -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 unlink -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 unlzma -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 unxz -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 unzip -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 uptime -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 usleep -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 vi -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 wc -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 wget -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 which -> /opt/bin/busybox
+-rwxr-xr-x root     root        59204 2022-04-02 17:23 xargs
+lrwxrwxrwx root     root              2024-05-28 14:17 xz -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 xzcat -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 yes -> /opt/bin/busybox
+lrwxrwxrwx root     root              2024-05-28 14:17 zcat -> /opt/bin/busybox
+-rw------- root     root          625 2024-05-28 14:16 cmdline
+-rw------- root     root          402 2024-07-30 17:28 device_sn.json
+-rw------- root     root        11797 2024-07-30 18:39 dinit.log
+drwx------ root     root              2024-05-28 14:18 dji_glasses
+drwx------ root     root              2018-01-12 19:52 dji_mb_ctrl
+drwx------ root     root              2024-07-30 18:39 dji_monitor
+drwx------ root     root              2024-07-30 18:39 dji_sdrs_log
+drwx------ root     root              2024-07-30 18:39 dji_system
+-rw------- root     root          194 2024-07-30 18:39 glass_user_setting.dat
+drwxr-xr-x root     root              1970-01-01 00:00 lost+found
+drwx------ root     root              2024-07-30 18:07 sec_rec
+drwx------ root     root              2024-07-30 18:39 system
+drwx------ root     root              2024-05-15 13:07 upgrade
+drwxr-xr-x root     root              2024-05-28 14:18 wtfos
+-rw------- root     root         7273 2024-07-30 18:39 wtfos.log

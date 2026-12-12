@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Find Thumb-2 code that materializes a given constant/address in a raw
+Cortex-M image (base 0). Detects:
+  - MOVW rd,#imm16            (T3 MOV)
+  - MOVW+MOVT rd pair         (full 32-bit constant)
+  - ADR rd,label (16-bit ADD rd,pc / T1) and ADR.W (ADD/SUB rd,pc,#imm12 T2/T3)
+  - LDR rd,[pc,#imm] literal-pool loads whose pooled word == target
+Usage: thumb_ref.py <image.bin> <target_hex> [more targets...]
+Prints VA (==file offset, base 0) of each producing instruction.
+"""
+import struct, sys
+
+def movw_imm(hw1, hw2):
+    # T3 MOVW: 1111 0 i 10 0100 imm4 | 0 imm3 Rd imm8
+    if (hw1 & 0xFBF0) != 0xF240:
+        return None
+    i = (hw1 >> 10) & 1
+    imm4 = hw1 & 0xF
+    imm3 = (hw2 >> 12) & 7
+    rd = (hw2 >> 8) & 0xF
+    imm8 = hw2 & 0xFF
+    imm16 = (imm4 << 12) | (i << 11) | (imm3 << 8) | imm8
+    return rd, imm16
+
+def movt_imm(hw1, hw2):
+    # MOVT: 1111 0 i 10 1100 imm4 | 0 imm3 Rd imm8
+    if (hw1 & 0xFBF0) != 0xF2C0:
+        return None
+    i = (hw1 >> 10) & 1
+    imm4 = hw1 & 0xF
+    imm3 = (hw2 >> 12) & 7
+    rd = (hw2 >> 8) & 0xF
+    imm8 = hw2 & 0xFF
+    imm16 = (imm4 << 12) | (i << 11) | (imm3 << 8) | imm8
+    return rd, imm16
+
+def main():
+    img = open(sys.argv[1], "rb").read()
+    targets = [int(t, 16) for t in sys.argv[2:]]
+    tset = set(targets)
+    N = len(img)
+    def hw(o): return img[o] | (img[o+1] << 8)
+
+    # pass 1: MOVW and MOVW/MOVT combos
+    movw_by_rd = {}  # rd -> (va, imm16) most recent (for pairing MOVT)
+    for o in range(0, N - 3, 2):
+        h1 = hw(o); h2 = hw(o+2)
+        mw = movw_imm(h1, h2)
+        if mw:
+            rd, imm = mw
+            if imm in tset:
+                print(f"MOVW r{rd},#0x{imm:x}         @ VA 0x{o:x}")
+            movw_by_rd[rd] = (o, imm)
+            continue
+        mt = movt_imm(h1, h2)
+        if mt:
+            rd, immhi = mt
+            prev = movw_by_rd.get(rd)
+            if prev:
+                full = (immhi << 16) | prev[1]
+                if full in tset:
+                    print(f"MOVW+MOVT r{rd} = 0x{full:x} @ VA 0x{prev[0]:x} (+MOVT @0x{o:x})")
+
+    # pass 2: ADR (T1 16-bit: ADD rd,pc,#imm8*4 ; encoding 1010 0 rd imm8 -> 0xA0..0xA7)
+    for o in range(0, N - 1, 2):
+        h = hw(o)
+        if (h & 0xF800) == 0xA000:  # ADR T1 (ADD rd, pc, #imm8<<2)
+            rd = (h >> 8) & 7
+            imm8 = h & 0xFF
+            pc = (o + 4) & ~3  # Align(PC,4)
+            va = pc + (imm8 << 2)
+            if va in tset:
+                print(f"ADR r{rd},0x{va:x}        @ VA 0x{o:x}")
+
+    # pass 3: ADR.W (ADD/SUB rd, pc, #imm12 ; T2 ADD=0xF20F, T3 SUB=0xF2AF)
+    for o in range(0, N - 3, 2):
+        h1 = hw(o); h2 = hw(o+2)
+        add = (h1 & 0xFBFF) == 0xF20F
+        sub = (h1 & 0xFBFF) == 0xF2AF
+        if add or sub:
+            i = (h1 >> 10) & 1
+            imm3 = (h2 >> 12) & 7
+            rd = (h2 >> 8) & 0xF
+            imm8 = h2 & 0xFF
+            imm12 = (i << 11) | (imm3 << 8) | imm8
+            pc = (o + 4) & ~3
+            va = pc - imm12 if sub else pc + imm12
+            if va in tset:
+                print(f"ADR.W r{rd},0x{va:x}      @ VA 0x{o:x} ({'sub' if sub else 'add'})")
+
+    # pass 4: LDR rd,[pc,#imm] literal pool words equal to target
+    #  T1: 01001 rd imm8 (word, imm8<<2); T2(.W): F8DF rd imm12
+    for o in range(0, N - 1, 2):
+        h = hw(o)
+        if (h & 0xF800) == 0x4800:  # LDR rd,[pc,#imm8*4]
+            rd = (h >> 8) & 7
+            imm8 = h & 0xFF
+            pool = ((o + 4) & ~3) + (imm8 << 2)
+            if pool + 4 <= N:
+                w = struct.unpack_from("<I", img, pool)[0]
+                if w in tset:
+                    print(f"LDR r{rd},[pc] ->0x{w:x} @ VA 0x{o:x} (pool@0x{pool:x})")
+    for o in range(0, N - 3, 2):
+        h1 = hw(o); h2 = hw(o+2)
+        if (h1 & 0xFF7F) == 0xF85F and ((h2 >> 12) & 0xF) == ((h1 >> 0) & 0) or False:
+            pass  # (skip rare .W form for brevity)
+
+if __name__ == "__main__":
+    main()

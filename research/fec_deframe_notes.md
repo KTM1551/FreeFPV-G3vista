@@ -51,7 +51,7 @@ LIKELY semantics]
   - The initialized MCS profile is 0, whose MCS-22 record is `(22, 2, 20)`; record byte `+2` selects TBS column 20. The `DlMcs` telemetry value is a raw halfword and is not used as the direct 29-column index. [CONFIRMED initialized data and lookup control flow]
   - The runtime map selector remains unknown. For row 2 / column 20, selector 1 yields **39,232 bits (4,904 bytes)** and selector 2 yields **34,776 bits (4,347 bytes)**. The current candidate envelope is 34,776–39,232 bits (4,347–4,904 bytes), but neither candidate can be selected from the offline image alone.
   - **Superseded historical direct-column estimate:** 46,888 bits (5,861 bytes) is selector 1's row-2, direct-column-22 value. That estimate bypassed the recovered profile-0 MCS translation and is not a current candidate for observed `DlMCS=22`. The TBS lookup does not establish 64-QAM or on-air use.
-- Related asserts: `u32_calc_tb_size == p_msg->u32_tb_size` (0x5af68), `pt_hlc_info->tfi_info[0].tx_tb_size > 0` (0x4bccc), `(u8_tb_num >= 1) && (u8_tb_num <= MAX_DL_TB_NUM)` (0x66794, 0x68de4), `u16_phy_user_idx < 10` (0x68e20). MAX_DL_TB_NUM value was not recovered. HARQ strings include `harq_retx_num_req` (0x2e604) and HARQ index errors. These confirm named concepts, not the exact on-air scheduling or rate-recovery parameters.
+- The downlink parser at `0x10088280`, dispatched from `0x1008a44c`, establishes `MAX_DL_TB_NUM = 4`: message `+0x18` is a TB count constrained to 1..4, descriptors begin at `+0x1c`, and each descriptor is `0x68` bytes. Descriptor `+0x04` is a nested count constrained to at most 8, followed by 12-byte nested records at `+0x08`. The nested field semantics and rate-recovery parameters remain unresolved. Other related asserts include `u32_calc_tb_size == p_msg->u32_tb_size` (0x5af68), `pt_hlc_info->tfi_info[0].tx_tb_size > 0` (0x4bccc), and `u16_phy_user_idx < 10` (0x68e20). HARQ strings include `harq_retx_num_req` (0x2e604) and HARQ index errors.
 - If the complete LTE procedure applies, code-block segmentation would use `B = TBS + 24`, a 24-bit CRC per code block when `B > 6144`, `K+`/`K-` from the QPP table, and filler `F`. Applied only as a sizing exercise, the two candidates produce:
 
   | Selector | TBS `A` | `B=A+24` | Code blocks `C` | `B'=B+24C` | `C- / C+` | Code-block `K` | Filler `F` | Turbo output before rate matching |
@@ -64,7 +64,7 @@ LIKELY semantics]
 
 ## 4. Modulation
 
-- The firmware contains `e_modulation_type error` and unsupported-modulation diagnostics in X451, but no Qm/MCS mapping table was identified. Capture metadata labels one set `DlMCS 22`; the current offline equalization does not recover a validated QAM constellation. Therefore MCS22 -> 64-QAM and the bit-labeling order remain [UNKNOWN]. A standard LTE interpretation is only a test hypothesis.
+- Accessor `0x1006e900` reads MCS record byte `+1`. Initialized profile 0 maps MCS 0..11 to class 0, 12..18 to class 1, and 19..30 to class 2; MCS 22 therefore selects class 2. The three ordered classes strongly indicate QPSK/16-QAM/64-QAM, so MCS 22 is strongly consistent with 64-QAM. The exact `0/1/2 -> Qm` mapping and bit labeling remain unconfirmed, and clipped captures still do not yield a validated constellation.
 
 ## 5. Deframe / video / encryption
 

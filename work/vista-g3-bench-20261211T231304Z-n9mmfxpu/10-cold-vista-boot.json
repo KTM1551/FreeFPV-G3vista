@@ -1,0 +1,10 @@
+{
+  "host_utc": "2026-12-11T23:38:41.521108+00:00",
+  "transport": 6,
+  "uptime_seconds": 67.54,
+  "previous_boot_observed_uptime_seconds": 1385.51,
+  "uptime_reset": true,
+  "estimated_boot_utc": "2026-12-11T23:37:33.981108+00:00",
+  "hdvt_service": "running",
+  "v1_off": "operator-confirmed"
+}

@@ -34,6 +34,12 @@ def test_noise_only_says_so():
     assert r.n_cp == 0 and r.notes
 
 
+def test_demod_rejects_negative_cp_without_empty_fft():
+    x = np.ones(4096, dtype=np.complex64)
+    rows = probe.demod_symbols(x, 30.72e6, [(0, x.size)], 2048, -1, 0.0)
+    assert rows.shape == (0, 2048)
+
+
 @pytest.mark.parametrize("fmt", ["cf32", "ci16", "ci8", "npy"])
 def test_iq_roundtrip(tmp_path, fmt):
     x = (np.exp(1j * np.linspace(0, 20, 1000)) * 0.5).astype(np.complex64)

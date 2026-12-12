@@ -1,0 +1,38 @@
+'MAC_MEDIA_RX' string=0x2db98c runtime=0x102fb98c
+ refs: -
+'MAC_MEDIA_TX' string=0x2dba40 runtime=0x102fba40
+ refs: -
+'[mac_2_media] ERROR2 pkt_len %d total_len %d is not right ' string=0x63a24 runtime=0x10083a24
+ refs: 0x6375c/adr
+  ref=0x6375c runtime=0x1008375c function~=0x636fc runtime~=0x100836fc
+   0x1008374c: beq     #0x10083770
+   0x10083750: ldr     r2, [r4, #0x10]
+   0x10083754: ldr     r0, [sp, #5]
+   0x10083758: ubfx    r1, r0, #8, #0x14
+>> 0x1008375c: add     r0, pc, #0x2c0
+   0x10083760: bl      #0x1006d728
+   0x10083764: mov     r0, #0
+   0x10083768: add     sp, sp, #0x10
+   0x1008376c: pop     {r4, r5, r6, pc}
+   0x10083770: mov     r0, #1
+   0x10083774: b       #0x10083768
+   0x10083778: mov     r0, #0
+   0x1008377c: b       #0x10083768
+   0x10083780: push    {r0, r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, ip, lr}
+'[mac_2_media] ERROR pkt_len %d total_len %d is not right ' string=0x63a64 runtime=0x10083a64
+ refs: 0x637e4/adr
+  ref=0x637e4 runtime=0x100837e4 function~=0x63780 runtime~=0x10083780
+   0x100837d4: cmp     r0, r1
+   0x100837d8: beq     #0x100837f4
+   0x100837dc: ldr     r2, [r5, #0x10]
+   0x100837e0: ldrh    r1, [sp, #0xa]
+>> 0x100837e4: add     r0, pc, #0x278
+   0x100837e8: bl      #0x1006d728
+   0x100837ec: mov     fp, #0
+   0x100837f0: b       #0x1008396c
+   0x100837f4: mov     r0, r8
+   0x100837f8: bl      #0x1007585c
+   0x100837fc: strb    r0, [r6]
+   0x10083800: mov     r0, r8
+   0x10083804: bl      #0x1008364c
+   0x10083808: mov     sl, r0

@@ -1,0 +1,2708 @@
+{
+  "A.L.and a\u27e6R\u27e7,#\u27e6I\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.and a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.andnot a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.clr a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.L.clr{rnd} a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.L.copy a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.mov g\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.L.mov r\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.L.not a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.or a\u27e6R\u27e7,#\u27e6I\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.or a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.L.tst{bit} a\u27e6R\u27e7,a\u27e6R\u27e7,pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 8,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 512
+  },
+  "A.L.tst{bit} a\u27e6R\u27e7,a\u27e6R\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 8,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 512
+  },
+  "A.L.xor a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.add a\u27e6R\u27e7,#\u27e6I\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.add a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.clr a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.S.clr{rnd} a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.S.copy a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.dec a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.S.inc a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.S.mov g\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.S.mov r\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "A.S.neg a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.shift{dw,ar} a\u27e6R\u27e7,#\u27e6I\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.shift{dw,ar} a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.shift{dw,lg} a\u27e6R\u27e7,#\u27e6I\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.shift{dw,lg} a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.sub a\u27e6R\u27e7,#\u27e6I\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "A.S.sub a\u27e6R\u27e7,a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 256
+  },
+  "LS0.ld{2dw} (r\u27e6R\u27e7)+,a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2dw} (r\u27e6R\u27e7)+s\u27e6R\u27e7,a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2dw} (r\u27e6R\u27e7),a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2dw} (r\u27e6R\u27e7)-,a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2w} (r\u27e6R\u27e7)+,a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2w} (r\u27e6R\u27e7)+s\u27e6R\u27e7,a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2w} (r\u27e6R\u27e7),a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{2w} (r\u27e6R\u27e7)-,a\u27e6R\u27e7l,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{b} (r\u27e6R\u27e7)+,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{b} (r\u27e6R\u27e7)+s\u27e6R\u27e7,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{b} (r\u27e6R\u27e7),a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{b} (r\u27e6R\u27e7)-,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)+,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)+,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)+,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)+s\u27e6R\u27e7,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)+s\u27e6R\u27e7,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)+s\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7),a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7),g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7),r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)-,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)-,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{dw} (r\u27e6R\u27e7)-,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)+,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)+,g\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)+,r\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)+s\u27e6R\u27e7,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)+s\u27e6R\u27e7,g\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)+s\u27e6R\u27e7,r\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7),a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7),g\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7),r\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)-,a\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)-,g\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.ld{w} (r\u27e6R\u27e7)-,r\u27e6R\u27e7l": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.modr (r\u27e6R\u27e7)+#\u27e6I\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 512
+  },
+  "LS0.popd{2dw} a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.popd{2dw} g\u27e6R\u27e7,g\u27e6R\u27e7": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 56
+  },
+  "LS0.popd{2dw} r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 56
+  },
+  "LS0.pop{dw,u} a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.pop{dw,u} b\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.pop{dw} a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.pop{dw} b\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.pop{dw} g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.pop{dw} r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.pushd{2dw} a\u27e6R\u27e7,a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.pushd{2dw} g\u27e6R\u27e7,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 56
+  },
+  "LS0.pushd{2dw} r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 56
+  },
+  "LS0.push{dw} a\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.push{dw} b\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.push{dw} g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.push{dw} r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 2,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{2dw} a\u27e6R\u27e7,a\u27e6R\u27e7,(r\u27e6R\u27e7)": {
+    "fields": [
+      null,
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{2dw} a\u27e6R\u27e7,a\u27e6R\u27e7,(r\u27e6R\u27e7)+": {
+    "fields": [
+      null,
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{2dw} a\u27e6R\u27e7,a\u27e6R\u27e7,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      null,
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.st{2dw} a\u27e6R\u27e7,a\u27e6R\u27e7,(r\u27e6R\u27e7)-": {
+    "fields": [
+      null,
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{dw} a\u27e6R\u27e7,(r\u27e6R\u27e7)": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{dw} a\u27e6R\u27e7,(r\u27e6R\u27e7)+": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{dw} a\u27e6R\u27e7,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.st{dw} a\u27e6R\u27e7,(r\u27e6R\u27e7)-": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{dw} g\u27e6R\u27e7,(r\u27e6R\u27e7)": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} g\u27e6R\u27e7,(r\u27e6R\u27e7)+": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} g\u27e6R\u27e7,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} g\u27e6R\u27e7,(r\u27e6R\u27e7)-": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} r\u27e6R\u27e7,(r\u27e6R\u27e7)": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} r\u27e6R\u27e7,(r\u27e6R\u27e7)+": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} r\u27e6R\u27e7,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 64
+  },
+  "LS0.st{dw} r\u27e6R\u27e7,(r\u27e6R\u27e7)-": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} a\u27e6R\u27e7l,(r\u27e6R\u27e7)": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{w} a\u27e6R\u27e7l,(r\u27e6R\u27e7)+": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{w} a\u27e6R\u27e7l,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 128
+  },
+  "LS0.st{w} a\u27e6R\u27e7l,(r\u27e6R\u27e7)-": {
+    "fields": [
+      null,
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "LS0.st{w} g\u27e6R\u27e7l,(r\u27e6R\u27e7)": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} g\u27e6R\u27e7l,(r\u27e6R\u27e7)+": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} g\u27e6R\u27e7l,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} g\u27e6R\u27e7l,(r\u27e6R\u27e7)-": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} r\u27e6R\u27e7l,(r\u27e6R\u27e7)": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} r\u27e6R\u27e7l,(r\u27e6R\u27e7)+": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} r\u27e6R\u27e7l,(r\u27e6R\u27e7)+s\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null
+    ],
+    "samples": 64
+  },
+  "LS0.st{w} r\u27e6R\u27e7l,(r\u27e6R\u27e7)-": {
+    "fields": [
+      {
+        "enc_lsb": 1,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "M0.cmp{dw,eq} a\u27e6R\u27e7,#\u27e6I\u27e7,pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,eq} a\u27e6R\u27e7,#\u27e6I\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,eq} a\u27e6R\u27e7,a\u27e6R\u27e7,pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,eq} a\u27e6R\u27e7,a\u27e6R\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,neq} a\u27e6R\u27e7,#\u27e6I\u27e7,pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,neq} a\u27e6R\u27e7,#\u27e6I\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,neq} a\u27e6R\u27e7,a\u27e6R\u27e7,pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "M0.cmp{dw,neq} a\u27e6R\u27e7,a\u27e6R\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 10,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 1024
+  },
+  "SC.adds r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.ands r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.cmps{eq} r\u27e6R\u27e7,#\u27e6I\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.cmps{eq} r\u27e6R\u27e7,#\u27e6I\u27e7,prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      null,
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 260
+  },
+  "SC.cmps{gt} r\u27e6R\u27e7,#\u27e6I\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.cmps{gt} r\u27e6R\u27e7,#\u27e6I\u27e7,prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.cmps{lt} r\u27e6R\u27e7,#\u27e6I\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.cmps{lt} r\u27e6R\u27e7,#\u27e6I\u27e7,prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.cmps{neq} r\u27e6R\u27e7,#\u27e6I\u27e7,prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.cmps{neq} r\u27e6R\u27e7,#\u27e6I\u27e7,prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 7,
+        "shift": 0,
+        "signed": true,
+        "width": 4
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 1
+      }
+    ],
+    "samples": 256
+  },
+  "SC.mov #\u27e6I\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 5
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 256
+  },
+  "SC.mov a\u27e6R\u27e7,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "SC.mov a\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 4
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 128
+  },
+  "SC.mov g\u27e6R\u27e7,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.mov g\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.mov r\u27e6R\u27e7,g\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.mov r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 4,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.nots r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.ors r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.shifts{ar} r\u27e6R\u27e7,#\u27e6I\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": true,
+        "width": 5
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 256
+  },
+  "SC.shifts{ar} r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.shifts{lg} r\u27e6R\u27e7,#\u27e6I\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": true,
+        "width": 5
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 256
+  },
+  "SC.shifts{lg} r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.subs r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SC.xors r\u27e6R\u27e7,r\u27e6R\u27e7,r\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      },
+      {
+        "enc_lsb": 3,
+        "shift": 0,
+        "signed": false,
+        "width": 3
+      }
+    ],
+    "samples": 64
+  },
+  "SQ.brr \u27e6I\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      }
+    ],
+    "samples": 64
+  },
+  "SQ.brr \u27e6I\u27e7,?prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 192
+  },
+  "SQ.brr \u27e6I\u27e7,?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 256
+  },
+  "SQ.brr{ds1} \u27e6I\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      }
+    ],
+    "samples": 64
+  },
+  "SQ.brr{ds1} \u27e6I\u27e7,?prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 192
+  },
+  "SQ.brr{ds1} \u27e6I\u27e7,?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 256
+  },
+  "SQ.brr{ds2} \u27e6I\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      }
+    ],
+    "samples": 64
+  },
+  "SQ.brr{ds2} \u27e6I\u27e7,?prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 192
+  },
+  "SQ.brr{ds2} \u27e6I\u27e7,?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 256
+  },
+  "SQ.brr{ds4} \u27e6I\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      }
+    ],
+    "samples": 64
+  },
+  "SQ.brr{ds4} \u27e6I\u27e7,?prg\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 192
+  },
+  "SQ.brr{ds4} \u27e6I\u27e7,?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 3,
+        "shift": 1,
+        "signed": false,
+        "width": 6
+      },
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 256
+  },
+  "SQ.ret ?pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret ?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret{ds1} ?pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret{ds1} ?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret{ds2} ?pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret{ds2} ?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret{ds4} ?pra\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  },
+  "SQ.ret{ds4} ?prs\u27e6R\u27e7": {
+    "fields": [
+      {
+        "enc_lsb": 0,
+        "shift": 0,
+        "signed": false,
+        "width": 2
+      }
+    ],
+    "samples": 4
+  }
+}
